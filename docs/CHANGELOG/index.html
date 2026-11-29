@@ -4514,22 +4514,22 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#update-for-2026-11-26" class="md-nav__link">
+  <a href="#update-for-2026-11-28" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Update for 2026-11-26
+        Update for 2026-11-28
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Update for 2026-11-26">
+    <nav class="md-nav" aria-label="Update for 2026-11-28">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#highlights-for-2026-11-26" class="md-nav__link">
+  <a href="#highlights-for-2026-11-28" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Highlights for 2026-11-26
+        Highlights for 2026-11-28
       
     </span>
   </a>
@@ -4537,10 +4537,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#details-for-2026-11-26" class="md-nav__link">
+  <a href="#details-for-2026-11-28" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Details for 2026-11-26
+        Details for 2026-11-28
       
     </span>
   </a>
@@ -7313,22 +7313,22 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#update-for-2026-11-26" class="md-nav__link">
+  <a href="#update-for-2026-11-28" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Update for 2026-11-26
+        Update for 2026-11-28
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Update for 2026-11-26">
+    <nav class="md-nav" aria-label="Update for 2026-11-28">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#highlights-for-2026-11-26" class="md-nav__link">
+  <a href="#highlights-for-2026-11-28" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Highlights for 2026-11-26
+        Highlights for 2026-11-28
       
     </span>
   </a>
@@ -7336,10 +7336,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#details-for-2026-11-26" class="md-nav__link">
+  <a href="#details-for-2026-11-28" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Details for 2026-11-26
+        Details for 2026-11-28
       
     </span>
   </a>
@@ -10104,12 +10104,14 @@
 
 
 <h1 id="change-log-for-sdnext">Change Log for SD.Next</h1>
-<h2 id="update-for-2026-11-26">Update for 2026-11-26</h2>
-<h3 id="highlights-for-2026-11-26">Highlights for 2026-11-26</h3>
+<h2 id="update-for-2026-11-28">Update for 2026-11-28</h2>
+<h3 id="highlights-for-2026-11-28">Highlights for 2026-11-28</h3>
 <p>Slightly longer release cycle resulted in quite large set of updates:
 - New top-level interface: <a href="https://vladmandic.github.io/sdnext-docs/Chat/">Chat</a>!<br />
   Allows both interactive and automated (scripted) conversational workflows for generating, editing, and processing images and videos<br />
-- New models: <strong>MiniMax-H3-Image</strong>, <strong>BluePixel-Turbo</strong>
+- New/Enhanced models:
+  - New models: <strong>MiniMax-H3-Image</strong>, <strong>PunaAI-H3-Image</strong>, <strong>BluePixel-Turbo</strong>
+  - Updates to <strong>MOSS-Image</strong> and <strong>Krea 2</strong> to allow reference-mode and use of <em>control-style</em>, <em>style-transfer</em> and <em>identity-preserving</em> LoRAs
 - Larger updates to:
   - <a href="https://github.com/vladmandic/sdnext-launcher">SD.Next Launcher</a>
   - New <strong>Watermark</strong> module for both images and videos
@@ -10122,7 +10124,7 @@
 And for <strong>AI docs</strong>, see <a href="https://github.com/vladmandic/sdnext/blob/dev/AGENTS.md">instructions</a> and <a href="https://github.com/vladmandic/sdnext/blob/dev/.github/skills/README.md">skills</a>  </p>
 <p>Plus <a href="https://github.com/vladmandic/sdnext/blob/dev/CHANGELOG.md">changelog</a> below for full details...</p>
 <p><a href="https://vladmandic.github.io/sdnext/">Home</a> | <a href="https://github.com/vladmandic/sdnext/blob/dev/CHANGELOG.md">ChangeLog</a> | <a href="https://vladmandic.github.io/sdnext-docs/">Docs</a> | <a href="https://discord.com/invite/sd-next-federal-batch-inspectors-1101998836328697867">Discord</a> | <a href="https://github.com/sponsors/vladmandic">Sponsor</a>  </p>
-<h3 id="details-for-2026-11-26">Details for 2026-11-26</h3>
+<h3 id="details-for-2026-11-28">Details for 2026-11-28</h3>
 <ul>
 <li><a href="https://vladmandic.github.io/sdnext-docs/Chat/">Chat</a>: New top-level interface<br />
   See <a href="https://vladmandic.github.io/sdnext-docs/Chat/">chat docs</a> for more details as this is quite an extensive module  </li>
@@ -10137,9 +10139,20 @@ And for <strong>AI docs</strong>, see <a href="https://github.com/vladmandic/sdn
     MiniMax-H3 33B transformer without audio layers, distilled to 6 steps without guidance, sharing the MiniMax-H3 text encoder<br />
     text-to-image and editing with up to 16 reference images at 4 to 20 megapixels<br />
     pre-quantized <a href="https://huggingface.co/SD-Next/MiniMax-H3-Image-SDNQ-uint4-svd-hadamard-dynamic">SDNQ uint4</a> variant available in quantized references  </li>
+<li><a href="https://huggingface.co/PrunaAI/P-Image-OSS">PunaAI-H3-Image</a><br />
+    Pruna took similar approach to MiniMax and separately distilled existing video model to a custom image model<br />
+    supports up to 8 condition images  </li>
 <li><a href="https://huggingface.co/openvivo/BluePixel-Turbo">BluePixel-Turbo</a><br />
     BluePixel is retrained FLUX.2-Klein-9B with DCAE-F64 autoencoder and then distilled with four-step SATP<br />
     result is turbo-style 9B instruction-based image editing model with native 2K/4K outputs  </li>
+<li><a href="https://huggingface.co/OpenMOSS-Team/MOSS-Image-Base">OpenMOSS MOSS-Image</a> <em>reference-mode</em>
+    add support for reference-mode where image is passed through vision-encoder instead of being directly used as a condition<br />
+    this also enables use of <a href="https://huggingface.co/collections/thedeoxen/moss-image-control">control-style LoRA</a> modules<br />
+    enable in <em>settings -&gt; model options -&gt; moss image</em> (requires model reload) (see tooltips for explanation of modes)  </li>
+<li><a href="https://huggingface.co/krea/Krea-2-Turbo">Krea 2</a> <em>reference-mode</em><br />
+    add support for reference-mode where image is passed through vision-encoder instead of being directly used as a condition<br />
+    enable in <em>settings -&gt; model options -&gt; krea 2</em> (requires model reload) (see tooltips for explanation of modes)<br />
+    tip: use <em>append</em> mode with <a href="https://huggingface.co/ostris/krea2_turbo_style_reference">Style-Transfer LoRA</a> and <em>prepend</em> mode with <a href="https://huggingface.co/conradlocke/krea2-identity-edit">Identity-Preserving LoRA</a>  </li>
 <li><a href="https://github.com/vladmandic/sdnext-launcher">SD.Next Launcher</a> updates</li>
 <li>compatibility with latest server version</li>
 <li>allow switching branches on-the-fly</li>
@@ -10222,6 +10235,7 @@ And for <strong>AI docs</strong>, see <a href="https://github.com/vladmandic/sdn
 <li>add env var <code>SD_STRICT</code> which will enable strict mode<br />
     in strict mode, read/parse/write errors will cause the application to exit immediately  </li>
 <li>networks <strong>UNet/DiT</strong> has been renamed to <strong>Finetune</strong></li>
+<li>obsolete use of <code>basicsr</code></li>
 <li><strong>Internal</strong></li>
 <li>modernui css: use a build process for <code>/css</code> instead of monolithic single <code>style.css</code></li>
 <li>restructure <code>lint</code> workflows</li>
