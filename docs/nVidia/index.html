@@ -4635,13 +4635,13 @@ Disable system memory fallback to avoid massive performance degradation when exh
 </div>
 <h2 id="older-gpus">Older GPUs</h2>
 <p>If you have an older nVidia GPU that is not supported by recent <code>torch</code> releases, you may need an older <code>torch</code> and CUDA combination.</p>
-<p><em>Example</em>: <strong>Pascal</strong> architecture (for example, RTX 10xx series) or older may require <code>torch==2.9</code> with <code>cuda==12.6</code>.<br />
+<p><em>Example</em>: <strong>Pascal</strong> architecture (e.g., <strong>RTX 10xx</strong> series) or older may require <code>torch==2.9</code> with <code>cuda==12.6</code>.<br />
 Use the following before first startup to force a specific torch/CUDA combination:  </p>
 <blockquote>
 <p><code>set TORCH_COMMAND='torch==2.9.1 torchvision==0.24.1 torchaudio==2.9.1 --index-url https://download.pytorch.org/whl/cu126'</code>  </p>
 </blockquote>
 <h2 id="older-drivers">Older Drivers</h2>
-<p>If your system has older nVidia drivers that do not support newer CUDA versions, you may need an older <code>torch</code>/CUDA pair compatible with those drivers.</p>
+<p>If your system has older nVidia drivers that do not support newer CUDA versions, you may need an older <code>torch</code>/<code>CUDA</code> pair compatible with those drivers.</p>
 <p>This is common when running on cloud instances which do not update drivers frequently.</p>
 <p><em>Example</em>: <code>cuda==13.0</code> requires newer nVidia drivers.<br />
 Use the following before first startup to force installation from CUDA 12.8 wheels:  </p>
