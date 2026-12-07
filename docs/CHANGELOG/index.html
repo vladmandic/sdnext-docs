@@ -10109,13 +10109,18 @@
 <li><strong>Models</strong>:</li>
 <li><a href="https://huggingface.co/OzzyGT/ming_image_0_2_design_diffusers">inclusionAI Ming-Image Design 0.2</a><br />
     new version of <em>6B</em> text-to-image model for graphic design  </li>
+<li><a href="https://civitai.com/models/2458426/anima">CircleStone Labs Anima</a> new version 1.2
+    updated versions <em>1.0, 1.1, 1.2, 1.2b</em><br />
+    in <em>Base, Aesthetic and Turbo</em> variants <br />
+    also available as pre-quantized <em>sdnq-uint4</em>  </li>
 <li><strong>Features</strong></li>
 <li>support <code>convrot</code> pre-quantized finetunes with native ops<br />
     uses <code>comfy-kitchen</code> for native handling<br />
 <em>note</em>: enable in <em>settings -&gt; model loading -&gt; load convrot models ...</em> and set offload mode to <em>group</em>  </li>
+<li><a href="https://github.com/Disty0/sdnq">SDNQ</a> updates</li>
 <li><strong>Internal</strong>:</li>
-<li>restructure job tracking, impacts logging/report/tracing/previews</li>
-<li>sdnq updates</li>
+<li>restructure job tracking<br />
+    impacts logging/report/tracing/previews  </li>
 <li><strong>Fixes</strong>:</li>
 <li>api: report failed video encodes, thanks @Jackmeson1</li>
 <li>api: return 500 when the selected model fails to load, thanks @Jackmeson1</li>
@@ -10130,6 +10135,8 @@
 <li>chat: stop scripts at bare ui settings imports, thanks @Jackmeson1</li>
 <li>framepack: fix layernorm imports</li>
 <li>image: exr preserve chromaticities in saved images, thanks @Jackmeson1</li>
+<li>image: add exr loader</li>
+<li>model: load model from local diffusers-folder without online repo</li>
 <li>network: civitai metadata scan/refresh</li>
 <li>story: ignore the final newline in frame prompts, thanks @Jackmeson1</li>
 <li>tag autocomplete: issue with repated prompt segments</li>
