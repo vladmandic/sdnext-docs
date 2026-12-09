@@ -4514,15 +4514,15 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#update-for-2026-12-07" class="md-nav__link">
+  <a href="#update-for-2026-12-09" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Update for 2026-12-07
+        Update for 2026-12-09
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Update for 2026-12-07">
+    <nav class="md-nav" aria-label="Update for 2026-12-09">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
@@ -7313,15 +7313,15 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#update-for-2026-12-07" class="md-nav__link">
+  <a href="#update-for-2026-12-09" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Update for 2026-12-07
+        Update for 2026-12-09
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Update for 2026-12-07">
+    <nav class="md-nav" aria-label="Update for 2026-12-09">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
@@ -10104,15 +10104,16 @@
 
 
 <h1 id="change-log-for-sdnext">Change Log for SD.Next</h1>
-<h2 id="update-for-2026-12-07">Update for 2026-12-07</h2>
+<h2 id="update-for-2026-12-09">Update for 2026-12-09</h2>
 <ul>
 <li><strong>Models</strong>:</li>
 <li><a href="https://huggingface.co/OzzyGT/ming_image_0_2_design_diffusers">inclusionAI Ming-Image Design 0.2</a><br />
     new version of <em>6B</em> text-to-image model for graphic design  </li>
-<li><a href="https://civitai.com/models/2458426/anima">CircleStone Labs Anima</a> new version 1.2
+<li><a href="https://civitai.com/models/2458426/anima">CircleStone Labs Anima</a> new version <em>1.2</em>
     updated versions <em>1.0, 1.1, 1.2, 1.2b</em><br />
     in <em>Base, Aesthetic and Turbo</em> variants <br />
     also available as pre-quantized <em>sdnq-uint4</em>  </li>
+<li><a href="https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3">Google Nano Banana 3</a></li>
 <li><strong>Features</strong></li>
 <li>support <code>convrot</code> pre-quantized finetunes with native ops<br />
     uses <code>comfy-kitchen</code> for native handling<br />
@@ -10122,24 +10123,31 @@
 <li>restructure job tracking<br />
     impacts logging/report/tracing/previews  </li>
 <li><strong>Fixes</strong>:</li>
+<li>api: handle uploads asynchronously, thanks @Jackmeson1</li>
+<li>api: list schedulers, thanks @Jackmeson1</li>
 <li>api: report failed video encodes, thanks @Jackmeson1</li>
 <li>api: return 500 when the selected model fails to load, thanks @Jackmeson1</li>
-<li>chat: preserve concurrent session draft edits, thanks @Jackmeson1</li>
-<li>chat: return correct recent messages when restoring session, thanks @Jackmeson1</li>
+<li>chat: accept advertised detailer model lists, thanks @Jackmeson1</li>
 <li>chat: cancel ongoing operations correctly</li>
 <li>chat: honor the current image format, thanks @Jackmeson1</li>
-<li>chat: show the newest operation when history timestamps tie, thanks @Jackmeson1</li>
-<li>chat: accept advertised detailer model lists, thanks @Jackmeson1</li>
+<li>chat: preserve concurrent edits during snapshot operations, thanks @Jackmeson1</li>
+<li>chat: preserve concurrent session draft edits, thanks @Jackmeson1</li>
 <li>chat: read the negative prompt for bare negative, thanks @Jackmeson1</li>
-<li>chat: stop scripts at session transitions, thanks @Jackmeson1</li>
+<li>chat: return correct recent messages when restoring session, thanks @Jackmeson1</li>
+<li>chat: show the newest operation when history timestamps tie, thanks @Jackmeson1</li>
 <li>chat: stop scripts at bare ui settings imports, thanks @Jackmeson1</li>
+<li>chat: stop scripts at session transitions, thanks @Jackmeson1</li>
+<li>cloud: invalidate api keys on change</li>
 <li>framepack: fix layernorm imports</li>
-<li>image: exr preserve chromaticities in saved images, thanks @Jackmeson1</li>
 <li>image: add exr loader</li>
+<li>image: exr preserve chromaticities in saved images, thanks @Jackmeson1</li>
 <li>model: load model from local diffusers-folder without online repo</li>
 <li>network: civitai metadata scan/refresh</li>
+<li>prompt: preserve separators around escaped brackets, thanks @Jackmeson1</li>
 <li>story: ignore the final newline in frame prompts, thanks @Jackmeson1</li>
+<li>styles: handle boolean values correctly, thanks @Jackmeson1</li>
 <li>tag autocomplete: issue with repated prompt segments</li>
+<li>upscale: dcc correct size, thanks @Jackmeson1</li>
 <li>video: correct colour shifts in vp8 and three avi presets, thanks @Jackmeson1</li>
 <li>video: preserve stream display rotation in converted previews, thanks @Jackmeson1</li>
 <li>watermark: return a client error for unreadable video input, thanks @Jackmeson1</li>
