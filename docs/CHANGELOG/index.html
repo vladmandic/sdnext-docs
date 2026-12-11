@@ -4514,15 +4514,15 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#update-for-2026-12-10" class="md-nav__link">
+  <a href="#update-for-2026-12-11" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Update for 2026-12-10
+        Update for 2026-12-11
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Update for 2026-12-10">
+    <nav class="md-nav" aria-label="Update for 2026-12-11">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
@@ -7313,15 +7313,15 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#update-for-2026-12-10" class="md-nav__link">
+  <a href="#update-for-2026-12-11" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Update for 2026-12-10
+        Update for 2026-12-11
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Update for 2026-12-10">
+    <nav class="md-nav" aria-label="Update for 2026-12-11">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
@@ -10104,12 +10104,15 @@
 
 
 <h1 id="change-log-for-sdnext">Change Log for SD.Next</h1>
-<h2 id="update-for-2026-12-10">Update for 2026-12-10</h2>
+<h2 id="update-for-2026-12-11">Update for 2026-12-11</h2>
 <ul>
 <li><strong>Models</strong>:</li>
-<li><a href="https://huggingface.co/ideogram-ai/Ideogram-4.6-dev">Ideogram 4.6 dev</a><br />
+<li><a href="https://huggingface.co/ideogram-ai/Ideogram-4.6-dev">Ideogram 4.6 dev</a>
     text-to-image and image editing with reference-image conditioning<br />
-    Ideogram 4.6 is a 9.3B flow-matching model for  using single-stream DiT and Qwen3-VL-8B-Instruct text-encoder  </li>
+    Ideogram 4.6 is a 9.3B flow-matching modelusing single-stream DiT and Qwen3-VL-8B-Instruct text-encoder<br />
+    optional native prompt-enhance can be enabled in <em>settings -&gt; model options -&gt; ideogram</em><br />
+    available as original <code>bf16</code> and pre-quantized <code>sdnq-uint4</code><br />
+<em>note</em>: this is a <a href="https://vladmandic.github.io/sdnext-docs/Gated">gated model</a>  </li>
 <li><a href="https://huggingface.co/OzzyGT/ming_image_0_2_design_diffusers">inclusionAI Ming-Image Design 0.2</a><br />
     new version of <em>6B</em> text-to-image model for graphic design  </li>
 <li><a href="https://civitai.com/models/2458426/anima">CircleStone Labs Anima</a> new version <em>1.2</em>
@@ -10133,8 +10136,8 @@
 <li>api: handle uploads asynchronously, thanks @Jackmeson1</li>
 <li>api: list schedulers, thanks @Jackmeson1</li>
 <li>api: report failed video encodes, thanks @Jackmeson1</li>
-<li>api: return 500 when the selected model fails to load, thanks @Jackmeson1</li>
 <li>api: return 404 for missing extra network details, thanks @Jackmeson1</li>
+<li>api: return 500 when the selected model fails to load, thanks @Jackmeson1</li>
 <li>caption: correct order of caption sources</li>
 <li>chat: accept advertised detailer model lists, thanks @Jackmeson1</li>
 <li>chat: cancel ongoing operations correctly</li>
@@ -10151,16 +10154,19 @@
 <li>image: add exr loader</li>
 <li>image: exr preserve chromaticities in saved images, thanks @Jackmeson1</li>
 <li>image: save respect filesystem component limits, thanks @Jackmeson1</li>
-<li>image: metadata separate style text in template, thanks @Jackmeson1</li>
 <li>img2img: batch processing called after twice</li>
 <li>launch: fallback when uv is missing on Windows, thanks @whoashish115</li>
+<li>metadata: metadata separate style text in template, thanks @Jackmeson1</li>
+<li>metadata: restore clip skip from metadata, thanks @Jackmeson1</li>
 <li>model: load model from local diffusers-folder without online repo</li>
 <li>network: civitai metadata scan/refresh</li>
-<li>prompt: preserve separators around escaped brackets, thanks @Jackmeson1</li>
+<li>prompt: parser preserve prompts containing parameter keywords, thanks @Jackmeson1</li>
+<li>prompt: parser preserve separators around escaped brackets, thanks @Jackmeson1</li>
 <li>story: ignore the final newline in frame prompts, thanks @Jackmeson1</li>
 <li>styles: handle boolean values correctly, thanks @Jackmeson1</li>
 <li>tag autocomplete: issue with repated prompt segments</li>
 <li>upscale: dcc correct size, thanks @Jackmeson1</li>
+<li>upscale: return exact target dimensions, thanks @Jackmeson1</li>
 <li>video: correct colour shifts in vp8 and three avi presets, thanks @Jackmeson1</li>
 <li>video: preserve stream display rotation in converted previews, thanks @Jackmeson1</li>
 <li>watermark: return a client error for unreadable video input, thanks @Jackmeson1</li>
