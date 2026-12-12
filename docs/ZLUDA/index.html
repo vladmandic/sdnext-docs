@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../favicon.ico">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+      <meta name="generator" content="mkdocs-1.12.0, mkdocs-material-9.8.2">
     
     
       
@@ -31,10 +31,10 @@
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -570,6 +570,8 @@
       
         
       
+        
+      
     
     
     
@@ -639,6 +641,34 @@
     
   
     Quick Notes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Compare/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    App Comparison
   
 
     
@@ -5057,6 +5087,48 @@
 
 
 
+  
+
+
+  <nav class="md-path" aria-label="Navigation" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href=".." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Quick Start
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../Platforms/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Platforms
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
 
               
               <article class="md-content__inner md-typeset">
@@ -5072,13 +5144,13 @@
 <p><strong>ZLUDA</strong> is a CUDA wrapper that allows CUDA-based applications to run on otherwise unsupported GPUs, such as AMD GPUs on Windows.  </p>
 <div class="admonition warning">
 <p class="admonition-title">Important</p>
-<p>If you are looking for the official ROCm support through AMD's <a href="https://github.com/ROCm/TheRock">TheRock</a> project, please refer to <a href="https://github.com/vladmandic/sdnext/wiki/AMD-ROCm">AMD ROCm</a> main page and<a href="https://github.com/vladmandic/sdnext/wiki/AMD-ROCm-Windows">AMD ROCm for Windows</a> detailed page</p>
+<p>If you are looking for the official ROCm support through AMD's <a href="https://github.com/ROCm/TheRock" rel="external">TheRock</a> project, please refer to <a href="https://github.com/vladmandic/sdnext/wiki/AMD-ROCm" rel="external">AMD ROCm</a> main page and<a href="https://github.com/vladmandic/sdnext/wiki/AMD-ROCm-Windows" rel="external">AMD ROCm for Windows</a> detailed page</p>
 </div>
 <h2 id="warning">Warning</h2>
 <p>ZLUDA support is unofficial and currently limited.  </p>
 <ul>
 <li>For unofficial instructions on how to manually build ROCm libraries, see the ROCm Custom Build section below.  </li>
-<li>For unofficial instructions on how to install ROCm for older GPUs such as Polaris and Vega, see <a href="https://github.com/vladmandic/sdnext/issues/3898">ROCm for Polaris and Vega</a> post  </li>
+<li>For unofficial instructions on how to install ROCm for older GPUs such as Polaris and Vega, see <a href="https://github.com/vladmandic/sdnext/issues/3898" rel="external">ROCm for Polaris and Vega</a> post  </li>
 </ul>
 <h2 id="installing-zluda-for-amd-gpus-in-windows">Installing ZLUDA for AMD GPUs in Windows</h2>
 <div class="admonition note">
@@ -5096,34 +5168,38 @@ or use the <code>HIP_VISIBLE_DEVICES</code> environment variable.</p>
 <p class="admonition-title">Note</p>
 <p>Many systems already have this because it is bundled with many apps and games, but reinstalling is safe.</p>
 </div>
-<p>Download the latest Visual C++ Runtime from <a href="https://aka.ms/vs/17/release/vc_redist.x64.exe">https://aka.ms/vs/17/release/vc_redist.x64.exe</a> and run it.<br />
+<p>Download the latest Visual C++ Runtime from <a href="https://aka.ms/vs/17/release/vc_redist.x64.exe" rel="external">https://aka.ms/vs/17/release/vc_redist.x64.exe</a> and run it.<br />
 If you see Repair or Uninstall, it is already installed. Otherwise, install it.  </p>
 <h3 id="install-zluda">Install ZLUDA</h3>
 <p>ZLUDA is auto-installed and added to <code>PATH</code> when you start <code>webui.bat</code> with <code>--use-zluda</code>.</p>
 <h3 id="install-hip-sdk">Install HIP SDK</h3>
-<p>Install HIP SDK 6.2 (or 6.4) from <a href="https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html">https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html</a><br />
+<p>Install HIP SDK 6.2 (or 6.4) from <a href="https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html" rel="external">https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html</a><br />
 If your regular AMD GPU driver is up to date, you do not need the PRO driver suggested by HIP SDK.</p>
 <div class="admonition warning">
 <p class="admonition-title">Important</p>
 <p>HIP SDK 7.x is NOT supported at the moment.</p>
 </div>
 <h3 id="replace-hip-sdk-library-files-for-unsupported-gpu-architectures">Replace HIP SDK library files for unsupported GPU architectures</h3>
-<p>Go to <a href="https://rocm.docs.amd.com/projects/install-on-windows/en/develop/reference/system-requirements.html">https://rocm.docs.amd.com/projects/install-on-windows/en/develop/reference/system-requirements.html</a> and find your GPU model.<br />
+<p>Go to <a href="https://rocm.docs.amd.com/projects/install-on-windows/en/develop/reference/system-requirements.html" rel="external">https://rocm.docs.amd.com/projects/install-on-windows/en/develop/reference/system-requirements.html</a> and find your GPU model.<br />
 If your GPU model has a ✅ in both columns, skip to <a href="./#install-sdnext">Install SD.Next</a>.<br />
 If your GPU model has an ❌ in the HIP SDK column, or if your GPU isn't listed, follow the instructions below;  </p>
 <ol>
 <li>Open Windows Explorer and copy and paste <code>C:\Program Files\AMD\ROCm\6.2\bin\rocblas</code> into the location bar.<br />
 <em>(Assuming you've installed the HIP SDK in the default location and Windows is located on C:)</em></li>
 <li>Make a copy of the <code>library</code> folder, for backup purposes.  </li>
-<li>Download one of <a href="https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.2.4">the unofficial rocBLAS libraries</a>, then unzip into the original <code>library</code> folder and overwrite files.<br />
+<li>
+<p>Download one of <a href="https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.2.4" rel="external">the unofficial rocBLAS libraries</a>, then unzip into the original <code>library</code> folder and overwrite files.<br />
 gfx1010: RX 5700, RX 5700 XT<br />
 gfx1012: RX 5500, RX 5500 XT<br />
 gfx1031: RX 6700, RX 6700 XT, RX 6750 XT<br />
 gfx1032: RX 6600, RX 6600 XT, RX 6650 XT<br />
 gfx1103: Radeon 780M<br />
 gfx803: RX 570, RX 580<br />
-<a href="https://llvm.org/docs/AMDGPUUsage.html#processors">AMD GPU processor list</a></li>
-<li>Open the zip file.</li>
+<a href="https://llvm.org/docs/AMDGPUUsage.html#processors" rel="external">AMD GPU processor list</a></p>
+</li>
+<li>
+<p>Open the zip file.</p>
+</li>
 <li>Drag and drop the <code>library</code> folder from zip file into <code>%HIP_PATH%bin\rocblas</code> (The folder you opened in step 1).</li>
 <li>Reboot PC</li>
 </ol>
@@ -5165,9 +5241,13 @@ Compatible with: Navi cards</p>
 <p>This section describes how to enable cuDNN.</p>
 <ol>
 <li>Install HIP SDK 6.2. If you already have older HIP SDK, uninstall it before installing 6.2.  </li>
-<li>Download and install HIP SDK extension from the <a href="https://github.com/lshqqytiger/ZLUDA/releases">ZLUDA releases page</a>.<br />
-(unzip and paste folders upon <code>path/to/AMD/ROCm/6.2</code>)  </li>
-<li>Remove <code>.zluda</code> folder if exists.  </li>
+<li>
+<p>Download and install HIP SDK extension from the <a href="https://github.com/lshqqytiger/ZLUDA/releases" rel="external">ZLUDA releases page</a>.<br />
+(unzip and paste folders upon <code>path/to/AMD/ROCm/6.2</code>)  </p>
+</li>
+<li>
+<p>Remove <code>.zluda</code> folder if exists.  </p>
+</li>
 <li>Launch WebUI with command line arguments <code>--use-zluda --use-nightly</code>.  </li>
 </ol>
 <p>The first generation will take long time because MIOpen has to find the optimal solution and cache it.</p>
@@ -5182,9 +5262,13 @@ Compatible with: gfx1100, or CDNA accelerators</p>
 <p>This section describes how to enable cuBLASLt.</p>
 <ol>
 <li>Install HIP SDK 6.2. If you already have older HIP SDK, uninstall it before installing 6.2.  </li>
-<li>Download and install HIP SDK extension from the <a href="https://github.com/lshqqytiger/ZLUDA/releases">ZLUDA releases page</a>.<br />
-(unzip and paste folders upon <code>path/to/AMD/ROCm/6.2</code>)  </li>
-<li>Remove <code>.zluda</code> folder if exists.  </li>
+<li>
+<p>Download and install HIP SDK extension from the <a href="https://github.com/lshqqytiger/ZLUDA/releases" rel="external">ZLUDA releases page</a>.<br />
+(unzip and paste folders upon <code>path/to/AMD/ROCm/6.2</code>)  </p>
+</li>
+<li>
+<p>Remove <code>.zluda</code> folder if exists.  </p>
+</li>
 <li>Launch WebUI with command line arguments <code>--use-zluda --use-nightly</code>.  </li>
 </ol>
 <h3 id="triton">triton</h3>
@@ -5194,7 +5278,7 @@ Stability: ★★★★☆<br />
 Compatible with: Navi cards</p>
 <ol>
 <li>Prepare Python 3.11 (or 3.12) environment.  </li>
-<li>Download a triton wheel that matches your Python version from the <a href="https://github.com/lshqqytiger/triton/releases">Triton releases page</a>.<br />
+<li>Download a triton wheel that matches your Python version from the <a href="https://github.com/lshqqytiger/triton/releases" rel="external">Triton releases page</a>.<br />
    (cp312 is Python 3.12, cp311 is Python 3.11 and cp310 is Python 3.10)  </li>
 <li>Open a PowerShell Windows in the SDNext folder and install via pip.  </li>
 </ol>
@@ -5336,22 +5420,24 @@ venv<span class="se">\s</span>cripts<span class="se">\p</span>ython<span class="
 <p>*: Not tested.</p>
 <h2 id="building-rocblas-for-unsupported-architectures">Building rocBLAS for unsupported architectures</h2>
 <p>This section explains how to build rocBLAS based on official ROCm documentation.</p>
-<p>You may have an AMD GPU without official support on ROCm <a href="https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html">HIP SDK</a>
+<p>You may have an AMD GPU without official support on ROCm <a href="https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html" rel="external">HIP SDK</a>
 If you use an integrated AMD GPU (iGPU) and want HIP SDK support on Windows, you can also use this process.</p>
 <p><em>If you do not need to build ROCmLibs or already have the library, please skip this.</em></p>
-<p>Make sure the following software is available on your PC. Otherwise, ROCmLibs build may fail:
-1. Visual Studio 2022
-2. Python
-3. Strawberry Perl
-4. CMake
-5. Git
-6. HIP SDK (Mentioned in the first step)
-7. Download <a href="https://github.com/ROCm/rocBLAS">rocBLAS</a> and <a href="https://github.com/ROCm/Tensile">Tensile</a> (Download Tensile 4.38.0 for ROCm 5.7.0 (latest) on Windows)</p>
+<p>Make sure the following software is available on your PC. Otherwise, ROCmLibs build may fail:</p>
+<ol>
+<li>Visual Studio 2022</li>
+<li>Python</li>
+<li>Strawberry Perl</li>
+<li>CMake</li>
+<li>Git</li>
+<li>HIP SDK (Mentioned in the first step)</li>
+<li>Download <a href="https://github.com/ROCm/rocBLAS" rel="external">rocBLAS</a> and <a href="https://github.com/ROCm/Tensile" rel="external">Tensile</a> (Download Tensile 4.38.0 for ROCm 5.7.0 (latest) on Windows)</li>
+</ol>
 <p>Edit line 41 in <code>rdeps.py</code> for rocBLAS. The old repo has an outdated <code>vcpkg</code>, which can cause build failures. Update <code>vcpkg</code> with:</p>
 <div class="highlight"><pre><span></span><code>git<span class="w"> </span>clone<span class="w"> </span>-b<span class="w"> </span><span class="m">2024</span>.02.14<span class="w"> </span>https://github.com/microsoft/vcpkg
 </code></pre></div>
 <p>Download <code>Tensile 4.38.0</code> from the release page.</p>
-<p>Download <a href="https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU-/blob/main/Tensile-fix-fallback-arch-build.patch">Tensile-fix-fallback-arch-build.patch</a>, and place in the <code>Tensile</code> folder. In this example, the path is: <code>C:\ROCm\Tensile-rocm-5.7.0</code>.</p>
+<p>Download <a href="https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU-/blob/main/Tensile-fix-fallback-arch-build.patch" rel="external">Tensile-fix-fallback-arch-build.patch</a>, and place in the <code>Tensile</code> folder. In this example, the path is: <code>C:\ROCm\Tensile-rocm-5.7.0</code>.</p>
 <p>Enter the following line in the terminal opened in <code>Tensile-rocm-5.7.0</code>:</p>
 <div class="highlight"><pre><span></span><code>git<span class="w"> </span>apply<span class="w"> </span>Tensile-fix-fallback-arch-build.patch
 <span class="sb">```</span>text
@@ -5365,7 +5451,7 @@ python<span class="w"> </span>rdeps.py
 </code></pre></div>
 <p>If you encounter any mistake, try to Google and fix it or try it again. Use <code>install.sh -d</code> in Linux.</p>
 <p>Once done, run:</p>
-<div class="highlight"><pre><span></span><code>python<span class="w"> </span>rmake.py<span class="w"> </span>-a<span class="w"> </span><span class="s2">"gfx906;gfx1012"</span><span class="w"> </span>--lazy-library-loading<span class="w"> </span>--no-merge-architectures<span class="w"> </span>-t<span class="w"> </span><span class="s2">"C:\ROCm\Tensile-rocm-5.7.0"</span>
+<div class="highlight"><pre><span></span><code>python<span class="w"> </span>rmake.py<span class="w"> </span>-a<span class="w"> </span><span class="s2">&quot;gfx906;gfx1012&quot;</span><span class="w"> </span>--lazy-library-loading<span class="w"> </span>--no-merge-architectures<span class="w"> </span>-t<span class="w"> </span><span class="s2">&quot;C:\ROCm\Tensile-rocm-5.7.0&quot;</span>
 <span class="sb">```</span>text
 
 Change<span class="w"> </span><span class="sb">`</span>gfx906<span class="p">;</span>gfx1012<span class="sb">`</span><span class="w"> </span>to<span class="w"> </span>your<span class="w"> </span>GPU<span class="w"> </span>LLVM<span class="w"> </span>Target.<span class="w"> </span>If<span class="w"> </span>you<span class="w"> </span>want<span class="w"> </span>to<span class="w"> </span>build<span class="w"> </span>multiple<span class="w"> </span>ones<span class="w"> </span>at<span class="w"> </span>a<span class="w"> </span>time,<span class="w"> </span>make<span class="w"> </span>sure<span class="w"> </span>to<span class="w"> </span>separate<span class="w"> </span>with<span class="w"> </span><span class="sb">`</span><span class="p">;</span><span class="sb">`</span>.
@@ -5380,7 +5466,7 @@ Your<span class="w"> </span>programs<span class="w"> </span>should<span class="w
 
 This<span class="w"> </span>guide<span class="w"> </span>will<span class="w"> </span>walk<span class="w"> </span>you<span class="w"> </span>through<span class="w"> </span>building<span class="w"> </span>rocBLAS<span class="w"> </span>using<span class="w"> </span>the<span class="w"> </span>official<span class="w"> </span>ROCm<span class="w"> </span>documentation.
 
-This<span class="w"> </span>guide<span class="w"> </span>is<span class="w"> </span><span class="k">for</span><span class="w"> </span>users<span class="w"> </span>with<span class="w"> </span>AMD<span class="w"> </span>GPUs<span class="w"> </span>lacking<span class="w"> </span>official<span class="w"> </span>ROCm/<span class="o">[</span>HIP<span class="w"> </span>SDK<span class="o">](</span>https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html<span class="o">)</span><span class="w"> </span>support,<span class="w"> </span>or<span class="w"> </span>those<span class="w"> </span>wanting<span class="w"> </span>to<span class="w"> </span><span class="nb">enable</span><span class="w"> </span>HIP<span class="w"> </span>SDK<span class="w"> </span>support<span class="w"> </span><span class="k">for</span><span class="w"> </span>hip<span class="w"> </span>sdk<span class="w"> </span><span class="m">5</span>.7<span class="w"> </span>and<span class="w"> </span><span class="m">6</span>.1.2<span class="w">  </span>on<span class="w"> </span>Windows<span class="w"> </span><span class="k">for</span><span class="w"> </span>integrated<span class="w"> </span>AMD<span class="w"> </span>GPUs<span class="o">(</span>iGPUs<span class="o">)</span>.<span class="s2">"</span>
+This<span class="w"> </span>guide<span class="w"> </span>is<span class="w"> </span><span class="k">for</span><span class="w"> </span>users<span class="w"> </span>with<span class="w"> </span>AMD<span class="w"> </span>GPUs<span class="w"> </span>lacking<span class="w"> </span>official<span class="w"> </span>ROCm/<span class="o">[</span>HIP<span class="w"> </span>SDK<span class="o">](</span>https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html<span class="o">)</span><span class="w"> </span>support,<span class="w"> </span>or<span class="w"> </span>those<span class="w"> </span>wanting<span class="w"> </span>to<span class="w"> </span><span class="nb">enable</span><span class="w"> </span>HIP<span class="w"> </span>SDK<span class="w"> </span>support<span class="w"> </span><span class="k">for</span><span class="w"> </span>hip<span class="w"> </span>sdk<span class="w"> </span><span class="m">5</span>.7<span class="w"> </span>and<span class="w"> </span><span class="m">6</span>.1.2<span class="w">  </span>on<span class="w"> </span>Windows<span class="w"> </span><span class="k">for</span><span class="w"> </span>integrated<span class="w"> </span>AMD<span class="w"> </span>GPUs<span class="o">(</span>iGPUs<span class="o">)</span>.<span class="s2">&quot;</span>
 
 <span class="s2">If you already have the libraries, you can skip this section!</span>
 
@@ -5417,8 +5503,8 @@ This<span class="w"> </span>guide<span class="w"> </span>is<span class="w"> </sp
 
 <span class="s2">### Determine Your ROCm Version</span>
 
-<span class="s2">* **ROCm 5.7.0:** Follow the instructions for "</span>**For<span class="w"> </span>hip<span class="w"> </span><span class="m">5</span>.7**<span class="s2">" below.</span>
-<span class="s2">* **ROCm 6.1.2:** Follow the instructions for "</span>**For<span class="w"> </span>hip<span class="w"> </span><span class="m">6</span>.1.2**<span class="s2">" below.</span>
+<span class="s2">* **ROCm 5.7.0:** Follow the instructions for &quot;</span>**For<span class="w"> </span>hip<span class="w"> </span><span class="m">5</span>.7**<span class="s2">&quot; below.</span>
+<span class="s2">* **ROCm 6.1.2:** Follow the instructions for &quot;</span>**For<span class="w"> </span>hip<span class="w"> </span><span class="m">6</span>.1.2**<span class="s2">&quot; below.</span>
 
 
 <span class="s2">### Patches for Tensile</span>
@@ -5466,12 +5552,16 @@ This<span class="w"> </span>guide<span class="w"> </span>is<span class="w"> </sp
 </code></pre></div>
 <p>to update the <code>vcpkg</code> version.</p>
 <ul>
-<li><strong>vcpkg Version:</strong> If your vcpkg version was built after April 2023, replace <code>CMakeLists.txt</code> in
+<li>
+<p><strong>vcpkg Version:</strong> If your vcpkg version was built after April 2023, replace <code>CMakeLists.txt</code> in
 <code>Tensile/tree/develop/Tensile/Source/lib/CMakeLists.txt</code> with this
-<a href="https://github.com/ROCm/Tensile/tree/develop/Tensile/Source/lib/CMakeLists.txt">Tensile CMakeLists.txt replacement</a> and place it in the same
-folder (e.g., <code>rocm</code>).</li>
-<li>For more information, see the <a href="https://rocmdocs.amd.com/projects/rocBLAS/en/latest/install/Windows_Install_Guide.html#windows-install">official ROCm
-guide</a>.</li>
+<a href="https://github.com/ROCm/Tensile/tree/develop/Tensile/Source/lib/CMakeLists.txt" rel="external">Tensile CMakeLists.txt replacement</a> and place it in the same
+folder (e.g., <code>rocm</code>).</p>
+</li>
+<li>
+<p>For more information, see the <a href="https://rocmdocs.amd.com/projects/rocBLAS/en/latest/install/Windows_Install_Guide.html#windows-install" rel="external">official ROCm
+guide</a>.</p>
+</li>
 </ul>
 <h3 id="build-with-rdeps-and-rmake">Build with rdeps and rmake</h3>
 <ol>
@@ -5488,7 +5578,7 @@ after<span class="w"> </span><span class="k">done</span><span class="w"> </span>
 
 <span class="sb">```</span>shell
 
-python<span class="w"> </span>rmake.py<span class="w"> </span>-a<span class="w"> </span><span class="s2">"gfx1101;gfx1103"</span><span class="w"> </span>--lazy-library-loading--no-merge-architectures<span class="w"> </span>-t<span class="w"> </span><span class="s2">"C:\rocm\Tensile-rocm-5.7.0"</span>
+python<span class="w"> </span>rmake.py<span class="w"> </span>-a<span class="w"> </span><span class="s2">&quot;gfx1101;gfx1103&quot;</span><span class="w"> </span>--lazy-library-loading--no-merge-architectures<span class="w"> </span>-t<span class="w"> </span><span class="s2">&quot;C:\rocm\Tensile-rocm-5.7.0&quot;</span>
 </code></pre></div>
 <p>(adjust paths and architectures as needed).</p>
 <p><strong>Important:</strong></p>
@@ -5501,28 +5591,30 @@ python<span class="w"> </span>rmake.py<span class="w"> </span>-a<span class="w">
 <p>After successfully building rocBLAS from source, you need to replace the default <code>rocblas.dll</code> with your compiled
 version for your HIP programs to utilize it. Here's how:</p>
 <ol>
-<li><strong>Locate your Compiled Files:</strong></li>
+<li>
+<p><strong>Locate your Compiled Files:</strong></p>
+<ul>
 <li><code>rocblas.dll</code>: Located in <code>C:\ROCM\rocBLAS-rocm-5.7.0\build\release\staging\</code> (or a similar path based on
 your build location).</li>
+</ul>
+</li>
 <li>
 <p>Tensile data files: Found within <code>C:\ROCM\rocBLAS-rocm-5.7.0\build\release\Tensile\library\</code> (adjust the
 path if needed).</p>
 </li>
 <li>
 <p><strong>Replace the Default rocBLAS:</strong></p>
-</li>
-<li>
-<p>Copy <code>rocblas.dll</code>  to <code>C:\Program Files\AMD\ROCm\5.7\bin</code>. This is where the HIP SDK looks for it by
-default.( make sure to back up the original rocblas.dll )</p>
+<ul>
+<li>Copy <code>rocblas.dll</code>  to <code>C:\Program Files\AMD\ROCm\5.7\bin</code>. This is where the HIP SDK looks for it by
+default.( make sure to back up the original rocblas.dll )</li>
+</ul>
 </li>
 <li>
 <p><strong>Place Tensile Data Files:</strong></p>
-</li>
-<li>
-<p>Navigate to <code>C:\Program Files\AMD\ROCm\5.7\bin\rocblas\</code></p>
-</li>
-<li>
-<p>Replace the <code>library</code> with new build ( back up the original library by rename to different name ,eg ,bklibrary).  This is where you should place all the Tensile data files from your build directory.</p>
+<ul>
+<li>Navigate to <code>C:\Program Files\AMD\ROCm\5.7\bin\rocblas\</code></li>
+<li>Replace the <code>library</code> with new build ( back up the original library by rename to different name ,eg ,bklibrary).  This is where you should place all the Tensile data files from your build directory.</li>
+</ul>
 </li>
 <li>
 <p><strong>Test Your HIP Program:</strong></p>
@@ -5532,18 +5624,24 @@ Tensile data files.</li>
 </ul>
 </li>
 </ol>
-<p><strong>Important Notes:</strong>
-* For ROCm 6.1.2, change the path to <code>C:\Program Files\AMD\ROCm\6.1\bin\</code>.
-* Always double-check the paths to ensure they match your installation configuration.
-* Make sure the ROCm version in the <code>bin</code> directory matches the version of rocBLAS you built.</p>
+<p><strong>Important Notes:</strong></p>
+<ul>
+<li>For ROCm 6.1.2, change the path to <code>C:\Program Files\AMD\ROCm\6.1\bin\</code>.</li>
+<li>Always double-check the paths to ensure they match your installation configuration.</li>
+<li>Make sure the ROCm version in the <code>bin</code> directory matches the version of rocBLAS you built.</li>
+</ul>
 <h3 id="note-editing-tensilecommonpy">Note: Editing Tensile/Common.py</h3>
 <p>This file contains general parameters used by the Tensile library. To ensure compatibility with your GPU, you need
 to update two specific settings.Update the value of <code>" globalParameters["SupportedISA"]"</code>and <code>"CACHED_ASM_CAPS"</code> with your<code>gpu ISA and info</code> .and choose the similar gpu achetecture. eg <code>RND2 for gfx1031 ,RND2 for gfx1032</code>, then copy and put below with your gpu number and others available gpu data .For hip sdk 6.1.2 , <code>CACHED_ASM_CAPS</code> info move to tensile/AsmCaps.py, also edit architectureMap from line299 to 310 , add your arch information .map your arch information to correct logic file .however , some optimized logic don't exist in the offoicial release. then we need to creat it.otherwilse ,it will creat a fallback no optimized rocblas and library.</p>
 <p><strong>Here's a step-by-step guide:</strong></p>
 <ol>
-<li><strong>Choose Your Architecture:</strong></li>
+<li>
+<p><strong>Choose Your Architecture:</strong></p>
+<ul>
 <li>Select an existing architecture folder within <code>rocBLAS\library\src\blas3\Tensile\Logic\asm_full</code> (e.g.,
 <code>navi21</code>). This will serve as a template for your new architecture.</li>
+</ul>
+</li>
 <li>
 <p>Create a new folder with the name of your target architecture (e.g., <code>navi22</code>).</p>
 </li>
@@ -5555,14 +5653,18 @@ to update two specific settings.Update the value of <code>" globalParameters["Su
 </li>
 <li>
 <p><strong>Modify Files:</strong></p>
-</li>
+<ul>
 <li>Open the copied files in a code editor (like VS Code or Visual Studio).</li>
 <li>Search for instances of <code>navi21</code> and replace them with <code>navi22</code>.</li>
 <li>Update any <code>gfx1030</code> references to <code>gfx1031</code>  (or your target GPU's identifier).</li>
 <li>Find lines containing <code>ISA: [10, 3, 0]</code> and replace them with <code>ISA: [10, 3, 1]</code>. (Remember to adjust the ISA
 code according to your GPU)</li>
-<li>"Rename all files within the new folder to reflect your architecture name (e.g., change 'navi21' to
-'navi22'). You can use a file renaming tool like 'File Rename APP', a free application available in the Windows Store, for this task."</li>
+</ul>
+</li>
+<li>
+<p>"Rename all files within the new folder to reflect your architecture name (e.g., change 'navi21' to
+'navi22'). You can use a file renaming tool like 'File Rename APP', a free application available in the Windows Store, for this task."</p>
+</li>
 <li>
 <p>if build failed ,that's because ROCm architectures have different capabilities. You need to ensure your <code>rocblas</code> is tailored to each
 architecture you're targeting:</p>
@@ -5580,9 +5682,11 @@ defined. Carefully review it and remove any unsupported calculations.</li>
 </li>
 <li>
 <p><strong>Use Your New Architecture:</strong></p>
-</li>
+<ul>
 <li>In <code>Tensile/Common.py</code>, update <code>"CACHED_ASM_CAPS"</code> or the relevant entries in  <code>architectureMap</code> to reference
 your new <code>navi22</code> folder.</li>
+</ul>
+</li>
 </ol>
 <p><strong>Important Notes:</strong></p>
 <ul>
@@ -5591,26 +5695,34 @@ your new <code>navi22</code> folder.</li>
 <p><strong>(Skip this for HIP 5.7, Necessary for HIP 6.1.2)</strong></p>
 <p><strong>Key Changes:</strong></p>
 <ul>
-<li><strong>Search for <code>gfx1030</code>:</strong> Begin by searching within both the Tensile and rocBLAS folders for instances of
-<code>gfx1030</code>. This identifier represents a gfx1030 GPU architecture.</li>
-<li><strong>Replace with Your Target Architecture:</strong> Replace all occurrences of <code>gfx1030</code> with the corresponding code for
-your desired GPU architecture (e.g., <code>gfx1031</code>).</li>
+<li>
+<p><strong>Search for <code>gfx1030</code>:</strong> Begin by searching within both the Tensile and rocBLAS folders for instances of
+<code>gfx1030</code>. This identifier represents a gfx1030 GPU architecture.</p>
+</li>
+<li>
+<p><strong>Replace with Your Target Architecture:</strong> Replace all occurrences of <code>gfx1030</code> with the corresponding code for
+your desired GPU architecture (e.g., <code>gfx1031</code>).</p>
+</li>
 </ul>
 <p><strong>Important Files to Modify:</strong></p>
 <ul>
-<li><strong>Tensile:</strong> Within the Tensile folder, make changes to:</li>
+<li>
+<p><strong>Tensile:</strong> Within the Tensile folder, make changes to:</p>
+<ul>
 <li><code>CMakeLists.txt</code>: This file configures the build process and needs adjustments for new architectures.</li>
 <li><code>AMDGPU.hpp</code>: Defines the architecture-specific interface.</li>
-<li>
-<p><code>PlaceholderLibrary.hpp</code>, <code>Predicaters.hpp</code>, <code>OclUtiles.cpp</code>: These files contain code related to specific
-functionalities, which might require modifications for your target GPU.</p>
+<li><code>PlaceholderLibrary.hpp</code>, <code>Predicaters.hpp</code>, <code>OclUtiles.cpp</code>: These files contain code related to specific
+functionalities, which might require modifications for your target GPU.</li>
+</ul>
 </li>
 <li>
 <p><strong>rocBLAS:</strong> In the rocBLAS folder:</p>
-</li>
+<ul>
 <li><code>CMakeLists.txt</code>: Similar to Tensile, update this file for your new architecture.</li>
 <li><code>handle.cpp</code>, <code>tensile_host.cpp</code>, <code>handle.hpp</code>: These files are likely involved in communication and
 interactions between rocBLAS and the GPU.</li>
+</ul>
+</li>
 </ul>
 <p><strong>Caution:</strong></p>
 <ul>
@@ -5620,11 +5732,11 @@ interactions between rocBLAS and the GPU.</li>
 <p>For maximum performance optimization, delve deeper into Tensile's logic files. Examples are provided in
 <code>rocBLAS\library\src\blas3\Tensile\Logic\asm_full</code>.</p>
 <p>For truly optimized libraries, you'll need to
-fine-tune these logic files specifically for your target hardware.The <a href="https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/wiki/Tensile-tuning-Guide">Tensile Tuning
+fine-tune these logic files specifically for your target hardware.The <a href="https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/wiki/Tensile-tuning-Guide" rel="external">Tensile Tuning
 Guide</a> provides practical guidance and techniques for start this process. Keep in mind that the tuning process requires patience, time, and a willingness to delve into Tensile's inner workings.</p>
-<p>More detail can be found in <a href="https://github.com/ROCm/Tensile/tree/develop/tuning">tuning</a> ,
-and tensile <a href="https://github.com/ROCm/Tensile/blob/develop/tuning_docs/tensile_tuning.tex">tuning .tex</a> ,
-A PDF version is available in the <a href="https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/blob/main/tensile_tuning.pdf">tensile tuning guide</a></p>
+<p>More detail can be found in <a href="https://github.com/ROCm/Tensile/tree/develop/tuning" rel="external">tuning</a> ,
+and tensile <a href="https://github.com/ROCm/Tensile/blob/develop/tuning_docs/tensile_tuning.tex" rel="external">tuning .tex</a> ,
+A PDF version is available in the <a href="https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/blob/main/tensile_tuning.pdf" rel="external">tensile tuning guide</a></p>
 <p>Please feel welcome to edit this post and contribute optimized logic links. Remember to carefully consider the
 impact of any edits or additions.</p>
 
@@ -5750,10 +5862,10 @@ impact of any edits or additions.</p>
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.footer", "navigation.indexes", "navigation.instant", "navigation.instant.preview", "navigation.path", "navigation.sections", "navigation.tabs", "navigation.top", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.footer", "navigation.indexes", "navigation.instant", "navigation.instant.preview", "navigation.path", "navigation.sections", "navigation.tabs", "navigation.top", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../assets/javascripts/bundle.64ff5bb9.min.js"></script>
       
     
   </body>

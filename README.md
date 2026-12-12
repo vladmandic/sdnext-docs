@@ -2,7 +2,7 @@
 
 # SD.Next Documentation
 
-Built using [MkDocs](https://www.mkdocs.org/) and [Material](https://squidfunk.github.io/mkdocs-material/)  
+Built using [MkDocs NG](https://mkdocs-ng.org/) and [MkDocs NG Material](https://material.mkdocs-ng.org/)
 
 - Rebuild using `build.sh`  
 - Run live server using `serve.sh`  

@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../favicon.ico">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+      <meta name="generator" content="mkdocs-1.12.0, mkdocs-material-9.8.2">
     
     
       
@@ -31,10 +31,10 @@
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -570,6 +570,8 @@
       
         
       
+        
+      
     
     
     
@@ -639,6 +641,34 @@
     
   
     Quick Notes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Compare/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    App Comparison
   
 
     
@@ -4769,6 +4799,48 @@
 
 
 
+  
+
+
+  <nav class="md-path" aria-label="Navigation" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href=".." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Quick Start
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../Model-Loading/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Models
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
 
               
               <article class="md-content__inner md-typeset">
@@ -4784,7 +4856,7 @@
 <p>SD.Next supports video creation using the top-level <strong>Video</strong> tab.  </p>
 <div class="admonition warning">
 <p class="admonition-title">Important</p>
-<p>Video support requires <a href="https://ffmpeg.org/">ffmpeg</a> to be installed and available in the <code>PATH</code></p>
+<p>Video support requires <a href="https://ffmpeg.org/" rel="external">ffmpeg</a> to be installed and available in the <code>PATH</code></p>
 </div>
 <div class="admonition warning">
 <p class="admonition-title">Important</p>
@@ -4821,14 +4893,18 @@ For example, most video models generate at native 24 FPS, but you can add 1-fram
 <p><strong>Upscale</strong></p>
 <p>Use standard or custom upscalers to increase the resolution of generated frames before video encoding<br />
 Currently compatible families of upscalers include <strong>ChaiNNer</strong> and <strong>Spandrel</strong> engines  </p>
-<p>Recommended upscalers are low-latency upscalers that can upscale frames in near-real-time, otherwise upscaling may take significant time and resources:
-- Spandrel <em>SAFMN</em> and <em>RealSAFMN</em> families of upscalers
-- ChaiNNer <em>RealESRGAN Compact</em> family of upscalers</p>
+<p>Recommended upscalers are low-latency upscalers that can upscale frames in near-real-time, otherwise upscaling may take significant time and resources:</p>
+<ul>
+<li>Spandrel <em>SAFMN</em> and <em>RealSAFMN</em> families of upscalers</li>
+<li>ChaiNNer <em>RealESRGAN Compact</em> family of upscalers</li>
+</ul>
 <h3 id="extras">Extras</h3>
 <p>Additional extensions that can run preprocessing or postprocessing steps</p>
-<p>Examples:
-- NudeNet: blur nudity in generated video frames before video encoding
-- Prompt Enhance: use LLM to enhance your short prompts</p>
+<p>Examples:</p>
+<ul>
+<li>NudeNet: blur nudity in generated video frames before video encoding</li>
+<li>Prompt Enhance: use LLM to enhance your short prompts</li>
+</ul>
 <h2 id="ui-model-tabs">UI: Model Tabs</h2>
 <ul>
 <li><a href="./#base-models"><strong>Base Models</strong></a><br />
@@ -4842,18 +4918,20 @@ Currently compatible families of upscalers include <strong>ChaiNNer</strong> and
   See <a href="../FramePack/">FramePack wiki</a> for more details</li>
 </ul>
 <h2 id="base-models">Base Models</h2>
-<p>Base models supported by SD.Next include the following model families:
-- <strong>Hunyuan</strong>
-- <strong>WAN</strong>
-- <strong>SkyReels</strong>
-- <strong>Mochi</strong>
-- <strong>Latte</strong>
-- <strong>Allegro</strong>
-- <strong>Cog</strong>
-- <strong>Cosmos</strong>
-- <strong>Sana</strong>
-- <strong>Kandinsky</strong>
-- <strong>Veo</strong></p>
+<p>Base models supported by SD.Next include the following model families:</p>
+<ul>
+<li><strong>Hunyuan</strong></li>
+<li><strong>WAN</strong></li>
+<li><strong>SkyReels</strong></li>
+<li><strong>Mochi</strong></li>
+<li><strong>Latte</strong></li>
+<li><strong>Allegro</strong></li>
+<li><strong>Cog</strong></li>
+<li><strong>Cosmos</strong></li>
+<li><strong>Sana</strong></li>
+<li><strong>Kandinsky</strong></li>
+<li><strong>Veo</strong></li>
+</ul>
 <p>And each family includes multiple model versions and variants  </p>
 <p>Each model is marked as either <strong>T2V</strong> (text-to-video), <strong>I2V</strong> (image-to-video), or <strong>FLF2V</strong> (frame-to-frame video)<br />
 Depending on which model you select and load, the UI will automatically switch to the appropriate workflow for that model type  </p>
@@ -4890,25 +4968,25 @@ For example, to change <em>Sampler Shift</em>, select the matching sampler for t
 <tbody>
 <tr>
 <td>Hunyuan</td>
-<td><a href="https://huggingface.co/tencent/HunyuanVideo">HunyuanVideo</a></td>
+<td><a href="https://huggingface.co/tencent/HunyuanVideo" rel="external">HunyuanVideo</a></td>
 <td>T2V</td>
 <td>40.9GB</td>
 <td>1280x720</td>
 <td>Euler FlowMatch</td>
 <td>Frames:129 CFG:6.0 Steps:50</td>
 <td></td>
-<td><a href="https://huggingface.co/tencent/HunyuanVideo/blob/main/LICENSE">Proprietary</a></td>
+<td><a href="https://huggingface.co/tencent/HunyuanVideo/blob/main/LICENSE" rel="external">Proprietary</a></td>
 </tr>
 <tr>
 <td>Hunyuan</td>
-<td><a href="https://huggingface.co/tencent/HunyuanVideo-I2V">HunyuanVideo</a></td>
+<td><a href="https://huggingface.co/tencent/HunyuanVideo-I2V" rel="external">HunyuanVideo</a></td>
 <td>I2V</td>
 <td>59.2GB</td>
 <td>1280x720</td>
 <td>Euler FlowMatch</td>
 <td>Frames:129 CFG:1.0 Steps:50</td>
 <td></td>
-<td><a href="https://huggingface.co/tencent/HunyuanVideo-I2V/blob/main/LICENSE">Proprietary</a></td>
+<td><a href="https://huggingface.co/tencent/HunyuanVideo-I2V/blob/main/LICENSE" rel="external">Proprietary</a></td>
 </tr>
 <tr>
 <td>HunyuanVideo</td>
@@ -4956,7 +5034,7 @@ For example, to change <em>Sampler Shift</em>, select the matching sampler for t
 </tr>
 <tr>
 <td>WAN21</td>
-<td><a href="https://huggingface.co/Wan-AI/Wan2.1-T2V-1.3B">WAN 2.1 1.3B</a></td>
+<td><a href="https://huggingface.co/Wan-AI/Wan2.1-T2V-1.3B" rel="external">WAN 2.1 1.3B</a></td>
 <td>T2V</td>
 <td>28.2GB</td>
 <td>832x480</td>
@@ -4967,7 +5045,7 @@ For example, to change <em>Sampler Shift</em>, select the matching sampler for t
 </tr>
 <tr>
 <td>WAN21</td>
-<td><a href="https://huggingface.co/Wan-AI/Wan2.1-T2V-14B">WAN 2.1 14B</a></td>
+<td><a href="https://huggingface.co/Wan-AI/Wan2.1-T2V-14B" rel="external">WAN 2.1 14B</a></td>
 <td>T2V</td>
 <td>78.1GB</td>
 <td>1280x720</td>
@@ -4978,7 +5056,7 @@ For example, to change <em>Sampler Shift</em>, select the matching sampler for t
 </tr>
 <tr>
 <td>WAN21</td>
-<td><a href="https://huggingface.co/Wan-AI/Wan2.1-I2V-14B-480P">WAN 2.1 14B 480p</a></td>
+<td><a href="https://huggingface.co/Wan-AI/Wan2.1-I2V-14B-480P" rel="external">WAN 2.1 14B 480p</a></td>
 <td>I2V</td>
 <td></td>
 <td>832x480</td>
@@ -4989,7 +5067,7 @@ For example, to change <em>Sampler Shift</em>, select the matching sampler for t
 </tr>
 <tr>
 <td>WAN21</td>
-<td><a href="https://huggingface.co/Wan-AI/Wan2.1-I2V-14B-720P">WAN 2.1 14B 720p</a></td>
+<td><a href="https://huggingface.co/Wan-AI/Wan2.1-I2V-14B-720P" rel="external">WAN 2.1 14B 720p</a></td>
 <td>I2V</td>
 <td></td>
 <td>1280x720</td>
@@ -5000,7 +5078,7 @@ For example, to change <em>Sampler Shift</em>, select the matching sampler for t
 </tr>
 <tr>
 <td>WAN21</td>
-<td><a href="https://huggingface.co/Wan-AI/Wan2.1-FLF2V-14B-720P">WAN 2.1 14B 720p</a></td>
+<td><a href="https://huggingface.co/Wan-AI/Wan2.1-FLF2V-14B-720P" rel="external">WAN 2.1 14B 720p</a></td>
 <td>FLF2V</td>
 <td></td>
 <td>1280x720</td>
@@ -5011,7 +5089,7 @@ For example, to change <em>Sampler Shift</em>, select the matching sampler for t
 </tr>
 <tr>
 <td>WAN21</td>
-<td><a href="https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B-Diffusers">WAN 2.2 5B</a></td>
+<td><a href="https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B-Diffusers" rel="external">WAN 2.2 5B</a></td>
 <td>T2V/I2V</td>
 <td></td>
 <td>1280x720</td>
@@ -5022,7 +5100,7 @@ For example, to change <em>Sampler Shift</em>, select the matching sampler for t
 </tr>
 <tr>
 <td>WAN21</td>
-<td><a href="https://huggingface.co/Wan-AI/Wan2.2-T2V-A14B-Diffusers">WAN 2.2 A14B</a></td>
+<td><a href="https://huggingface.co/Wan-AI/Wan2.2-T2V-A14B-Diffusers" rel="external">WAN 2.2 A14B</a></td>
 <td>T2V/I2V</td>
 <td></td>
 <td>1280x720</td>
@@ -5033,7 +5111,7 @@ For example, to change <em>Sampler Shift</em>, select the matching sampler for t
 </tr>
 <tr>
 <td>WAN21</td>
-<td><a href="https://huggingface.co/linoyts/Wan2.2-VACE-Fun-14B-diffusers">WAN 2.2 14B VACE</a></td>
+<td><a href="https://huggingface.co/linoyts/Wan2.2-VACE-Fun-14B-diffusers" rel="external">WAN 2.2 14B VACE</a></td>
 <td>T2V/I2V</td>
 <td></td>
 <td>1280x720</td>
@@ -5044,172 +5122,172 @@ For example, to change <em>Sampler Shift</em>, select the matching sampler for t
 </tr>
 <tr>
 <td>LTXVideo</td>
-<td><a href="https://huggingface.co/Lightricks/LTX-Video">LTXVideo 0.9.0</a></td>
+<td><a href="https://huggingface.co/Lightricks/LTX-Video" rel="external">LTXVideo 0.9.0</a></td>
 <td>T2V</td>
 <td></td>
 <td>704x480</td>
 <td>Euler FlowMatch</td>
 <td>Frames:161 Steps:50</td>
 <td></td>
-<td><a href="https://huggingface.co/Lightricks/LTX-Video/blob/main/ltx-video-2b-v0.9.license.txt">Proprietary</a></td>
+<td><a href="https://huggingface.co/Lightricks/LTX-Video/blob/main/ltx-video-2b-v0.9.license.txt" rel="external">Proprietary</a></td>
 </tr>
 <tr>
 <td>LTXVideo</td>
-<td><a href="https://huggingface.co/Lightricks/LTX-Video">LTXVideo 0.9.0</a></td>
+<td><a href="https://huggingface.co/Lightricks/LTX-Video" rel="external">LTXVideo 0.9.0</a></td>
 <td>I2V</td>
 <td></td>
 <td>704x480</td>
 <td>Euler FlowMatch</td>
 <td>Frames:161 Steps:50</td>
 <td></td>
-<td><a href="https://huggingface.co/Lightricks/LTX-Video/blob/main/ltx-video-2b-v0.9.license.txt">Proprietary</a></td>
+<td><a href="https://huggingface.co/Lightricks/LTX-Video/blob/main/ltx-video-2b-v0.9.license.txt" rel="external">Proprietary</a></td>
 </tr>
 <tr>
 <td>LTXVideo</td>
-<td><a href="https://huggingface.co/Lightricks/LTX-Video">LTXVideo 0.9.1</a></td>
+<td><a href="https://huggingface.co/Lightricks/LTX-Video" rel="external">LTXVideo 0.9.1</a></td>
 <td>T2V</td>
 <td>24.1GB</td>
 <td>704x512</td>
 <td>Euler FlowMatch</td>
 <td>Frames:161 CFG:3 Steps:50</td>
 <td></td>
-<td><a href="https://huggingface.co/Lightricks/LTX-Video/blob/main/ltx-video-2b-v0.9.1.license.txt">Proprietary</a></td>
+<td><a href="https://huggingface.co/Lightricks/LTX-Video/blob/main/ltx-video-2b-v0.9.1.license.txt" rel="external">Proprietary</a></td>
 </tr>
 <tr>
 <td>LTXVideo</td>
-<td><a href="https://huggingface.co/Lightricks/LTX-Video">LTXVideo 0.9.1</a></td>
+<td><a href="https://huggingface.co/Lightricks/LTX-Video" rel="external">LTXVideo 0.9.1</a></td>
 <td>I2V</td>
 <td>24.1GB</td>
 <td>704x512</td>
 <td>Euler FlowMatch</td>
 <td>Frames:161 CFG:3 Steps:50</td>
 <td></td>
-<td><a href="https://huggingface.co/Lightricks/LTX-Video/blob/main/ltx-video-2b-v0.9.1.license.txt">Proprietary</a></td>
+<td><a href="https://huggingface.co/Lightricks/LTX-Video/blob/main/ltx-video-2b-v0.9.1.license.txt" rel="external">Proprietary</a></td>
 </tr>
 <tr>
 <td>LTXVideo</td>
-<td><a href="https://huggingface.co/Lightricks/LTX-Video">LTXVideo 0.9.5</a></td>
+<td><a href="https://huggingface.co/Lightricks/LTX-Video" rel="external">LTXVideo 0.9.5</a></td>
 <td>T2V</td>
 <td>24.8GB</td>
 <td>768x512</td>
 <td>Euler FlowMatch</td>
 <td>Frames:161 Steps:40</td>
 <td></td>
-<td><a href="https://huggingface.co/Lightricks/LTX-Video/blob/main/ltx-video-2b-v0.9.5.license.txt">Proprietary</a></td>
+<td><a href="https://huggingface.co/Lightricks/LTX-Video/blob/main/ltx-video-2b-v0.9.5.license.txt" rel="external">Proprietary</a></td>
 </tr>
 <tr>
 <td>LTXVideo</td>
-<td><a href="https://huggingface.co/Lightricks/LTX-Video">LTXVideo 0.9.5</a></td>
+<td><a href="https://huggingface.co/Lightricks/LTX-Video" rel="external">LTXVideo 0.9.5</a></td>
 <td>I2V</td>
 <td></td>
 <td>768x512</td>
 <td>Euler FlowMatch</td>
 <td>Frames:161 Steps:40</td>
 <td></td>
-<td><a href="https://huggingface.co/Lightricks/LTX-Video/blob/main/ltx-video-2b-v0.9.5.license.txt">Proprietary</a></td>
+<td><a href="https://huggingface.co/Lightricks/LTX-Video/blob/main/ltx-video-2b-v0.9.5.license.txt" rel="external">Proprietary</a></td>
 </tr>
 <tr>
 <td>LTXVideo</td>
-<td><a href="https://huggingface.co/Lightricks/LTX-Video">LTXVideo 0.9.6 2B</a></td>
+<td><a href="https://huggingface.co/Lightricks/LTX-Video" rel="external">LTXVideo 0.9.6 2B</a></td>
 <td>T2V</td>
 <td></td>
 <td>768x512</td>
 <td>Euler FlowMatch</td>
 <td>Frames:161 Steps:50</td>
 <td></td>
-<td><a href="https://huggingface.co/Lightricks/LTX-Video/blob/main/LTX-Video-Open-Weights-License-0.X.txt">Proprietary</a></td>
+<td><a href="https://huggingface.co/Lightricks/LTX-Video/blob/main/LTX-Video-Open-Weights-License-0.X.txt" rel="external">Proprietary</a></td>
 </tr>
 <tr>
 <td>LTXVideo</td>
-<td><a href="https://huggingface.co/Lightricks/LTX-Video">LTXVideo 0.9.6 2B Distilled</a></td>
+<td><a href="https://huggingface.co/Lightricks/LTX-Video" rel="external">LTXVideo 0.9.6 2B Distilled</a></td>
 <td>T2V</td>
 <td></td>
 <td>768x512</td>
 <td>Euler FlowMatch</td>
 <td>Frames:161 Steps:8</td>
 <td></td>
-<td><a href="https://huggingface.co/Lightricks/LTX-Video/blob/main/LTX-Video-Open-Weights-License-0.X.txt">Proprietary</a></td>
+<td><a href="https://huggingface.co/Lightricks/LTX-Video/blob/main/LTX-Video-Open-Weights-License-0.X.txt" rel="external">Proprietary</a></td>
 </tr>
 <tr>
 <td>LTXVideo</td>
-<td><a href="https://huggingface.co/Lightricks/LTX-Video">LTXVideo 0.9.7 13B</a></td>
+<td><a href="https://huggingface.co/Lightricks/LTX-Video" rel="external">LTXVideo 0.9.7 13B</a></td>
 <td>T2V/I2V/V2V</td>
 <td>46.3GB</td>
 <td>768x512</td>
 <td>Euler FlowMatch</td>
 <td>Frames:161 Steps:50</td>
 <td></td>
-<td><a href="https://huggingface.co/Lightricks/LTX-Video/blob/main/LTX-Video-Open-Weights-License-0.X.txt">Proprietary</a></td>
+<td><a href="https://huggingface.co/Lightricks/LTX-Video/blob/main/LTX-Video-Open-Weights-License-0.X.txt" rel="external">Proprietary</a></td>
 </tr>
 <tr>
 <td>LTXVideo</td>
-<td><a href="https://huggingface.co/Lightricks/LTX-Video">LTXVideo 0.9.8 13B</a></td>
+<td><a href="https://huggingface.co/Lightricks/LTX-Video" rel="external">LTXVideo 0.9.8 13B</a></td>
 <td>T2V/I2V/V2V</td>
 <td>46.3GB</td>
 <td>768x512</td>
 <td>Euler FlowMatch</td>
 <td>Frames:161 Steps:50</td>
 <td></td>
-<td><a href="https://huggingface.co/Lightricks/LTX-Video/blob/main/LTX-Video-Open-Weights-License-0.X.txt">Proprietary</a></td>
+<td><a href="https://huggingface.co/Lightricks/LTX-Video/blob/main/LTX-Video-Open-Weights-License-0.X.txt" rel="external">Proprietary</a></td>
 </tr>
 <tr>
 <td>LTXVideo</td>
-<td><a href="https://huggingface.co/Lightricks/LTX-2">LTXVideo 2.0 19B Dev</a></td>
+<td><a href="https://huggingface.co/Lightricks/LTX-2" rel="external">LTXVideo 2.0 19B Dev</a></td>
 <td>T2V/I2V</td>
 <td>63.0GB</td>
 <td>1024x576</td>
 <td>Euler FlowMatch</td>
 <td>Frames:121 CFG:3.0 Steps:30</td>
 <td>Audio at 24kHz</td>
-<td><a href="https://github.com/Lightricks/LTX-2/blob/main/LICENSE.md">LTX-2 Community</a></td>
+<td><a href="https://github.com/Lightricks/LTX-2/blob/main/LICENSE.md" rel="external">LTX-2 Community</a></td>
 </tr>
 <tr>
 <td>LTXVideo</td>
-<td><a href="https://huggingface.co/Lightricks/LTX-2.3">LTXVideo 2.3 22B</a></td>
+<td><a href="https://huggingface.co/Lightricks/LTX-2.3" rel="external">LTXVideo 2.3 22B</a></td>
 <td>T2V/I2V/V2V</td>
 <td>71.7GB</td>
 <td>1024x576</td>
 <td>Euler FlowMatch</td>
 <td>Frames:121 CFG:3.0 Steps:30</td>
 <td>SDNQ-4Bit rows</td>
-<td><a href="https://github.com/Lightricks/LTX-2/blob/main/LICENSE.md">LTX-2 Community</a></td>
+<td><a href="https://github.com/Lightricks/LTX-2/blob/main/LICENSE.md" rel="external">LTX-2 Community</a></td>
 </tr>
 <tr>
 <td>LTXVideo</td>
-<td><a href="https://huggingface.co/Lightricks/LTX-2.3">LTXVideo 2.3 22B Distilled</a></td>
+<td><a href="https://huggingface.co/Lightricks/LTX-2.3" rel="external">LTXVideo 2.3 22B Distilled</a></td>
 <td>T2V/I2V/V2V</td>
 <td>71.7GB</td>
 <td>1024x576</td>
 <td>Euler FlowMatch</td>
 <td>Frames:121 CFG:1.0 Steps:8</td>
 <td>SDNQ-4Bit rows</td>
-<td><a href="https://github.com/Lightricks/LTX-2/blob/main/LICENSE.md">LTX-2 Community</a></td>
+<td><a href="https://github.com/Lightricks/LTX-2/blob/main/LICENSE.md" rel="external">LTX-2 Community</a></td>
 </tr>
 <tr>
 <td>LTXVideo</td>
-<td><a href="https://huggingface.co/Lightricks/LTX-2.5">LTXVideo 2.5 22B Dev</a></td>
+<td><a href="https://huggingface.co/Lightricks/LTX-2.5" rel="external">LTXVideo 2.5 22B Dev</a></td>
 <td>T2V/I2V/V2V</td>
 <td>72.0GB</td>
 <td>1024x576</td>
 <td>Euler FlowMatch</td>
 <td>Frames:121 CFG:3.0 Steps:30</td>
 <td>Gated download</td>
-<td><a href="https://github.com/Lightricks/LTX-2/blob/main/LICENSE.md">LTX-2 Community</a></td>
+<td><a href="https://github.com/Lightricks/LTX-2/blob/main/LICENSE.md" rel="external">LTX-2 Community</a></td>
 </tr>
 <tr>
 <td>LTXVideo</td>
-<td><a href="https://huggingface.co/Lightricks/LTX-2.5">LTXVideo 2.5 22B Distilled</a></td>
+<td><a href="https://huggingface.co/Lightricks/LTX-2.5" rel="external">LTXVideo 2.5 22B Distilled</a></td>
 <td>T2V/I2V/V2V</td>
 <td>72.0GB</td>
 <td>1024x576</td>
 <td>Euler FlowMatch</td>
 <td>Frames:121 CFG:1.0 Steps:8</td>
 <td>Gated download</td>
-<td><a href="https://github.com/Lightricks/LTX-2/blob/main/LICENSE.md">LTX-2 Community</a></td>
+<td><a href="https://github.com/Lightricks/LTX-2/blob/main/LICENSE.md" rel="external">LTX-2 Community</a></td>
 </tr>
 <tr>
 <td>CogVideoX</td>
-<td><a href="https://huggingface.co/zai-org/CogVideoX-2b">CogVideoX 1.0 2B</a></td>
+<td><a href="https://huggingface.co/zai-org/CogVideoX-2b" rel="external">CogVideoX 1.0 2B</a></td>
 <td>T2V</td>
 <td></td>
 <td>720x480</td>
@@ -5220,51 +5298,51 @@ For example, to change <em>Sampler Shift</em>, select the matching sampler for t
 </tr>
 <tr>
 <td>CogVideoX</td>
-<td><a href="https://huggingface.co/zai-org/CogVideoX-5b">CogVideoX 1.0 5B</a></td>
+<td><a href="https://huggingface.co/zai-org/CogVideoX-5b" rel="external">CogVideoX 1.0 5B</a></td>
 <td>T2V</td>
 <td></td>
 <td>720x480</td>
 <td>Cog DDIM</td>
 <td>Frames:49 CFG:6.0 Steps:50</td>
 <td></td>
-<td><a href="https://huggingface.co/zai-org/CogVideoX-5b/blob/main/LICENSE">Proprietary</a></td>
+<td><a href="https://huggingface.co/zai-org/CogVideoX-5b/blob/main/LICENSE" rel="external">Proprietary</a></td>
 </tr>
 <tr>
 <td>CogVideoX</td>
-<td><a href="https://huggingface.co/zai-org/CogVideoX-5b-I2V">CogVideoX 1.0 5B</a></td>
+<td><a href="https://huggingface.co/zai-org/CogVideoX-5b-I2V" rel="external">CogVideoX 1.0 5B</a></td>
 <td>I2V</td>
 <td></td>
 <td>720x480</td>
 <td>Cog DDIM</td>
 <td>Frames:49 CFG:6.0 Steps:50</td>
 <td></td>
-<td><a href="https://huggingface.co/zai-org/CogVideoX-5b-I2V/blob/main/LICENSE">Proprietary</a></td>
+<td><a href="https://huggingface.co/zai-org/CogVideoX-5b-I2V/blob/main/LICENSE" rel="external">Proprietary</a></td>
 </tr>
 <tr>
 <td>CogVideoX</td>
-<td><a href="https://huggingface.co/zai-org/CogVideoX1.5-5B">CogVideoX 1.5 5B</a></td>
+<td><a href="https://huggingface.co/zai-org/CogVideoX1.5-5B" rel="external">CogVideoX 1.5 5B</a></td>
 <td>T2V</td>
 <td>30.3GB</td>
 <td>1360x768</td>
 <td>Cog DDIM</td>
 <td>Frames:81 CFG:6.0 Steps:50</td>
 <td>Issue: blank output</td>
-<td><a href="https://huggingface.co/zai-org/CogVideoX1.5-5B/blob/main/LICENSE">Proprietary</a></td>
+<td><a href="https://huggingface.co/zai-org/CogVideoX1.5-5B/blob/main/LICENSE" rel="external">Proprietary</a></td>
 </tr>
 <tr>
 <td>CogVideoX</td>
-<td><a href="https://huggingface.co/zai-org/CogVideoX1.5-5B-I2V">CogVideoX 1.5 5B</a></td>
+<td><a href="https://huggingface.co/zai-org/CogVideoX1.5-5B-I2V" rel="external">CogVideoX 1.5 5B</a></td>
 <td>I2V</td>
 <td></td>
 <td>1360x768</td>
 <td>Cog DDIM</td>
 <td>Frames:81 CFG:6.0 Steps:50</td>
 <td>Issue: blank output</td>
-<td><a href="https://huggingface.co/zai-org/CogVideoX-5b-I2V/blob/main/LICENSE">Proprietary</a></td>
+<td><a href="https://huggingface.co/zai-org/CogVideoX-5b-I2V/blob/main/LICENSE" rel="external">Proprietary</a></td>
 </tr>
 <tr>
 <td>Allegro</td>
-<td><a href="https://huggingface.co/rhymes-ai/Allegro">Allegro</a></td>
+<td><a href="https://huggingface.co/rhymes-ai/Allegro" rel="external">Allegro</a></td>
 <td>T2V</td>
 <td>24.7GB</td>
 <td>1280x720</td>
@@ -5275,7 +5353,7 @@ For example, to change <em>Sampler Shift</em>, select the matching sampler for t
 </tr>
 <tr>
 <td>Mochi</td>
-<td><a href="https://huggingface.co/genmo/mochi-1-preview">Mochi1</a></td>
+<td><a href="https://huggingface.co/genmo/mochi-1-preview" rel="external">Mochi1</a></td>
 <td>T2V</td>
 <td>23.4GB</td>
 <td>512x512</td>
@@ -5286,7 +5364,7 @@ For example, to change <em>Sampler Shift</em>, select the matching sampler for t
 </tr>
 <tr>
 <td>Latte</td>
-<td><a href="https://huggingface.co/maxin-cn/Latte-1">Latte1</a></td>
+<td><a href="https://huggingface.co/maxin-cn/Latte-1" rel="external">Latte1</a></td>
 <td>T2V</td>
 <td>23.4GB</td>
 <td>512x512</td>
@@ -5297,7 +5375,7 @@ For example, to change <em>Sampler Shift</em>, select the matching sampler for t
 </tr>
 <tr>
 <td>Kandinsky</td>
-<td><a href="https://huggingface.co/ai-forever/Kandinsky-5.0-T2V-Lite-sft-5s-Diffusers">Kandinsky 5 Lite</a></td>
+<td><a href="https://huggingface.co/ai-forever/Kandinsky-5.0-T2V-Lite-sft-5s-Diffusers" rel="external">Kandinsky 5 Lite</a></td>
 <td>T2V</td>
 <td>23.4GB</td>
 <td>768x512</td>
@@ -5308,7 +5386,7 @@ For example, to change <em>Sampler Shift</em>, select the matching sampler for t
 </tr>
 <tr>
 <td>Kandinsky</td>
-<td><a href="https://huggingface.co/ai-forever/Kandinsky-5.0-T2V-Lite-sft-5s-Diffusers">Kandinsky 5 Lite CFG-Distilled</a></td>
+<td><a href="https://huggingface.co/ai-forever/Kandinsky-5.0-T2V-Lite-sft-5s-Diffusers" rel="external">Kandinsky 5 Lite CFG-Distilled</a></td>
 <td>T2V</td>
 <td>23.4GB</td>
 <td>768x512</td>
@@ -5319,7 +5397,7 @@ For example, to change <em>Sampler Shift</em>, select the matching sampler for t
 </tr>
 <tr>
 <td>Kandinsky</td>
-<td><a href="https://huggingface.co/ai-forever/Kandinsky-5.0-T2V-Lite-sft-5s-Diffusers">Kandinsky 5 Lite Steps-Distilled</a></td>
+<td><a href="https://huggingface.co/ai-forever/Kandinsky-5.0-T2V-Lite-sft-5s-Diffusers" rel="external">Kandinsky 5 Lite Steps-Distilled</a></td>
 <td>T2V</td>
 <td>23.4GB</td>
 <td>768x512</td>
@@ -5333,9 +5411,9 @@ For example, to change <em>Sampler Shift</em>, select the matching sampler for t
 <h3 id="legacy-models">Legacy models</h3>
 <p>Additional video models are available as individually selectable scripts in text or image interfaces.  </p>
 <ul>
-<li><a href="https://huggingface.co/stabilityai/stable-video-diffusion-img2vid-xt">Stable Video Diffusion</a>, Base, XY 1.0 and XT 1.1</li>
-<li><a href="https://huggingface.co/ali-vilab/i2vgen-xl">VGen</a>  </li>
-<li><a href="https://github.com/guoyww/animatediff/">AnimateDiff</a>  </li>
+<li><a href="https://huggingface.co/stabilityai/stable-video-diffusion-img2vid-xt" rel="external">Stable Video Diffusion</a>, Base, XY 1.0 and XT 1.1</li>
+<li><a href="https://huggingface.co/ali-vilab/i2vgen-xl" rel="external">VGen</a>  </li>
+<li><a href="https://github.com/guoyww/animatediff/" rel="external">AnimateDiff</a>  </li>
 </ul>
 
 
@@ -5460,10 +5538,10 @@ For example, to change <em>Sampler Shift</em>, select the matching sampler for t
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.footer", "navigation.indexes", "navigation.instant", "navigation.instant.preview", "navigation.path", "navigation.sections", "navigation.tabs", "navigation.top", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.footer", "navigation.indexes", "navigation.instant", "navigation.instant.preview", "navigation.path", "navigation.sections", "navigation.tabs", "navigation.top", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../assets/javascripts/bundle.64ff5bb9.min.js"></script>
       
     
   </body>

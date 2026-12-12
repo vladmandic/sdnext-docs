@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../favicon.ico">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+      <meta name="generator" content="mkdocs-1.12.0, mkdocs-material-9.8.2">
     
     
       
@@ -31,10 +31,10 @@
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -570,6 +570,8 @@
       
         
       
+        
+      
     
     
     
@@ -639,6 +641,34 @@
     
   
     Quick Notes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Compare/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    App Comparison
   
 
     
@@ -4823,6 +4853,48 @@
 
 
 
+  
+
+
+  <nav class="md-path" aria-label="Navigation" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href=".." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Quick Start
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../Performance-Timers/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Advanced
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
 
               
               <article class="md-content__inner md-typeset">
@@ -4842,7 +4914,7 @@ SD.Next can use the selected implementation directly or route compatible operati
 <p>Available in <em>settings -&gt; cross attention -&gt; attention method</em></p>
 <h3 id="scaled-dot-product">Scaled-Dot-Product</h3>
 <p>PyTorch's built-in scaled dot-product attention (SDPA), providing a broadly compatible default implementation<br />
-See <a href="https://docs.pytorch.org/tutorials/intermediate/scaled_dot_product_attention_tutorial.html">https://docs.pytorch.org/tutorials/intermediate/scaled_dot_product_attention_tutorial.html</a> for more information  </p>
+See <a href="https://docs.pytorch.org/tutorials/intermediate/scaled_dot_product_attention_tutorial.html" rel="external">https://docs.pytorch.org/tutorials/intermediate/scaled_dot_product_attention_tutorial.html</a> for more information  </p>
 <h3 id="dynamic-attention">Dynamic attention</h3>
 <p>SD.Next's dynamic SDPA implementation, which adapts attention computation and slicing to the available device and memory.</p>
 <h3 id="sdnq-attention">SDNQ attention</h3>
@@ -4852,17 +4924,17 @@ Requires functional <code>triton</code> and build tools  </p>
 <h3 id="xformers">xFormers</h3>
 <p>xFormers' memory-efficient attention implementation<br />
 Requires the <code>xformers</code> package and compatible model support<br />
-See <a href="https://github.com/facebookresearch/xformers">https://github.com/facebookresearch/xformers</a> for more information and installation instructions  </p>
+See <a href="https://github.com/facebookresearch/xformers" rel="external">https://github.com/facebookresearch/xformers</a> for more information and installation instructions  </p>
 <h3 id="flex-attention">Flex attention</h3>
 <p>PyTorch Flex Attention, which supports programmable score and block-mask logic for dense or sparse attention patterns  </p>
 <h3 id="flash-attention">Flash attention</h3>
 <p>The FlashAttention kernel, which computes attention efficiently on supported GPUs without materializing the full attention matrix<br />
 Requires functional <code>flash-attn</code> package<br />
-See <a href="https://github.com/Dao-AILab/flash-attention">https://github.com/Dao-AILab/flash-attention</a> for more information and installation instructions  </p>
+See <a href="https://github.com/Dao-AILab/flash-attention" rel="external">https://github.com/Dao-AILab/flash-attention</a> for more information and installation instructions  </p>
 <h3 id="sage-attention">Sage attention</h3>
 <p>SageAttention's quantized attention kernels, optimized for supported GPU architectures and head dimensions<br />
 Requires functional <code>sage-attention</code> package<br />
-See <a href="https://github.com/thu-ml/SageAttention">https://github.com/thu-ml/SageAttention</a> for more information and installation instructions  </p>
+See <a href="https://github.com/thu-ml/SageAttention" rel="external">https://github.com/thu-ml/SageAttention</a> for more information and installation instructions  </p>
 <h3 id="triton-amd-flash-attention">Triton AMD Flash attention</h3>
 <p>An SD.Next's AMD-focused FlashAttention implementation built with Triton and available on ROCm and compatible ZLUDA setups<br />
 Requires functional <code>triton</code> and build tools  </p>
@@ -4872,7 +4944,7 @@ It is applied during transformer self-attention when the sequence is long enough
 <p>Can be combined with any attention method for additional memory savings  </p>
 <h2 id="attention-dispatcher">Attention dispatcher</h2>
 <p>Attention dispatcher can be used to select attention method that is not available as built-in in SD.Next by using <code>kernels</code> package that allows download and registration of custom pre-compiled attention kernels<br />
-See <a href="https://huggingface.co/docs/kernels/index">https://huggingface.co/docs/kernels/index</a> for more information  </p>
+See <a href="https://huggingface.co/docs/kernels/index" rel="external">https://huggingface.co/docs/kernels/index</a> for more information  </p>
 
 
 
@@ -4996,10 +5068,10 @@ See <a href="https://huggingface.co/docs/kernels/index">https://huggingface.co/d
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.footer", "navigation.indexes", "navigation.instant", "navigation.instant.preview", "navigation.path", "navigation.sections", "navigation.tabs", "navigation.top", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.footer", "navigation.indexes", "navigation.instant", "navigation.instant.preview", "navigation.path", "navigation.sections", "navigation.tabs", "navigation.top", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../assets/javascripts/bundle.64ff5bb9.min.js"></script>
       
     
   </body>

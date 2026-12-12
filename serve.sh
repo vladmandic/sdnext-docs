@@ -50,6 +50,6 @@ cd ..
 
 # serve docs
 echo "Build"
-mkdocs serve
+NO_MKDOCS_2_WARNING=1 PYTHONWARNINGS="ignore::DeprecationWarning" mkdocs serve
 
 echo "Done"

@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../favicon.ico">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+      <meta name="generator" content="mkdocs-1.12.0, mkdocs-material-9.8.2">
     
     
       
@@ -31,10 +31,10 @@
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -570,6 +570,8 @@
       
         
       
+        
+      
     
     
     
@@ -639,6 +641,34 @@
     
   
     Quick Notes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Compare/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    App Comparison
   
 
     
@@ -5179,6 +5209,48 @@
 
 
 
+  
+
+
+  <nav class="md-path" aria-label="Navigation" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href=".." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Quick Start
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../Getting-Started/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Guides
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
 
               
               <article class="md-content__inner md-typeset">
@@ -5192,14 +5264,18 @@
 
 <h1 id="schedulers">Schedulers</h1>
 <ul>
-<li><a href="./#introduction">Introduction</a></li>
+<li><a href="./#introduction">Introduction</a><ul>
 <li><a href="./#the-core-concept">The Core Concept</a></li>
 <li><a href="./#speed-vs-quality-trade-offs">Speed vs Quality Trade-offs</a></li>
 <li><a href="./#model-compatibility">Model Compatibility</a></li>
-<li><a href="./#list">Complete List</a></li>
+</ul>
+</li>
+<li><a href="./#list">Complete List</a><ul>
 <li><a href="./#diffusers">Diffusers Library</a></li>
 <li><a href="./#sdnext">SDNext Extensions</a></li>
 <li><a href="./#res4lyf">RES4LYF Custom Suite</a></li>
+</ul>
+</li>
 <li><a href="./#scheduler-capabilities">Table with Capabilities</a></li>
 </ul>
 <h2 id="introduction">Introduction</h2>
@@ -5234,9 +5310,11 @@
 </ul>
 <h2 id="diffusers">Diffusers</h2>
 <h3 id="1-foundational-gaussian-schedulers">1. Foundational Gaussian Schedulers</h3>
-<p>The original samplers that defined the diffusion era, focusing on iterative denoising through Markovian and non-Markovian processes.
-- <strong>Foundational Math</strong>: Based on the original Ho et al. and Song et al. formulations.
-- <strong>Versatility</strong>: Support for inversion and parallel sampling.</p>
+<p>The original samplers that defined the diffusion era, focusing on iterative denoising through Markovian and non-Markovian processes.</p>
+<ul>
+<li><strong>Foundational Math</strong>: Based on the original Ho et al. and Song et al. formulations.</li>
+<li><strong>Versatility</strong>: Support for inversion and parallel sampling.</li>
+</ul>
 <table>
 <thead>
 <tr>
@@ -5264,9 +5342,11 @@
 </tbody>
 </table>
 <h3 id="2-dpm-solver-family">2. DPM-Solver Family</h3>
-<p>A suite of high-order solvers specifically designed to solve the Probability Flow ODE of diffusion models with fewer steps.
-- <strong>ODE Efficiency</strong>: Purpose-built for the semi-linear structure of diffusion ODEs.
-- <strong>Karras Support</strong>: Deep integration with Karras-style noise schedules.</p>
+<p>A suite of high-order solvers specifically designed to solve the Probability Flow ODE of diffusion models with fewer steps.</p>
+<ul>
+<li><strong>ODE Efficiency</strong>: Purpose-built for the semi-linear structure of diffusion ODEs.</li>
+<li><strong>Karras Support</strong>: Deep integration with Karras-style noise schedules.</li>
+</ul>
 <table>
 <thead>
 <tr>
@@ -5299,9 +5379,11 @@
 </tbody>
 </table>
 <h3 id="3-euler-heun-karras-style-schedulers">3. Euler &amp; Heun (Karras-style) Schedulers</h3>
-<p>Classical numerical methods adapted for discrete-time diffusion, often preferred for their predictable and clean convergence.
-- <strong>Prediction Modes</strong>: Heavy support for <code>epsilon</code>, <code>v_prediction</code>, and <code>sample</code> targets.
-- <strong>Ancestral Sampling</strong>: Includes <code>ancestral</code> variants that add noise at each step.</p>
+<p>Classical numerical methods adapted for discrete-time diffusion, often preferred for their predictable and clean convergence.</p>
+<ul>
+<li><strong>Prediction Modes</strong>: Heavy support for <code>epsilon</code>, <code>v_prediction</code>, and <code>sample</code> targets.</li>
+<li><strong>Ancestral Sampling</strong>: Includes <code>ancestral</code> variants that add noise at each step.</li>
+</ul>
 <table>
 <thead>
 <tr>
@@ -5334,9 +5416,11 @@
 </tbody>
 </table>
 <h3 id="4-modern-distillation-high-speed-solvers">4. Modern Distillation &amp; High-Speed Solvers</h3>
-<p>State-of-the-art solvers designed for 1-4 step inference through consistency or distillation techniques.
-- <strong>Extreme Speed</strong>: Enables near real-time generation.
-- <strong>Consistency Models</strong>: Based on the Consistency Models (CM) and Latent Consistency (LCM) research.</p>
+<p>State-of-the-art solvers designed for 1-4 step inference through consistency or distillation techniques.</p>
+<ul>
+<li><strong>Extreme Speed</strong>: Enables near real-time generation.</li>
+<li><strong>Consistency Models</strong>: Based on the Consistency Models (CM) and Latent Consistency (LCM) research.</li>
+</ul>
 <table>
 <thead>
 <tr>
@@ -5369,9 +5453,11 @@
 </tbody>
 </table>
 <h3 id="5-flow-matching-rectified-flow">5. Flow Matching &amp; Rectified Flow</h3>
-<p>Schedulers for the latest generation of "Flow" models (like Flux, SD3, and AuraFlow) which use linear velocity targets.
-- <strong>Velocity Prediction</strong>: Designed specifically for models trained on flow-matching objectives.
-- <strong>Linear Trajectories</strong>: Optimal for models that denoise along a straight line.</p>
+<p>Schedulers for the latest generation of "Flow" models (like Flux, SD3, and AuraFlow) which use linear velocity targets.</p>
+<ul>
+<li><strong>Velocity Prediction</strong>: Designed specifically for models trained on flow-matching objectives.</li>
+<li><strong>Linear Trajectories</strong>: Optimal for models that denoise along a straight line.</li>
+</ul>
 <table>
 <thead>
 <tr>
@@ -5495,10 +5581,12 @@
 </ul>
 <h2 id="res4lyf">RES4LYF</h2>
 <h3 id="1-res-family-refined-exponential-solvers">1. RES Family (Refined Exponential Solvers)</h3>
-<p>The core of the suite, implementing state-of-the-art exponential integration with high-order accuracy and perfect variance tracking.
-- <strong>High-Order Convergence</strong>: Maintains structural integrity at low step counts.
-- <strong>Variance Preservation</strong>: Eliminates brightness drift and color shift during generation.
-- <strong>Unified Interface</strong>: Seamless switching between multistep and multistage modes.</p>
+<p>The core of the suite, implementing state-of-the-art exponential integration with high-order accuracy and perfect variance tracking.</p>
+<ul>
+<li><strong>High-Order Convergence</strong>: Maintains structural integrity at low step counts.</li>
+<li><strong>Variance Preservation</strong>: Eliminates brightness drift and color shift during generation.</li>
+<li><strong>Unified Interface</strong>: Seamless switching between multistep and multistage modes.</li>
+</ul>
 <table>
 <thead>
 <tr>
@@ -5536,9 +5624,11 @@
 </tbody>
 </table>
 <h3 id="2-exponential-time-differencing-etd-lawson">2. Exponential Time Differencing (ETD) &amp; Lawson</h3>
-<p>Advanced integrators that solve the linear part of the Probability Flow ODE exactly, providing superior stability for high-order updates.
-- <strong>Exact ODE Handling</strong>: Solves the deterministic part of the diffusion process without approximation.
-- <strong>Superior Stability</strong>: Prevents numerical explosions in high-order (3rd and 4th) sampling steps.</p>
+<p>Advanced integrators that solve the linear part of the Probability Flow ODE exactly, providing superior stability for high-order updates.</p>
+<ul>
+<li><strong>Exact ODE Handling</strong>: Solves the deterministic part of the diffusion process without approximation.</li>
+<li><strong>Superior Stability</strong>: Prevents numerical explosions in high-order (3rd and 4th) sampling steps.</li>
+</ul>
 <table>
 <thead>
 <tr>
@@ -5571,9 +5661,11 @@
 </tbody>
 </table>
 <h3 id="3-classical-numerical-integrators">3. Classical Numerical Integrators</h3>
-<p>Standard mathematical integrators optimized and refactored for the specific dynamics of the diffusion reverse process.
-- <strong>Familiar Tableaus</strong>: Uses proven RK, Radau, and Lobatto logic.
-- <strong>Modern Refactor</strong>: Fully updated to operate in normalized signal space for VP/VE compatibility.</p>
+<p>Standard mathematical integrators optimized and refactored for the specific dynamics of the diffusion reverse process.</p>
+<ul>
+<li><strong>Familiar Tableaus</strong>: Uses proven RK, Radau, and Lobatto logic.</li>
+<li><strong>Modern Refactor</strong>: Fully updated to operate in normalized signal space for VP/VE compatibility.</li>
+</ul>
 <table>
 <thead>
 <tr>
@@ -5616,9 +5708,11 @@
 </tbody>
 </table>
 <h3 id="4-flow-matching-physics-inspired-samplers">4. Flow Matching &amp; Physics-Inspired Samplers</h3>
-<p>Solvers designed for Flow Matching/Rectified Flow models and physics-based sampling dynamics.
-- <strong>Non-Euclidean Flows</strong>: Supports Hyperbolic, Spherical, and Lorentzian geometries.
-- <strong>Stochastic Refinement</strong>: Uses Langevin and tangent-based methods for unique textures.</p>
+<p>Solvers designed for Flow Matching/Rectified Flow models and physics-based sampling dynamics.</p>
+<ul>
+<li><strong>Non-Euclidean Flows</strong>: Supports Hyperbolic, Spherical, and Lorentzian geometries.</li>
+<li><strong>Stochastic Refinement</strong>: Uses Langevin and tangent-based methods for unique textures.</li>
+</ul>
 <table>
 <thead>
 <tr>
@@ -5720,15 +5814,17 @@
 </table>
 <h2 id="scheduler-capabilities">Scheduler Capabilities</h2>
 <p>The following table lists all supported schedulers and their capabilities.
-Legend:
-- <em>Epsilon</em>: supports model trained with epsilon prediction type
-- <em>VPred</em>: supports model trained with v-prediction prediction type
-- <em>Flow</em>: supports model trained with flow matching prediction type
-- <em>Sigmas</em>: supports custom sigmas noise schedule
-- <em>Timesteps</em>: supports custom timesteps noise schedule
-- <em>Karras</em>: supports karras-style sigma schedule
-- <em>Beta</em>: supports beta-style sigma schedule
-- <em>Exponential</em>: supports exponential-style sigma schedule</p>
+Legend:</p>
+<ul>
+<li><em>Epsilon</em>: supports model trained with epsilon prediction type</li>
+<li><em>VPred</em>: supports model trained with v-prediction prediction type</li>
+<li><em>Flow</em>: supports model trained with flow matching prediction type</li>
+<li><em>Sigmas</em>: supports custom sigmas noise schedule</li>
+<li><em>Timesteps</em>: supports custom timesteps noise schedule</li>
+<li><em>Karras</em>: supports karras-style sigma schedule</li>
+<li><em>Beta</em>: supports beta-style sigma schedule</li>
+<li><em>Exponential</em>: supports exponential-style sigma schedule</li>
+</ul>
 <table>
 <thead>
 <tr>
@@ -7231,7 +7327,7 @@ Legend:
 </tbody>
 </table>
 <h3 id="credits">Credits</h3>
-<p>Based on the <a href="https://github.com/ClownsharkBatwing/RES4LYF">RES4LYF</a> implementation for ComfyUI by @ClownsharkBatwing</p>
+<p>Based on the <a href="https://github.com/ClownsharkBatwing/RES4LYF" rel="external">RES4LYF</a> implementation for ComfyUI by @ClownsharkBatwing</p>
 
 
 
@@ -7355,10 +7451,10 @@ Legend:
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.footer", "navigation.indexes", "navigation.instant", "navigation.instant.preview", "navigation.path", "navigation.sections", "navigation.tabs", "navigation.top", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.footer", "navigation.indexes", "navigation.instant", "navigation.instant.preview", "navigation.path", "navigation.sections", "navigation.tabs", "navigation.top", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../assets/javascripts/bundle.64ff5bb9.min.js"></script>
       
     
   </body>

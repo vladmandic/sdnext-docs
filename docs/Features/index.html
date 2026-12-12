@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../favicon.ico">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+      <meta name="generator" content="mkdocs-1.12.0, mkdocs-material-9.8.2">
     
     
       
@@ -31,10 +31,10 @@
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -570,6 +570,8 @@
       
         
       
+        
+      
     
     
     
@@ -639,6 +641,34 @@
     
   
     Quick Notes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Compare/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    App Comparison
   
 
     
@@ -6363,6 +6393,48 @@
 
 
 
+  
+
+
+  <nav class="md-path" aria-label="Navigation" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href=".." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Quick Start
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../Getting-Started/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Guides
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
 
               
               <article class="md-content__inner md-typeset">
@@ -6501,17 +6573,23 @@ This includes SD and SD-XL. at last! You won't ever need the ControlNet extensio
 <ul>
 <li>Moondream 2</li>
 <li>GiT Textcaps</li>
-<li>GIT VQA</li>
+<li>GIT VQA<ul>
 <li>Base</li>
 <li>Large</li>
-<li>Blip</li>
+</ul>
+</li>
+<li>Blip<ul>
 <li>Base</li>
 <li>Large</li>
+</ul>
+</li>
 <li>ViLT Base</li>
 <li>Pix Textcaps</li>
-<li>MS Florence 2</li>
+<li>MS Florence 2<ul>
 <li>Base</li>
 <li>Large</li>
+</ul>
+</li>
 </ul>
 <p><br></p>
 <h2 id="lcm">LCM</h2>
@@ -6519,8 +6597,8 @@ This includes SD and SD-XL. at last! You won't ever need the ControlNet extensio
 <h3 id="lcm-installation">LCM Installation</h3>
 <p>Download the LCM LoRA models and place them in your LoRA folder (models/lora or custom):</p>
 <ul>
-<li>For SD 1.5: <a href="https://huggingface.co/latent-consistency/lcm-lora-sdv1-5/resolve/main/pytorch_lora_weights.safetensors">lcm-lora-sdv1-5</a></li>
-<li>For SD-XL: <a href="https://huggingface.co/latent-consistency/lcm-lora-sdxl/resolve/main/pytorch_lora_weights.safetensors">lcm-lora-sdxl</a></li>
+<li>For SD 1.5: <a href="https://huggingface.co/latent-consistency/lcm-lora-sdv1-5/resolve/main/pytorch_lora_weights.safetensors" rel="external">lcm-lora-sdv1-5</a></li>
+<li>For SD-XL: <a href="https://huggingface.co/latent-consistency/lcm-lora-sdxl/resolve/main/pytorch_lora_weights.safetensors" rel="external">lcm-lora-sdxl</a></li>
 </ul>
 <p>As they have the same name, we recommend doing them one at a time and then renaming it before downloading the next.  </p>
 <h3 id="lcm-usage">LCM Usage</h3>
@@ -6564,7 +6642,7 @@ This includes SD and SD-XL. at last! You won't ever need the ControlNet extensio
 <h4 id="reference">Reference</h4>
 <p>You can read more about HiDiffusion in the link below:</p>
 <ul>
-<li><a href="https://hidiffusion.github.io/">https://hidiffusion.github.io/</a></li>
+<li><a href="https://hidiffusion.github.io/" rel="external">https://hidiffusion.github.io/</a></li>
 </ul>
 <h4 id="benefits-of-using-hidiffusion">Benefits of using HiDiffusion</h4>
 <ul>
@@ -6607,6 +6685,7 @@ This includes SD and SD-XL. at last! You won't ever need the ControlNet extensio
 <p>You can enable the second pass on the refine tab in the generation settings. <br></p>
 <p>You can customize the second pass to your needs: <br></p>
 <!-- Add image here -->
+
 <ul>
 <li><strong>Upscaler</strong>: Here you can choose a upscaler model.</li>
 <li><strong>Rescale by</strong>: Here you can choose how much the resolution of your image gets multiplied. (You can also choose a custom resolution at Width resize and Height resize).</li>
@@ -6692,8 +6771,8 @@ You can find these directories in <code>.\*Your SD.NEXT directory*\models</code>
 <p>This denoising process is called sampling because Stable Diffusion generates a new sample image in each step. The method used in sampling is called the sampler or sampling method.</p>
 <p>For more information you can click on the links below:</p>
 <ul>
-<li><a href="https://www.felixsanz.dev/articles/complete-guide-to-samplers-in-stable-diffusion">Complete Samplers Guide</a></li>
-<li><a href="https://stable-diffusion-art.com/samplers/">Stable Diffusion Sampler Art</a></li>
+<li><a href="https://www.felixsanz.dev/articles/complete-guide-to-samplers-in-stable-diffusion" rel="external">Complete Samplers Guide</a></li>
+<li><a href="https://stable-diffusion-art.com/samplers/" rel="external">Stable Diffusion Sampler Art</a></li>
 </ul>
 <p>Both guides explain several samplers in detail, including their capabilities, tradeoffs, and the appropriate step counts for each one.</p>
 <p>Below is a screenshot of all the samplers SD.Next provides:</p>
@@ -6703,7 +6782,7 @@ You can find these directories in <code>.\*Your SD.NEXT directory*\models</code>
 <h2 id="pag">PAG</h2>
 <h3 id="pag-introduction">PAG Introduction</h3>
 <p>PAG, or Perturbed Attention Guidance, is a more modern alternative to CFG scale, although it is less universal and cannot be applied in all cases. If it is applied, it is added to image metadata and appears in the log as <code>StableDiffusionPAGPipeline</code>. <br></p>
-<p>You can find more information about PAG by clicking on <a href="https://github.com/KU-CVLAB/Perturbed-Attention-Guidance">this</a>.</p>
+<p>You can find more information about PAG by clicking on <a href="https://github.com/KU-CVLAB/Perturbed-Attention-Guidance" rel="external">this</a>.</p>
 <h3 id="pag-usage">PAG Usage</h3>
 <p>You can enable PAG by setting the attention guidance slider above 0. The attention guidance slider is located in the advanced tab of the image generation settings.  <br></p>
 <!-- Add image here -->
@@ -6882,10 +6961,10 @@ But this does not mean that the value should always be set to maximum, as more g
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.footer", "navigation.indexes", "navigation.instant", "navigation.instant.preview", "navigation.path", "navigation.sections", "navigation.tabs", "navigation.top", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.footer", "navigation.indexes", "navigation.instant", "navigation.instant.preview", "navigation.path", "navigation.sections", "navigation.tabs", "navigation.top", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../assets/javascripts/bundle.64ff5bb9.min.js"></script>
       
     
   </body>

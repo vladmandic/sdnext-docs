@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../favicon.ico">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+      <meta name="generator" content="mkdocs-1.12.0, mkdocs-material-9.8.2">
     
     
       
@@ -31,10 +31,10 @@
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -570,6 +570,8 @@
       
         
       
+        
+      
     
     
     
@@ -639,6 +641,34 @@
     
   
     Quick Notes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Compare/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    App Comparison
   
 
     
@@ -4879,6 +4909,48 @@
 
 
 
+  
+
+
+  <nav class="md-path" aria-label="Navigation" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href=".." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Quick Start
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../Model-Loading/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Models
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
 
               
               <article class="md-content__inner md-typeset">
@@ -4891,13 +4963,15 @@
 
 
 <h1 id="black-forest-labs-flux1">Black Forest Labs FLUX.1</h1>
-<p>The <strong>FLUX.1</strong> family has three variants:
-- <a href="https://blackforestlabs.ai/announcing-black-forest-labs/">Pro</a><br />
-  Model weights are NOT released, model is available only via Black Forest Labs<br />
-- <a href="https://huggingface.co/spaces/black-forest-labs/FLUX.1-dev">Dev</a><br />
-  Open-weight, guidance-distilled from Pro variation, available for non-commercial applications<br />
-- <a href="https://huggingface.co/black-forest-labs/FLUX.1-schnell">Schnell</a><br />
-  Open-weight, timestep-distilled from Dev variation, available under Apache2.0 license  </p>
+<p>The <strong>FLUX.1</strong> family has three variants:</p>
+<ul>
+<li><a href="https://blackforestlabs.ai/announcing-black-forest-labs/" rel="external">Pro</a><br />
+  Model weights are NOT released, model is available only via Black Forest Labs  </li>
+<li><a href="https://huggingface.co/spaces/black-forest-labs/FLUX.1-dev" rel="external">Dev</a><br />
+  Open-weight, guidance-distilled from Pro variation, available for non-commercial applications  </li>
+<li><a href="https://huggingface.co/black-forest-labs/FLUX.1-schnell" rel="external">Schnell</a><br />
+  Open-weight, timestep-distilled from Dev variation, available under Apache2.0 license  </li>
+</ul>
 <p><img alt="screenshot-modernui-f1" src="https://github.com/user-attachments/assets/b509a280-8d3b-48b5-8525-363bad8c1ed2" /></p>
 <div class="admonition warning">
 <p class="admonition-title">Important</p>
@@ -4936,11 +5010,13 @@ Always load full model and then replace individual components as needed</p>
 It means exactly that - you're trying to load a model component instead of full model</p>
 </div>
 <h2 id="components">Components</h2>
-<p><strong>FLUX.1</strong> models include:
-- UNet/Transformer: MMDiT
-- Text encoder 1: <a href="https://huggingface.co/openai/clip-vit-large-patch14">CLIP-ViT/L</a>,
-- Text encoder 2: <a href="https://huggingface.co/google/t5-v1_1-xxl">T5-XXL Version 1.1</a><br />
-- VAE</p>
+<p><strong>FLUX.1</strong> models include:</p>
+<ul>
+<li>UNet/Transformer: MMDiT</li>
+<li>Text encoder 1: <a href="https://huggingface.co/openai/clip-vit-large-patch14" rel="external">CLIP-ViT/L</a>,</li>
+<li>Text encoder 2: <a href="https://huggingface.co/google/t5-v1_1-xxl" rel="external">T5-XXL Version 1.1</a>  </li>
+<li>VAE</li>
+</ul>
 <p>When using reference models, components load automatically as needed.
 If you use manually downloaded models, make sure all required components are configured and available.
 Most available downloads are not all-in-one models; they are usually individual components.</p>
@@ -4955,7 +5031,7 @@ to your <strong>quicksettings</strong> by adding<br />
 <h3 id="diffusers">Diffusers</h3>
 <p>Many unofficial <strong>FLUX.1</strong> variants are already available.
 Any Diffusers-based variant can be downloaded in SD.Next from <em>Models -&gt; Huggingface -&gt; Download</em>.
-Example: a Dev/Schnell merge by sayakpaul: <a href="https://huggingface.co/sayakpaul/flux.1-merged">sayakpaul/FLUX.1-merged</a></p>
+Example: a Dev/Schnell merge by sayakpaul: <a href="https://huggingface.co/sayakpaul/flux.1-merged" rel="external">sayakpaul/FLUX.1-merged</a></p>
 <h3 id="loras">LoRAs</h3>
 <p>SD.Next includes support for FLUX.1 LoRAs  </p>
 <p>LoRA key formats vary across training tools and LoRA types.
@@ -4967,12 +5043,14 @@ If loading fails, try a different FLUX.1 base model quantization.</p>
 Since text encoders and VAE are shared across FLUX.1 variants, <em>all-in-one safetensors are generally not recommended</em> due to duplicated data.</p>
 <h3 id="unettransformer">Unet/Transformer</h3>
 <p>UNet/Transformer fine-tunes for FLUX.1 are typically around 11 GB.</p>
-<p>To load a UNet/Transformer safetensors file:
-1. Download <code>safetensors</code> or <code>gguf</code> file from desired source and place it in <code>models/UNET</code> folder<br />
-   example: <a href="https://civitai.com/models/671478?modelVersionId=751723">FastFlux Unchained</a><br />
-2. Load FLUX.1 model as usual and then<br />
-3. Replace transformer with one in desired safetensors file using:<br />
-<em>Settings -&gt; Execution &amp; Models -&gt; UNet</em>  </p>
+<p>To load a UNet/Transformer safetensors file:</p>
+<ol>
+<li>Download <code>safetensors</code> or <code>gguf</code> file from desired source and place it in <code>models/UNET</code> folder<br />
+   example: <a href="https://civitai.com/models/671478?modelVersionId=751723" rel="external">FastFlux Unchained</a>  </li>
+<li>Load FLUX.1 model as usual and then  </li>
+<li>Replace transformer with one in desired safetensors file using:<br />
+<em>Settings -&gt; Execution &amp; Models -&gt; UNet</em>  </li>
+</ol>
 <h3 id="text-encoder">Text Encoder</h3>
 <p>SD.Next allows changing the optional text encoder on-the-fly.</p>
 <p>Go to <em>Settings -&gt; Models -&gt; Text encoder</em> and select the desired text encoder<br />
@@ -5000,28 +5078,32 @@ To further speed up generation, you can disable "full quality" which triggers us
 <p><em>Example image with different sampler shift values</em>
 <img alt="flux-shift" src="https://github.com/user-attachments/assets/2c810977-a69a-4760-bad0-5e80abb3a1d6" /></p>
 <h3 id="controlnet">ControlNet</h3>
-<p>Support for all <strong>InstantX/Shakker-Labs</strong> models including <a href="https://huggingface.co/InstantX/FLUX.1-dev-Controlnet-Union">Union-Pro</a></p>
+<p>Support for all <strong>InstantX/Shakker-Labs</strong> models including <a href="https://huggingface.co/InstantX/FLUX.1-dev-Controlnet-Union" rel="external">Union-Pro</a></p>
 <p>FLUX.1 ControlNets are large at over 6GB on top of already very large FLUX.1 model<br />
 As a result, you may need <code>offloading:sequential</code>, which is slower but uses much less memory.</p>
 <p>When using the Union model, also select a control mode in the Control unit.</p>
 <h2 id="flux-tools">Flux Tools</h2>
-<p>Link to <a href="https://blackforestlabs.ai/flux-1-tools/">Flux Tools</a> announcement<br />
-- Redux is actually a tool<br />
-- Fill is inpaint/outpaint optimized version of Flux-dev<br />
-- Canny/Depth are optimized Flux-dev variants for their tasks: they are <em>not</em> ControlNets that run on top of another model  </p>
+<p>Link to <a href="https://blackforestlabs.ai/flux-1-tools/" rel="external">Flux Tools</a> announcement  </p>
+<ul>
+<li>Redux is actually a tool  </li>
+<li>Fill is inpaint/outpaint optimized version of Flux-dev  </li>
+<li>Canny/Depth are optimized Flux-dev variants for their tasks: they are <em>not</em> ControlNets that run on top of another model  </li>
+</ul>
 <p>To use them, open the image or control interface and select <em>Flux Tools</em> in scripts.
 All models are auto-downloaded on first use.
 <em>note</em>: All models are <a href="../Gated/">gated</a> and require acceptance of terms and conditions via web page<br />
-<em>recommended</em>: Enable on-the-fly <a href="../Quantization/">quantization</a> to reduce resource usage<br />
-- <a href="https://huggingface.co/black-forest-labs/FLUX.1-Redux-dev">Redux</a>: ~0.1GB<br />
+<em>recommended</em>: Enable on-the-fly <a href="../Quantization/">quantization</a> to reduce resource usage  </p>
+<ul>
+<li><a href="https://huggingface.co/black-forest-labs/FLUX.1-Redux-dev" rel="external">Redux</a>: ~0.1GB<br />
   works together with existing model and basically uses input image to analyze it and use that instead of prompt<br />
-<em>recommended</em>: low denoise strength levels result in more variety<br />
-- <a href="https://huggingface.co/black-forest-labs/FLUX.1-Fill-dev">Fill</a>: ~23.8GB, replaces currently loaded model<br />
-<em>note</em>: can be used in inpaint/outpaint mode only<br />
-- <a href="https://huggingface.co/black-forest-labs/FLUX.1-Canny-dev">Canny</a>: ~23.8GB, replaces currently loaded model<br />
-<em>recommended</em>: guidance scale 30<br />
-- <a href="https://huggingface.co/black-forest-labs/FLUX.1-Depth-dev">Depth</a>: ~23.8GB, replaces currently loaded model<br />
-<em>recommended</em>: guidance scale 10  </p>
+<em>recommended</em>: low denoise strength levels result in more variety  </li>
+<li><a href="https://huggingface.co/black-forest-labs/FLUX.1-Fill-dev" rel="external">Fill</a>: ~23.8GB, replaces currently loaded model<br />
+<em>note</em>: can be used in inpaint/outpaint mode only  </li>
+<li><a href="https://huggingface.co/black-forest-labs/FLUX.1-Canny-dev" rel="external">Canny</a>: ~23.8GB, replaces currently loaded model<br />
+<em>recommended</em>: guidance scale 30  </li>
+<li><a href="https://huggingface.co/black-forest-labs/FLUX.1-Depth-dev" rel="external">Depth</a>: ~23.8GB, replaces currently loaded model<br />
+<em>recommended</em>: guidance scale 10  </li>
+</ul>
 <h2 id="notes">Notes</h2>
 <h3 id="performance">Performance</h3>
 <p>Performance and memory usage of different <strong>FLUX.1</strong> variations:</p>
@@ -5135,9 +5217,11 @@ All models are auto-downloaded on first use.
 </tr>
 </tbody>
 </table>
-<p><strong>Notes</strong>:
-- *1: Memory usage exceeds 32 GB and is not recommended.
-- *2: Balanced offload VRAM usage is not included because it depends on the selected threshold.</p>
+<p><strong>Notes</strong>:</p>
+<ul>
+<li>*1: Memory usage exceeds 32 GB and is not recommended.</li>
+<li>*2: Balanced offload VRAM usage is not included because it depends on the selected threshold.</li>
+</ul>
 
 
 
@@ -5261,10 +5345,10 @@ All models are auto-downloaded on first use.
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.footer", "navigation.indexes", "navigation.instant", "navigation.instant.preview", "navigation.path", "navigation.sections", "navigation.tabs", "navigation.top", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.footer", "navigation.indexes", "navigation.instant", "navigation.instant.preview", "navigation.path", "navigation.sections", "navigation.tabs", "navigation.top", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../assets/javascripts/bundle.64ff5bb9.min.js"></script>
       
     
   </body>

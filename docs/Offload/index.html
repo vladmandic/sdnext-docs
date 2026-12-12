@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../favicon.ico">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+      <meta name="generator" content="mkdocs-1.12.0, mkdocs-material-9.8.2">
     
     
       
@@ -31,10 +31,10 @@
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -570,6 +570,8 @@
       
         
       
+        
+      
     
     
     
@@ -639,6 +641,34 @@
     
   
     Quick Notes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Compare/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    App Comparison
   
 
     
@@ -4679,6 +4709,48 @@
 
 
 
+  
+
+
+  <nav class="md-path" aria-label="Navigation" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href=".." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Quick Start
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../Performance-Timers/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Advanced
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
 
               
               <article class="md-content__inner md-typeset">
@@ -4694,12 +4766,14 @@
 <p>Offload moves a model, or model parts, between GPU memory (VRAM) and system memory (RAM).
 This reduces VRAM usage and helps run larger models on lower-VRAM GPUs.</p>
 <p>Offload mode is set in <em>Settings -&gt; Models Offloading</em><br />
-Offload mode can be:
-- <strong>Balanced</strong>: offload only when VRAM usage exceeds the user-specified threshold (default)
-- <strong>Group</strong>: offload model parts in groups, based on the model component type
-- <strong>Sequential</strong>: offload model parts one by one, layer by layer
-- <strong>Model</strong>: offload model parts marked as offload-compatible (deprecated)
-- <strong>None</strong>: no offloading, all model parts remain in VRAM (not recommended)</p>
+Offload mode can be:</p>
+<ul>
+<li><strong>Balanced</strong>: offload only when VRAM usage exceeds the user-specified threshold (default)</li>
+<li><strong>Group</strong>: offload model parts in groups, based on the model component type</li>
+<li><strong>Sequential</strong>: offload model parts one by one, layer by layer</li>
+<li><strong>Model</strong>: offload model parts marked as offload-compatible (deprecated)</li>
+<li><strong>None</strong>: no offloading, all model parts remain in VRAM (not recommended)</li>
+</ul>
 <h2 id="balanced">Balanced</h2>
 <p>Balanced offload is the default mode for most environments.
 Balanced offload works differently than all other offloading methods as it performs offloading only when the VRAM usage exceeds the user-specified threshold.</p>
@@ -4712,18 +4786,22 @@ Balanced offload works differently than all other offloading methods as it perfo
   If VRAM usage is above the low threshold, offloading runs. Otherwise, it does nothing.</li>
 <li>Thresholds are configured under <em>Settings -&gt; Models &amp; Loading -&gt; Offload low watermark / Offload GPU high watermark</em>.</li>
 </ul>
-<p>Defaults are selected from detected GPU memory. Every detected GPU uses balanced offload; only the explicit <code>--lowvram</code> flag switches to sequential, and <code>--medvram</code> forces balanced with a low watermark of 0.
-- <strong>12-24 GB (default)</strong>: balanced, low/high watermark 0.2 / 0.6<br />
-- <strong>4-12 GB</strong>: balanced, low watermark 0.0, large text encoders always offloaded<br />
-- <strong>4 GB or less</strong>: balanced, low watermark 0.0, plus the <code>--lowvram</code> low-memory optimizations (VAE tiling, aggressive garbage collection)<br />
-- <strong>24 GB or more</strong>: balanced, high watermark 0.8, large text encoders always offloaded, CLIP and VAE never offloaded  </p>
+<p>Defaults are selected from detected GPU memory. Every detected GPU uses balanced offload; only the explicit <code>--lowvram</code> flag switches to sequential, and <code>--medvram</code> forces balanced with a low watermark of 0.</p>
+<ul>
+<li><strong>12-24 GB (default)</strong>: balanced, low/high watermark 0.2 / 0.6  </li>
+<li><strong>4-12 GB</strong>: balanced, low watermark 0.0, large text encoders always offloaded  </li>
+<li><strong>4 GB or less</strong>: balanced, low watermark 0.0, plus the <code>--lowvram</code> low-memory optimizations (VAE tiling, aggressive garbage collection)  </li>
+<li><strong>24 GB or more</strong>: balanced, high watermark 0.8, large text encoders always offloaded, CLIP and VAE never offloaded  </li>
+</ul>
 <h2 id="group">Group</h2>
 <p>Group offloading partitions a sub-model’s layers into smaller clusters, dynamically loading one group into GPU memory for execution while offloading the inactive groups back to CPU RAM.<br />
 Unlike standard balanced offloading—which swaps entire sub-networks like the text encoder, UNet, or VAE sequentially—group offloading operates at a finer granularity within the transformer or attention blocks themselves.<br />
 This provides a middle ground between full model offloading and ultra-granular sequential layer offloading.  </p>
-<p>Group offloading comes with two modes: <code>leaf_level</code> and <code>block_level</code>:
-- <strong>block-level</strong> offloading swaps entire transformer layers or module groups in larger bulk transfers to balance low VRAM usage with fast asynchronous streaming
-- <strong>leaf-level</strong> offloading swaps parameters down to individual primitive layers (like single linear or convolution weights) for absolute minimum VRAM footprint at the cost of significantly higher overhead</p>
+<p>Group offloading comes with two modes: <code>leaf_level</code> and <code>block_level</code>:</p>
+<ul>
+<li><strong>block-level</strong> offloading swaps entire transformer layers or module groups in larger bulk transfers to balance low VRAM usage with fast asynchronous streaming</li>
+<li><strong>leaf-level</strong> offloading swaps parameters down to individual primitive layers (like single linear or convolution weights) for absolute minimum VRAM footprint at the cost of significantly higher overhead</li>
+</ul>
 <p>Group offloading performance can be improved by enabling streams usage, both prefetch and overlap, but at the cost of increased VRAM usage</p>
 <h2 id="sequential">Sequential</h2>
 <p>Works layer by layer for each model component marked as offload-compatible.</p>
@@ -4870,10 +4948,10 @@ That way model will still be managed, but not unnecessarily offloaded</p>
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.footer", "navigation.indexes", "navigation.instant", "navigation.instant.preview", "navigation.path", "navigation.sections", "navigation.tabs", "navigation.top", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.footer", "navigation.indexes", "navigation.instant", "navigation.instant.preview", "navigation.path", "navigation.sections", "navigation.tabs", "navigation.top", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../assets/javascripts/bundle.64ff5bb9.min.js"></script>
       
     
   </body>

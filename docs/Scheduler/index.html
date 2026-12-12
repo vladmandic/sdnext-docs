@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../favicon.ico">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+      <meta name="generator" content="mkdocs-1.12.0, mkdocs-material-9.8.2">
     
     
       
@@ -31,10 +31,10 @@
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -570,6 +570,8 @@
       
         
       
+        
+      
     
     
     
@@ -639,6 +641,34 @@
     
   
     Quick Notes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Compare/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    App Comparison
   
 
     
@@ -4789,6 +4819,48 @@
 
 
 
+  
+
+
+  <nav class="md-path" aria-label="Navigation" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href=".." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Quick Start
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../Getting-Started/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Guides
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
 
               
               <article class="md-content__inner md-typeset">
@@ -4825,11 +4897,13 @@ It lets you submit a generation request, continue working, and let SD.Next proce
 </ol>
 <p>Each task keeps the prompt, model, and media inputs with it so it can be processed later without losing context.</p>
 <h2 id="scheduler-state">Scheduler state</h2>
-<p>Scheduler itself can be in one of the following states:
-- <strong>Active</strong>: the worker processes queued tasks regardless of the active-time window.
-- <strong>Paused</strong>: task processing is paused, but the worker, database, and task API remain available. Tasks can still be listed and managed.
-- <strong>Auto</strong>: the worker processes tasks only during the configured start/end active-time window.
-- <strong>Stopped</strong>: the worker is stopped and task APIs and new scheduled submissions are unavailable. If the server starts in this state, it does not initialize the scheduler database. Status and state controls remain available; choosing Active, Paused, or Auto enables the scheduler again.</p>
+<p>Scheduler itself can be in one of the following states:</p>
+<ul>
+<li><strong>Active</strong>: the worker processes queued tasks regardless of the active-time window.</li>
+<li><strong>Paused</strong>: task processing is paused, but the worker, database, and task API remain available. Tasks can still be listed and managed.</li>
+<li><strong>Auto</strong>: the worker processes tasks only during the configured start/end active-time window.</li>
+<li><strong>Stopped</strong>: the worker is stopped and task APIs and new scheduled submissions are unavailable. If the server starts in this state, it does not initialize the scheduler database. Status and state controls remain available; choosing Active, Paused, or Auto enables the scheduler again.</li>
+</ul>
 <h2 id="scheduler-controls">Scheduler controls</h2>
 <p>The Control and Video panels provide a <strong>Schedule</strong> button that adds the current request to the queue instead of starting generation immediately. Video requests from the Video, FramePack, LTX Video, and MiniMax panels use the same queue.</p>
 <p>The Scheduler toolbar buttons control the worker:</p>
@@ -4877,10 +4951,12 @@ It lets you submit a generation request, continue working, and let SD.Next proce
 <p>Scheduler uses SQLite as its underlying database to store queued tasks and their states. This allows the scheduler to persist tasks even if the application is restarted<br />
 You can configure the database location in <em>Settings -&gt; System Paths</em>,<br />
 default is <code>models/scheduler/scheduler.db</code>  </p>
-<p>Database includes:
-- Task parameters: all parameters related to the task, including prompt, model, and generation settings
-- Input media: all media files associated with the task (e.g. image used for img2img workflow)
-- Task result: generation infotext and processing timers</p>
+<p>Database includes:</p>
+<ul>
+<li>Task parameters: all parameters related to the task, including prompt, model, and generation settings</li>
+<li>Input media: all media files associated with the task (e.g. image used for img2img workflow)</li>
+<li>Task result: generation infotext and processing timers</li>
+</ul>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
 <p>Output media is NOT stored in the database and is saved as-usual in the designated output directory</p>
@@ -5011,10 +5087,10 @@ See runtime generated API documentation at <code>/docs</code> for details  </p>
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.footer", "navigation.indexes", "navigation.instant", "navigation.instant.preview", "navigation.path", "navigation.sections", "navigation.tabs", "navigation.top", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.footer", "navigation.indexes", "navigation.instant", "navigation.instant.preview", "navigation.path", "navigation.sections", "navigation.tabs", "navigation.top", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../assets/javascripts/bundle.64ff5bb9.min.js"></script>
       
     
   </body>

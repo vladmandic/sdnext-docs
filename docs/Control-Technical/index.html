@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../favicon.ico">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+      <meta name="generator" content="mkdocs-1.12.0, mkdocs-material-9.8.2">
     
     
       
@@ -31,10 +31,10 @@
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -570,6 +570,8 @@
       
         
       
+        
+      
     
     
     
@@ -639,6 +641,34 @@
     
   
     Quick Notes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Compare/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    App Comparison
   
 
     
@@ -4991,6 +5021,48 @@
 
 
 
+  
+
+
+  <nav class="md-path" aria-label="Navigation" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href=".." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Quick Start
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../Getting-Started/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Guides
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
 
               
               <article class="md-content__inner md-typeset">
@@ -5009,19 +5081,19 @@
 <p>For option and setting details, see <a href="../Control-HowTo/">Control Howto</a> and <a href="../Control-Settings/">Control Settings</a>.</p>
 <h2 id="supported-control-models">Supported Control Models</h2>
 <ul>
-<li><a href="https://github.com/lllyasviel/ControlNet">lllyasviel ControlNet</a> for <strong>SD 1.5</strong> and <strong>SD-XL</strong> models<br />
+<li><a href="https://github.com/lllyasviel/ControlNet" rel="external">lllyasviel ControlNet</a> for <strong>SD 1.5</strong> and <strong>SD-XL</strong> models<br />
   Includes ControlNets, Reference-only mode, and compatible third-party models.
   Original SD 1.5 ControlNets are about 1.4 GB each, and SDXL models are about 4.9 GB each.</li>
-<li><a href="https://vislearn.github.io/ControlNet-XS/">VisLearn ControlNet XS</a> for <strong>SD-XL</strong> models<br />
+<li><a href="https://vislearn.github.io/ControlNet-XS/" rel="external">VisLearn ControlNet XS</a> for <strong>SD-XL</strong> models<br />
   Lightweight SDXL ControlNet models at about 165 MB with near-identical results.</li>
-<li><a href="https://github.com/TencentARC/T2I-Adapter">TencentARC T2I-Adapter</a> for <strong>SD 1.5</strong> and <strong>SD-XL</strong> models<br />
+<li><a href="https://github.com/TencentARC/T2I-Adapter" rel="external">TencentARC T2I-Adapter</a> for <strong>SD 1.5</strong> and <strong>SD-XL</strong> models<br />
   Provides similar control functionality at lower resource cost, about 300 MB each.</li>
-<li><a href="https://huggingface.co/kohya-ss/controlnet-lllite">Kohya Control LLite</a> for <strong>SD-XL</strong> models<br />
+<li><a href="https://huggingface.co/kohya-ss/controlnet-lllite" rel="external">Kohya Control LLite</a> for <strong>SD-XL</strong> models<br />
   Lightweight image control for SDXL, about 46 MB each.</li>
-<li><a href="https://github.com/tencent-ailab/IP-Adapter">TenecentAILab IP-Adapter</a> for <strong>SD 1.5</strong> and <strong>SD-XL</strong> models<br />
+<li><a href="https://github.com/tencent-ailab/IP-Adapter" rel="external">TenecentAILab IP-Adapter</a> for <strong>SD 1.5</strong> and <strong>SD-XL</strong> models<br />
   Style transfer with lower resource cost, below 100 MB for SD 1.5 and about 700 MB for SDXL.
   Can be combined with ControlNet for more stable batch or video workflows.</li>
-<li><a href="https://huggingface.co/CiaraRowles/TemporalNet">CiaraRowles TemporalNet</a> for <strong>SD 1.5</strong> models<br />
+<li><a href="https://huggingface.co/CiaraRowles/TemporalNet" rel="external">CiaraRowles TemporalNet</a> for <strong>SD 1.5</strong> models<br />
   Improves temporal consistency and reduces flicker in batch/video processing.</li>
 </ul>
 <p>All built-in models are downloaded on first use and stored in:
@@ -5051,17 +5123,17 @@ Additional ControlNet models in safetensors can be downloaded manually and place
 Additional ControlNet models in safetensors can be downloaded manually and placed in: <code>/models/control/lite</code></p>
 <h2 id="t2i-adapter">T2I-Adapter</h2>
 <p>Built-in aliases include:</p>
-<div class="highlight"><pre><span></span><code>'Segment': 'TencentARC/t2iadapter_seg_sd14v1'
-'Zoe Depth': 'TencentARC/t2iadapter_zoedepth_sd15v1'
-'OpenPose': 'TencentARC/t2iadapter_openpose_sd14v1'
-'KeyPose': 'TencentARC/t2iadapter_keypose_sd14v1'
-'Color': 'TencentARC/t2iadapter_color_sd14v1'
-'Depth v1': 'TencentARC/t2iadapter_depth_sd14v1'
-'Depth v2': 'TencentARC/t2iadapter_depth_sd15v2'
-'Canny v1': 'TencentARC/t2iadapter_canny_sd14v1'
-'Canny v2': 'TencentARC/t2iadapter_canny_sd15v2'
-'Sketch v1': 'TencentARC/t2iadapter_sketch_sd14v1'
-'Sketch v2': 'TencentARC/t2iadapter_sketch_sd15v2'
+<div class="highlight"><pre><span></span><code>&#39;Segment&#39;: &#39;TencentARC/t2iadapter_seg_sd14v1&#39;
+&#39;Zoe Depth&#39;: &#39;TencentARC/t2iadapter_zoedepth_sd15v1&#39;
+&#39;OpenPose&#39;: &#39;TencentARC/t2iadapter_openpose_sd14v1&#39;
+&#39;KeyPose&#39;: &#39;TencentARC/t2iadapter_keypose_sd14v1&#39;
+&#39;Color&#39;: &#39;TencentARC/t2iadapter_color_sd14v1&#39;
+&#39;Depth v1&#39;: &#39;TencentARC/t2iadapter_depth_sd14v1&#39;
+&#39;Depth v2&#39;: &#39;TencentARC/t2iadapter_depth_sd15v2&#39;
+&#39;Canny v1&#39;: &#39;TencentARC/t2iadapter_canny_sd14v1&#39;
+&#39;Canny v2&#39;: &#39;TencentARC/t2iadapter_canny_sd15v2&#39;
+&#39;Sketch v1&#39;: &#39;TencentARC/t2iadapter_sketch_sd14v1&#39;
+&#39;Sketch v2&#39;: &#39;TencentARC/t2iadapter_sketch_sd15v2&#39;
 </code></pre></div>
 <ul>
 <li><strong>SD15</strong>:<br />
@@ -5080,7 +5152,7 @@ Additional ControlNet models in safetensors can be downloaded manually and place
 </ul>
 <p><em>Note</em>: Processor sizes range from built-in options with no extra size up to about 4.2 GB for ZoeDepth-Large.</p>
 <h4 id="pose-processors-rtmlib">Pose processors (rtmlib)</h4>
-<p>DWPose, RTMW and RTMO run through <a href="https://github.com/Tau-J/rtmlib">rtmlib</a> on CPU via onnxruntime. Models download automatically on first use.</p>
+<p>DWPose, RTMW and RTMO run through <a href="https://github.com/Tau-J/rtmlib" rel="external">rtmlib</a> on CPU via onnxruntime. Models download automatically on first use.</p>
 <table>
 <thead>
 <tr>
@@ -5142,9 +5214,11 @@ Additional ControlNet models in safetensors can be downloaded manually and place
 <li>Folder: folder with images -&gt; Gallery and/or Video</li>
 <li>Video -&gt; Gallery and/or Video</li>
 </ul>
-<p><em>Notes</em>:
-- Input/Output/Preview panels can be minimized by clicking on them<br />
-- For video output, make sure to set video options  </p>
+<p><em>Notes</em>:</p>
+<ul>
+<li>Input/Output/Preview panels can be minimized by clicking on them  </li>
+<li>For video output, make sure to set video options  </li>
+</ul>
 <h3 id="unit">Unit</h3>
 <ul>
 <li>Unit is: <strong>input</strong> plus <strong>process</strong> plus <strong>control</strong></li>
@@ -5343,10 +5417,10 @@ webui.bat --debug  </p>
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.footer", "navigation.indexes", "navigation.instant", "navigation.instant.preview", "navigation.path", "navigation.sections", "navigation.tabs", "navigation.top", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.footer", "navigation.indexes", "navigation.instant", "navigation.instant.preview", "navigation.path", "navigation.sections", "navigation.tabs", "navigation.top", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../assets/javascripts/bundle.64ff5bb9.min.js"></script>
       
     
   </body>

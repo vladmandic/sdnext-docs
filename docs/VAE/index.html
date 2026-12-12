@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../favicon.ico">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+      <meta name="generator" content="mkdocs-1.12.0, mkdocs-material-9.8.2">
     
     
       
@@ -31,10 +31,10 @@
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -570,6 +570,8 @@
       
         
       
+        
+      
     
     
     
@@ -639,6 +641,34 @@
     
   
     Quick Notes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Compare/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    App Comparison
   
 
     
@@ -4657,6 +4687,48 @@
 
 
 
+  
+
+
+  <nav class="md-path" aria-label="Navigation" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href=".." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Quick Start
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../Performance-Timers/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Advanced
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
 
               
               <article class="md-content__inner md-typeset">
@@ -4715,7 +4787,7 @@ Default path: <code>models/VAE</code>.</p>
 </ul>
 <h2 id="remote-vae">Remote VAE</h2>
 <p>Remote VAE is a free feature hosted by Huggingface.<br />
-For more information, see <a href="https://huggingface.co/docs/diffusers/main/en/hybrid_inference/overview">https://huggingface.co/docs/diffusers/main/en/hybrid_inference/overview</a></p>
+For more information, see <a href="https://huggingface.co/docs/diffusers/main/en/hybrid_inference/overview" rel="external">https://huggingface.co/docs/diffusers/main/en/hybrid_inference/overview</a></p>
 <p>Notes:</p>
 <ul>
 <li>When using remote VAE, you must have an active internet connection  </li>
@@ -4733,13 +4805,15 @@ No other information is sent or stored to remote servers.</p>
 <p>VAE decode is a critical step in image generation, and it can cause several common issues.
 It is also the most compute- and memory-intensive step in the pipeline.</p>
 <ul>
-<li><em>Image generation results in a black image</em><br />
-  This is usually caused by numerical instability in the VAE model combined with chosen GPU settings.
-  Many VAE models are unstable at <strong>float16</strong> precision and need either <strong>float32</strong> (higher memory use) or <strong>bfloat16</strong> (slightly lower precision, but fewer overflows).  </li>
-<li>If your model is generating black images, try switching to <strong>bfloat16</strong> precision in the GPU settings.</li>
 <li>
-<p>If that doesn't help, try using a custom VAE model that is more stable at lower precision.<br />
-    Such VAE may be commonly named as <em>fp16-fixed</em></p>
+<p><em>Image generation results in a black image</em><br />
+  This is usually caused by numerical instability in the VAE model combined with chosen GPU settings.
+  Many VAE models are unstable at <strong>float16</strong> precision and need either <strong>float32</strong> (higher memory use) or <strong>bfloat16</strong> (slightly lower precision, but fewer overflows).  </p>
+<ul>
+<li>If your model is generating black images, try switching to <strong>bfloat16</strong> precision in the GPU settings.</li>
+<li>If that doesn't help, try using a custom VAE model that is more stable at lower precision.<br />
+Such VAE may be commonly named as <em>fp16-fixed</em></li>
+</ul>
 </li>
 <li>
 <p><em>Image generation hangs at 100%</em><br />
@@ -4877,10 +4951,10 @@ It is also the most compute- and memory-intensive step in the pipeline.</p>
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.footer", "navigation.indexes", "navigation.instant", "navigation.instant.preview", "navigation.path", "navigation.sections", "navigation.tabs", "navigation.top", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.footer", "navigation.indexes", "navigation.instant", "navigation.instant.preview", "navigation.path", "navigation.sections", "navigation.tabs", "navigation.top", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../assets/javascripts/bundle.64ff5bb9.min.js"></script>
       
     
   </body>

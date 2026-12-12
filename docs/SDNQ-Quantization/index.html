@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../favicon.ico">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+      <meta name="generator" content="mkdocs-1.12.0, mkdocs-material-9.8.2">
     
     
       
@@ -31,10 +31,10 @@
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -570,6 +570,8 @@
       
         
       
+        
+      
     
     
     
@@ -639,6 +641,34 @@
     
   
     Quick Notes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Compare/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    App Comparison
   
 
     
@@ -5253,6 +5283,48 @@
 
 
 
+  
+
+
+  <nav class="md-path" aria-label="Navigation" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href=".." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Quick Start
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../Performance-Timers/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Advanced
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
 
               
               <article class="md-content__inner md-typeset">
@@ -5266,8 +5338,8 @@
 
 <h1 id="sdnq-quantization">SDNQ Quantization</h1>
 <p>SD.Next Quantization provides full cross-platform quantization to reduce memory usage and increase performance for any device  </p>
-<p><strong>SDNQ</strong> is also available as a standalone package: <a href="https://github.com/Disty0/sdnq">https://github.com/Disty0/sdnq</a><br />
-<strong>SDNQ</strong> is natively supported in <a href="https://github.com/huggingface/diffusers">Diffusers</a> and <a href="https://github.com/huggingface/transformers">Transformers</a>, see <a href="https://huggingface.co/docs/diffusers/main/en/quantization/sdnq">Diffusers documentation</a><br />
+<p><strong>SDNQ</strong> is also available as a standalone package: <a href="https://github.com/Disty0/sdnq" rel="external">https://github.com/Disty0/sdnq</a><br />
+<strong>SDNQ</strong> is natively supported in <a href="https://github.com/huggingface/diffusers" rel="external">Diffusers</a> and <a href="https://github.com/huggingface/transformers" rel="external">Transformers</a>, see <a href="https://huggingface.co/docs/diffusers/main/en/quantization/sdnq" rel="external">Diffusers documentation</a><br />
 <strong>Benchmarks</strong> are available in the <a href="../Quantization/#benchmarks">Quantization Wiki</a>  </p>
 <h2 id="usage">Usage</h2>
 <ol>
@@ -5279,10 +5351,12 @@
 </ol>
 <h2 id="features">Features</h2>
 <ul>
-<li>SDNQ is fully cross-platform, supports all GPUs, iGPUs, CPUs and NPUs and includes many quantization methods:  </li>
+<li>SDNQ is fully cross-platform, supports all GPUs, iGPUs, CPUs and NPUs and includes many quantization methods:  <ul>
 <li>Supports bit rates all the way from 1-bit to 16-bit  </li>
 <li>Supports <em>integer</em>, <em>unsigned integer</em>, <em>floating point</em>, <em>unsigned floating point</em> formats and their variants  </li>
 <li>Supports 33 int-based and 143 float-based quantization schemes totaling to 176 supported quantization schemes  </li>
+</ul>
+</li>
 <li>Supports nearly all model types  </li>
 <li>Supports compute optimizations using Triton via <code>torch.compile</code>  </li>
 <li>Supports Quantized MatMul with significant speedups on INT8, FP8 or FP16 supported GPUs, CPUs and NPUs  </li>
@@ -5312,25 +5386,33 @@ SDNQ uses Triton by default via <code>torch.compile</code> when Triton is availa
 You can override this option using this environment variable: <code>SDNQ_USE_TORCH_COMPILE</code>  </p>
 <h3 id="triton-with-nvidia">Triton with Nvidia</h3>
 <ul>
-<li><strong>Linux</strong>  </li>
+<li><strong>Linux</strong>  <ul>
 <li>Triton comes built-in on Linux, you can use the Triton optimizations out of the box.  </li>
-<li><strong>Windows</strong>  </li>
+</ul>
+</li>
+<li><strong>Windows</strong>  <ul>
 <li>Windows requires manual installation of Triton.<br />
-    Installation steps are available in the <a href="../Quantization/#triton">Quantization Wiki</a>  </li>
+Installation steps are available in the <a href="../Quantization/#triton">Quantization Wiki</a>  </li>
+</ul>
+</li>
 </ul>
 <h3 id="triton-with-amd">Triton with AMD</h3>
 <ul>
-<li><strong>Linux</strong>  </li>
+<li><strong>Linux</strong>  <ul>
 <li>Triton comes built-in on Linux, you can use the Triton optimizations out of the box.  </li>
-<li><strong>Windows</strong>  </li>
+</ul>
+</li>
+<li><strong>Windows</strong>  <ul>
 <li>Windows requires manual installation of Triton and not guaranteed to work with Zluda.<br />
-    Experimental installation steps are available in the <a href="../ZLUDA/#triton">ZLUDA Wiki</a>  </li>
+Experimental installation steps are available in the <a href="../ZLUDA/#triton">ZLUDA Wiki</a>  </li>
+</ul>
+</li>
 </ul>
 <h3 id="triton-with-intel">Triton with Intel</h3>
 <ul>
 <li>Triton comes built-in with Intel on both Windows and Linux, you can use the Triton optimizations out of the box.<br />
   Windows might require additional installation of MSVC if it is not already installed and activated.<br />
-  Installation steps are available in the <a href="https://docs.pytorch.org/tutorials/prototype/inductor_windows.html">PyTorch Inductor Windows wiki</a>  </li>
+  Installation steps are available in the <a href="https://docs.pytorch.org/tutorials/prototype/inductor_windows.html" rel="external">PyTorch Inductor Windows wiki</a>  </li>
 </ul>
 <h2 id="options">Options</h2>
 <h3 id="quantization-enabled">Quantization enabled</h3>
@@ -5347,7 +5429,7 @@ Default is none.  </p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
 <p>VAE Upcast has to be set to false if you use the VAE option with FP16.<br />
-If you get black images with SDXL models, use the <a href="https://huggingface.co/madebyollin/sdxl-vae-fp16-fix/blob/main/sdxl_vae.safetensors">FP16 Fixed VAE</a>.</p>
+If you get black images with SDXL models, use the <a href="https://huggingface.co/madebyollin/sdxl-vae-fp16-fix/blob/main/sdxl_vae.safetensors" rel="external">FP16 Fixed VAE</a>.</p>
 </div>
 <h3 id="quantization-mode">Quantization mode</h3>
 <p>Used to decide when the quantization step will happen on model load.<br />
@@ -5456,9 +5538,11 @@ Having a working Triton or Inductor install is highly recommended.  </p>
   Requires Ada (RTX 4000) or newer GPUs for FP8 matmul.  </li>
 <li><strong>AMD</strong><br />
   Requires RDNA2 (RX 6000) or newer GPUs for INT8 matmul.<br />
-  Requires MI300X or RDNA4 (RX 9000) for FP8 matmul.  </li>
+  Requires MI300X or RDNA4 (RX 9000) for FP8 matmul.  <ul>
 <li>RDNA3 (RX 7000) supports INT8 matmul but runs at the same speed as FP16.  </li>
 <li>RDNA2 (RX 6000) and older GPUs are supported via Triton with INT8 DP4A.  </li>
+</ul>
+</li>
 <li><strong>Intel</strong><br />
   Requires Alchemist (Arc A) or newer GPUs for INT8 matmul.<br />
   Intel doesn't support FP8 matmul.<br />
@@ -5494,8 +5578,8 @@ For example, <code>minimum_6bit</code> will quantize the specified modules to <c
 Default is empty.  </p>
 <p>An example dict:  </p>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="nt">"int8"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"transformer_blocks.0.img_mod.1.weight"</span><span class="p">,</span><span class="w"> </span><span class="s2">"transformer_blocks.0.*"</span><span class="p">],</span>
-<span class="nt">"minimum_6bit"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"img_in"</span><span class="p">]</span>
+<span class="nt">&quot;int8&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;transformer_blocks.0.img_mod.1.weight&quot;</span><span class="p">,</span><span class="w"> </span><span class="s2">&quot;transformer_blocks.0.*&quot;</span><span class="p">],</span>
+<span class="nt">&quot;minimum_6bit&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;img_in&quot;</span><span class="p">]</span>
 <span class="p">}</span>
 </code></pre></div>
 <h3 id="group-size">Group size</h3>
@@ -5545,7 +5629,7 @@ Default is <code>None</code></p>
 <p>Enabling this option will apply SVD quantization on top of SDNQ quantization.<br />
 SVD has much higher quality but runs much slower and takes much longer to quantize a model.<br />
 SVD also makes LoRAs usable with 4-bit quantization.<br />
-More info on SVD quantization: <a href="https://arxiv.org/abs/2411.05007">https://arxiv.org/abs/2411.05007</a><br />
+More info on SVD quantization: <a href="https://arxiv.org/abs/2411.05007" rel="external">https://arxiv.org/abs/2411.05007</a><br />
 This option can stack together with Hadamard rotations.<br />
 Disabled by default.  </p>
 <p>Note: SVD lowrank used by SDNQ is not deterministic.<br />
@@ -5717,10 +5801,10 @@ Enabled by default.  </p>
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.footer", "navigation.indexes", "navigation.instant", "navigation.instant.preview", "navigation.path", "navigation.sections", "navigation.tabs", "navigation.top", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.footer", "navigation.indexes", "navigation.instant", "navigation.instant.preview", "navigation.path", "navigation.sections", "navigation.tabs", "navigation.top", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../assets/javascripts/bundle.64ff5bb9.min.js"></script>
       
     
   </body>

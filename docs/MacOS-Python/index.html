@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../favicon.ico">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+      <meta name="generator" content="mkdocs-1.12.0, mkdocs-material-9.8.2">
     
     
       
@@ -31,10 +31,10 @@
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -570,6 +570,8 @@
       
         
       
+        
+      
     
     
     
@@ -639,6 +641,34 @@
     
   
     Quick Notes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Compare/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    App Comparison
   
 
     
@@ -4591,6 +4621,48 @@
 
 
 
+  
+
+
+  <nav class="md-path" aria-label="Navigation" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href=".." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Quick Start
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../Platforms/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Platforms
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
 
               
               <article class="md-content__inner md-typeset">
@@ -4611,22 +4683,24 @@ Homebrew Python mainly exists to support Homebrew packages.</p>
 <p>Homebrew also removes old package versions over time.
 For example, you might need Python 3.12/3.13 for SD.Next while using 3.14 elsewhere.</p>
 <p>Use a dedicated version manager for user-managed Python installs.
-This guide uses <a href="https://asdf-vm.com/">asdf</a> with the <a href="https://github.com/asdf-community/asdf-python">Python plugin</a>, but equivalent tools are fine.</p>
-<p>Sources / Further reading:
-- <a href="https://justinmayer.com/posts/homebrew-python-is-not-for-you/">https://justinmayer.com/posts/homebrew-python-is-not-for-you/</a>
-- <a href="https://hackercodex.com/guide/python-development-environment-on-mac-osx/">https://hackercodex.com/guide/python-development-environment-on-mac-osx/</a>
-- <a href="https://github.com/asdf-community/asdf-python">https://github.com/asdf-community/asdf-python</a>
-- <a href="https://asdf-vm.com/">https://asdf-vm.com/</a>
-- <a href="https://docs.brew.sh/Installation">https://docs.brew.sh/Installation</a></p>
+This guide uses <a href="https://asdf-vm.com/" rel="external">asdf</a> with the <a href="https://github.com/asdf-community/asdf-python" rel="external">Python plugin</a>, but equivalent tools are fine.</p>
+<p>Sources / Further reading:</p>
+<ul>
+<li><a href="https://justinmayer.com/posts/homebrew-python-is-not-for-you/" rel="external">https://justinmayer.com/posts/homebrew-python-is-not-for-you/</a></li>
+<li><a href="https://hackercodex.com/guide/python-development-environment-on-mac-osx/" rel="external">https://hackercodex.com/guide/python-development-environment-on-mac-osx/</a></li>
+<li><a href="https://github.com/asdf-community/asdf-python" rel="external">https://github.com/asdf-community/asdf-python</a></li>
+<li><a href="https://asdf-vm.com/" rel="external">https://asdf-vm.com/</a></li>
+<li><a href="https://docs.brew.sh/Installation" rel="external">https://docs.brew.sh/Installation</a></li>
+</ul>
 <h2 id="installation-instructions">Installation Instructions</h2>
 <ol>
 <li>If you haven't got Homebrew installed already:</li>
 </ol>
 <div class="highlight"><pre><span></span><code>mkdir<span class="w"> </span>homebrew<span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span>curl<span class="w"> </span>-L<span class="w"> </span>https://github.com/Homebrew/brew/tarball/master<span class="w"> </span><span class="p">|</span><span class="w"> </span>tar<span class="w"> </span>xz<span class="w"> </span>--strip-components<span class="w"> </span><span class="m">1</span><span class="w"> </span>-C<span class="w"> </span>homebrew
 
-<span class="nb">eval</span><span class="w"> </span><span class="s2">"</span><span class="k">$(</span>homebrew/bin/brew<span class="w"> </span>shellenv<span class="k">)</span><span class="s2">"</span>
+<span class="nb">eval</span><span class="w"> </span><span class="s2">&quot;</span><span class="k">$(</span>homebrew/bin/brew<span class="w"> </span>shellenv<span class="k">)</span><span class="s2">&quot;</span>
 brew<span class="w"> </span>update<span class="w"> </span>--force<span class="w"> </span>--quiet
-chmod<span class="w"> </span>-R<span class="w"> </span>go-w<span class="w"> </span><span class="s2">"</span><span class="k">$(</span>brew<span class="w"> </span>--prefix<span class="k">)</span><span class="s2">/share/zsh"</span>
+chmod<span class="w"> </span>-R<span class="w"> </span>go-w<span class="w"> </span><span class="s2">&quot;</span><span class="k">$(</span>brew<span class="w"> </span>--prefix<span class="k">)</span><span class="s2">/share/zsh&quot;</span>
 </code></pre></div>
 <ol>
 <li>Install asdf and python build dependencies:</li>
@@ -4637,7 +4711,7 @@ chmod<span class="w"> </span>-R<span class="w"> </span>go-w<span class="w"> </sp
 <li>Add asdf to <code>.zshrc</code> to use it immediately and persistently:</li>
 </ol>
 <div class="highlight"><pre><span></span><code>.<span class="w"> </span><span class="k">$(</span>brew<span class="w"> </span>--prefix<span class="w"> </span>asdf<span class="k">)</span>/asdf.sh
-<span class="nb">echo</span><span class="w"> </span>-e<span class="w"> </span><span class="s2">"\n. </span><span class="k">$(</span>brew<span class="w"> </span>--prefix<span class="w"> </span>asdf<span class="k">)</span><span class="s2">/asdf.sh"</span><span class="w"> </span>&gt;&gt;<span class="w"> </span>~/.zshrc
+<span class="nb">echo</span><span class="w"> </span>-e<span class="w"> </span><span class="s2">&quot;\n. </span><span class="k">$(</span>brew<span class="w"> </span>--prefix<span class="w"> </span>asdf<span class="k">)</span><span class="s2">/asdf.sh&quot;</span><span class="w"> </span>&gt;&gt;<span class="w"> </span>~/.zshrc
 </code></pre></div>
 <ol>
 <li>Add the python asdf plugin:</li>
@@ -4788,10 +4862,10 @@ For general use, keep your preferred default Python version.</p>
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.footer", "navigation.indexes", "navigation.instant", "navigation.instant.preview", "navigation.path", "navigation.sections", "navigation.tabs", "navigation.top", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.footer", "navigation.indexes", "navigation.instant", "navigation.instant.preview", "navigation.path", "navigation.sections", "navigation.tabs", "navigation.top", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../assets/javascripts/bundle.64ff5bb9.min.js"></script>
       
     
   </body>

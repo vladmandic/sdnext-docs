@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../favicon.ico">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+      <meta name="generator" content="mkdocs-1.12.0, mkdocs-material-9.8.2">
     
     
       
@@ -31,10 +31,10 @@
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -570,6 +570,8 @@
       
         
       
+        
+      
     
     
     
@@ -639,6 +641,34 @@
     
   
     Quick Notes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Compare/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    App Comparison
   
 
     
@@ -4947,6 +4977,48 @@
 
 
 
+  
+
+
+  <nav class="md-path" aria-label="Navigation" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href=".." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Quick Start
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../Getting-Started/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Guides
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
 
               
               <article class="md-content__inner md-typeset">
@@ -4963,21 +5035,25 @@
 <h2 id="what-detailer-does">What Detailer does</h2>
 <h2 id="detect-objects">Detect objects</h2>
 <p>Using selected model(s) and settings, Detailer detects objects in the image.</p>
-<p>Settings:
-- Minimum confidence of detected object
-- Maximum number of detected objects
-- Max overlap between detected objects
-- Minimum and Maximum size of detected objects</p>
+<p>Settings:</p>
+<ul>
+<li>Minimum confidence of detected object</li>
+<li>Maximum number of detected objects</li>
+<li>Max overlap between detected objects</li>
+<li>Minimum and Maximum size of detected objects</li>
+</ul>
 <h2 id="detail-object">Detail object</h2>
 <ol>
 <li>Crop each detected object and resize it to a resolution suitable for the loaded model.</li>
 <li>Run inpaint for each cropped object using configured rules.</li>
 <li>Resize the result back to original size and place it into the original image.</li>
 </ol>
-<p>Settings:
-- Prompt and Negative prompt<br />
-- Steps and Strength of inpaint operation<br />
-- Edge padding and Edge blur  </p>
+<p>Settings:</p>
+<ul>
+<li>Prompt and Negative prompt  </li>
+<li>Steps and Strength of inpaint operation  </li>
+<li>Edge padding and Edge blur  </li>
+</ul>
 <h2 id="notes">Notes</h2>
 <h3 id="prompt">Prompt</h3>
 <p>If detailer prompt is specified, it will be used, otherwise primary prompt will be used.
@@ -4985,9 +5061,11 @@ In case you want to add detailer-specific prompts but also keep the primary prom
 <p>For example, <code>[prompt]. blue eyes</code></p>
 <h2 id="advanced-usage">Advanced Usage</h2>
 <h3 id="separating-prompts">Separating prompts</h3>
-<p>If Detailer prompt contains multiple lines, each line is used separately:
-- For each detailer model (in order)
-- For each detected object (in order)</p>
+<p>If Detailer prompt contains multiple lines, each line is used separately:</p>
+<ul>
+<li>For each detailer model (in order)</li>
+<li>For each detected object (in order)</li>
+</ul>
 <p>Example with single model and 3 detected objects:</p>
 <div class="highlight"><pre><span></span><code>Base Prompt:
   three woman walking down the city street  
@@ -5005,12 +5083,14 @@ Prefix a line with <code>[CLASS=name]</code> to route that line's prompt to any 
 <p><code>[CLASS=face]</code> detailed eyes, sharp iris<br />
 <code>[CLASS=hand]</code> five fingers, correct anatomy  </p>
 </blockquote>
-<p>Notes:
-- Class names are matched case-insensitively against the classes listed in logs when the model loads<br />
-- Multiple classes can share one line: <code>[CLASS=head,face]</code> ....<br />
-- Lines without a <code>[CLASS=...]</code> tag are used as before — assigned by position to any detection with no matching class tag<br />
-- If there are no lines without a <code>[CLASS=...]</code> tag, detections with no matching class tag use the primary prompt, as if a <code>[prompt]</code> line had been added<br />
-- If a <code>[CLASS=name]</code> tag never matches a detection, a warning is logged in case it's a typo  </p>
+<p>Notes:</p>
+<ul>
+<li>Class names are matched case-insensitively against the classes listed in logs when the model loads  </li>
+<li>Multiple classes can share one line: <code>[CLASS=head,face]</code> ....  </li>
+<li>Lines without a <code>[CLASS=...]</code> tag are used as before — assigned by position to any detection with no matching class tag  </li>
+<li>If there are no lines without a <code>[CLASS=...]</code> tag, detections with no matching class tag use the primary prompt, as if a <code>[prompt]</code> line had been added  </li>
+<li>If a <code>[CLASS=name]</code> tag never matches a detection, a warning is logged in case it's a typo  </li>
+</ul>
 <p>The same syntax applies to negative prompts.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
@@ -5023,11 +5103,13 @@ Add a line with <code>[SKIP=name]</code> to the detailer prompt or the detailer 
 <p><code>[SKIP=eyes]</code><br />
 <code>[CLASS=face]</code> detailed skin  </p>
 </blockquote>
-<p>Notes:
-- Class names are matched case-insensitively against the classes listed in logs when the model loads<br />
-- Multiple classes can share one line: <code>[SKIP=eyes,hand]</code><br />
-- Skip lines are not used as prompt text, and a detailer prompt that only contains skip lines still uses the primary prompt<br />
-- Skipped detections don't count towards Max detected and don't use up positional prompt lines  </p>
+<p>Notes:</p>
+<ul>
+<li>Class names are matched case-insensitively against the classes listed in logs when the model loads  </li>
+<li>Multiple classes can share one line: <code>[SKIP=eyes,hand]</code>  </li>
+<li>Skip lines are not used as prompt text, and a detailer prompt that only contains skip lines still uses the primary prompt  </li>
+<li>Skipped detections don't count towards Max detected and don't use up positional prompt lines  </li>
+</ul>
 <p>If a class has both <code>[SKIP=name]</code> and a <code>[CLASS=name]</code> line, the <code>[CLASS]</code> line wins: the detection is processed with its prompt and a warning is logged
 If a <code>[SKIP=name]</code> tag never matches a detection, a warning is logged in case it's a typo</p>
 <p>With Include detections enabled, skipped detections are shown in yellow and detections where the skip was overridden by a <code>[CLASS]</code> line in red</p>
@@ -5053,21 +5135,25 @@ And one multi-class model:
   <code>yolo11m</code></p>
 <p>Additional models can be added by downloading a pretrained model and placing it in the folder specified in <em>Settings -&gt; System paths -&gt; Yolo models</em> (default: <code>models/yolo</code>).</p>
 <h3 id="transformers">Transformers</h3>
-<p>In addition to YOLO models, Detailer can also use as several transformers-based models, some specific to vision-language tasks, and some for open-vocabulary detection and segmentation.:<br />
-- <a href="https://huggingface.co/facebook/sam3">Facebook-SAM3</a> hybrid promptable concept segmentation and detection network
-- <a href="https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct">Qwen3-VL</a> vision-language autoregressive foundation models, in <em>2B, 4B, and 8B</em> variants
-- <a href="https://huggingface.co/microsoft/Florence-2-large">Florence-2</a> lightweight multi-task vision sequence-to-sequence models, in <em>base and large</em> variants
-- <a href="https://huggingface.co/IDEA-Research/grounding-dino-base">Grounding-DINO</a> open-vocabulary object detection models, in <em>tiny and base</em> variants</p>
+<p>In addition to YOLO models, Detailer can also use as several transformers-based models, some specific to vision-language tasks, and some for open-vocabulary detection and segmentation.:  </p>
+<ul>
+<li><a href="https://huggingface.co/facebook/sam3" rel="external">Facebook-SAM3</a> hybrid promptable concept segmentation and detection network</li>
+<li><a href="https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct" rel="external">Qwen3-VL</a> vision-language autoregressive foundation models, in <em>2B, 4B, and 8B</em> variants</li>
+<li><a href="https://huggingface.co/microsoft/Florence-2-large" rel="external">Florence-2</a> lightweight multi-task vision sequence-to-sequence models, in <em>base and large</em> variants</li>
+<li><a href="https://huggingface.co/IDEA-Research/grounding-dino-base" rel="external">Grounding-DINO</a> open-vocabulary object detection models, in <em>tiny and base</em> variants</li>
+</ul>
 <p>Select any of the above models in the detailer model selection dropdown<br />
 and enter your human-readable target descriptions as <em>detailer instructions</em>  </p>
 <p>For example:</p>
 <blockquote>
 <p><em>glasses, optional hat, left hand, largest tree in the background</em>  </p>
 </blockquote>
-<p>Notes:
-- VL models are much larger, so use them with caution<br />
-- LLMs process data sequentially, meaning if a model cannot find one specific item, it may skip subsequent items in the prompt<br />
-- SAM3 is a <a href="https://vladmandic.github.io/sdnext-docs/Gated/">gated model</a>  </p>
+<p>Notes:</p>
+<ul>
+<li>VL models are much larger, so use them with caution  </li>
+<li>LLMs process data sequentially, meaning if a model cannot find one specific item, it may skip subsequent items in the prompt  </li>
+<li>SAM3 is a <a href="https://vladmandic.github.io/sdnext-docs/Gated/" rel="external">gated model</a>  </li>
+</ul>
 <h2 id="expert-mode">Expert Mode</h2>
 <p>The model list is usually shown as a dropdown where one or more models can be selected.
 You can also use the button next to the list to switch to a text box for manual model input and optional parameters.
@@ -5208,10 +5294,10 @@ Overriding some parameter values may result in unexpected behavior or errors</p>
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.footer", "navigation.indexes", "navigation.instant", "navigation.instant.preview", "navigation.path", "navigation.sections", "navigation.tabs", "navigation.top", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.footer", "navigation.indexes", "navigation.instant", "navigation.instant.preview", "navigation.path", "navigation.sections", "navigation.tabs", "navigation.top", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../assets/javascripts/bundle.64ff5bb9.min.js"></script>
       
     
   </body>

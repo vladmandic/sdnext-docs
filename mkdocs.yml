@@ -13,6 +13,8 @@ plugins:
   - tags
   - ezlinks
   - gh-admonitions
+hooks:
+  - normalize_markdown_lists.py
 markdown_extensions:
   - abbr
   - admonition
@@ -76,6 +78,7 @@ nav:
   - Home:
     - Quick Start: index.md
     - Quick Notes: Notes.md
+    - App Comparison: Compare.md
   - Install:
     - Install: Installation.md
     - Update: Update.md

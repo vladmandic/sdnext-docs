@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../favicon.ico">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+      <meta name="generator" content="mkdocs-1.12.0, mkdocs-material-9.8.2">
     
     
       
@@ -31,10 +31,10 @@
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -570,6 +570,8 @@
       
         
       
+        
+      
     
     
     
@@ -639,6 +641,34 @@
     
   
     Quick Notes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Compare/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    App Comparison
   
 
     
@@ -4691,6 +4721,48 @@
 
 
 
+  
+
+
+  <nav class="md-path" aria-label="Navigation" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href=".." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Quick Start
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../Platforms/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Platforms
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
 
               
               <article class="md-content__inner md-typeset">
@@ -4707,18 +4779,18 @@
 <div class="admonition warning">
 <p class="admonition-title">Important</p>
 <p>AMD ROCm on Windows is marked as <em>EXPERIMENTAL</em> by AMD<br />
-Do not create SD.Next GitHub issues before first discussing your setup on <strong>SD.Next Discord</strong> <a href="https://discord.com/channels/1101998836328697867/1421551421945413786">ROCm channel</a></p>
+Do not create SD.Next GitHub issues before first discussing your setup on <strong>SD.Next Discord</strong> <a href="https://discord.com/channels/1101998836328697867/1421551421945413786" rel="external">ROCm channel</a></p>
 </div>
-<p>For current level of AMD ROCm support on Windows, refer to AMD's official <a href="https://github.com/ROCm/TheRock/blob/main/docs/development/windows_support.md">documentation</a>  </p>
+<p>For current level of AMD ROCm support on Windows, refer to AMD's official <a href="https://github.com/ROCm/TheRock/blob/main/docs/development/windows_support.md" rel="external">documentation</a>  </p>
 <p>This guide assumes that appropriate AMD GPU drivers are already installed</p>
 <div class="admonition tip">
 <p class="admonition-title">Tip</p>
-<p>To clean your system from older GPU drivers, you can use <a href="https://ddu.software/index.html">DDU: Display Driver Uninstaller</a></p>
+<p>To clean your system from older GPU drivers, you can use <a href="https://ddu.software/index.html" rel="external">DDU: Display Driver Uninstaller</a></p>
 </div>
 <p>On Windows, you do not install system-level ROCm toolkit runfiles or SDKs</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
-<p>If you're switching from older <a href="https://vladmandic.github.io/sdnext-docs/ZLUDA">ZLUDA</a> setup<br />
+<p>If you're switching from older <a href="https://vladmandic.github.io/sdnext-docs/ZLUDA" rel="external">ZLUDA</a> setup<br />
 it is recommended to perform a clean installation of SD.Next or at least remove existing <code>venv</code> folder before proceeding</p>
 </div>
 <h2 id="torch-installation">Torch Installation</h2>
@@ -4731,12 +4803,12 @@ you can force-reinstall it by starting SD.Next with the <code>--reinstall --use-
 <p><em>For example:</em></p>
 <div class="highlight"><pre><span></span><code>venv<span class="se">\S</span>cripts<span class="se">\a</span>ctivate
 pip<span class="w"> </span>uninstall<span class="w"> </span>torch<span class="w"> </span>torchvision
-pip<span class="w"> </span>install<span class="w"> </span>torch<span class="o">[</span>device-<span class="o">{</span>arch<span class="o">}]==</span><span class="m">2</span>.14.0+rocm10.1.0<span class="s2">" "</span>torchvision<span class="o">[</span>device-<span class="o">{</span>arch<span class="o">}]==</span><span class="m">0</span>.29.0a0+rocm10.1.0<span class="s2">" "</span><span class="nv">torchaudio</span><span class="o">==</span><span class="m">2</span>.11.0.3+rocm10.1.0<span class="s2">" -U --index-url https://stable.repo.amd.com/rocm/whl-next/ --extra-index-url https://stable.repo.amd.com/rocm/pytorch/whl-next/</span>
+pip<span class="w"> </span>install<span class="w"> </span>torch<span class="o">[</span>device-<span class="o">{</span>arch<span class="o">}]==</span><span class="m">2</span>.14.0+rocm10.1.0<span class="s2">&quot; &quot;</span>torchvision<span class="o">[</span>device-<span class="o">{</span>arch<span class="o">}]==</span><span class="m">0</span>.29.0a0+rocm10.1.0<span class="s2">&quot; &quot;</span><span class="nv">torchaudio</span><span class="o">==</span><span class="m">2</span>.11.0.3+rocm10.1.0<span class="s2">&quot; -U --index-url https://stable.repo.amd.com/rocm/whl-next/ --extra-index-url https://stable.repo.amd.com/rocm/pytorch/whl-next/</span>
 <span class="s2">deactivate</span>
 </code></pre></div>
 <p>where <code>{arch}</code> should be replaced with your target device architecture, for example <code>gfx1201</code>  <br />
-For a full list of GPU names and corresponding architecture strings, refer to <a href="https://llvm.org/docs/AMDGPUUsage.html#processors">documentation</a></p>
-<p>For details, refer to <a href="https://rocm.docs.amd.com/projects/ai-ecosystem/en/latest/frameworks/pytorch/install.html?rocm-ver=10.1.0&amp;fam=radeon&amp;os=windows&amp;pytorch-ver=2.14.0&amp;i=pip&amp;w=compute&amp;gpu=amd-radeon-rx-9070-xt&amp;gfx=gfx1201">AMD Torch ROCm Install Documentation</a></p>
+For a full list of GPU names and corresponding architecture strings, refer to <a href="https://llvm.org/docs/AMDGPUUsage.html#processors" rel="external">documentation</a></p>
+<p>For details, refer to <a href="https://rocm.docs.amd.com/projects/ai-ecosystem/en/latest/frameworks/pytorch/install.html?rocm-ver=10.1.0&amp;fam=radeon&amp;os=windows&amp;pytorch-ver=2.14.0&amp;i=pip&amp;w=compute&amp;gpu=amd-radeon-rx-9070-xt&amp;gfx=gfx1201" rel="external">AMD Torch ROCm Install Documentation</a></p>
 <h2 id="triton-installation">Triton Installation</h2>
 <p>Triton is required for torch compile features and can also greatly improve performance of quantization and attention operations on AMD GPUs<br />
 However, it is <em>NOT</em> required for general usage of SD.Next with ROCm on Windows  </p>
@@ -4748,16 +4820,20 @@ pip<span class="w"> </span>install<span class="w"> </span>triton-windows<span cl
 deactivate
 </code></pre></div>
 <h3 id="visual-c-redistributables">Visual C++ Redistributables</h3>
-<p>Because compiled binaries (such as <code>libtriton.pyd</code>) link against MSVC, ensure the system runtime is updated:
-- Download and run the 64-bit runtime <a href="https://aka.ms/vs/17/release/vc_redist.x64.exe">Visual C++ Redistributable</a></p>
+<p>Because compiled binaries (such as <code>libtriton.pyd</code>) link against MSVC, ensure the system runtime is updated:</p>
+<ul>
+<li>Download and run the 64-bit runtime <a href="https://aka.ms/vs/17/release/vc_redist.x64.exe" rel="external">Visual C++ Redistributable</a></li>
+</ul>
 <h3 id="build-environment">Build Environment</h3>
-<p>To install build environment, follow these steps:
-- Download Microsoft Visual Studio bootstrapper<br />
-<a href="https://aka.ms/vs/17/release/vs_BuildTools.exe">https://aka.ms/vs/17/release/vs_BuildTools.exe</a><br />
-- Run in elevated command prompt or powershell</p>
-<blockquote>
+<p>To install build environment, follow these steps:</p>
+<ul>
+<li>Download Microsoft Visual Studio bootstrapper<br />
+<a href="https://aka.ms/vs/17/release/vs_BuildTools.exe" rel="external">https://aka.ms/vs/17/release/vs_BuildTools.exe</a>  </li>
+<li>Run in elevated command prompt or powershell<blockquote>
 <p><code>vs_BuildTools.exe --passive --wait --add Microsoft.VisualStudio.Workload.VCTools --includeRecommended</code></p>
 </blockquote>
+</li>
+</ul>
 <div class="admonition warning">
 <p class="admonition-title">Important</p>
 <p>After VS build tools installation completes, make sure you use the newly created shortcut to command prompt that has the build tools environment initialized<br />
@@ -4892,10 +4968,10 @@ Start the shortcut and then start <strong>SD.Next</strong> from that Command pro
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.footer", "navigation.indexes", "navigation.instant", "navigation.instant.preview", "navigation.path", "navigation.sections", "navigation.tabs", "navigation.top", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.footer", "navigation.indexes", "navigation.instant", "navigation.instant.preview", "navigation.path", "navigation.sections", "navigation.tabs", "navigation.top", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../assets/javascripts/bundle.64ff5bb9.min.js"></script>
       
     
   </body>

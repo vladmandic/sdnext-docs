@@ -1,5 +1,4 @@
-mkdocs==1.6.1
-mkdocs-material==9.7.6
-mkdocs-material[imaging]
+mkdocs-ng==1.12.0
+mkdocs-ng-material[imaging]==9.8.2
 mkdocs-github-admonitions-plugin
 mkdocs-ezlinks-plugin

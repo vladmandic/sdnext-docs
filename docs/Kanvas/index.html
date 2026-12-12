@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../favicon.ico">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+      <meta name="generator" content="mkdocs-1.12.0, mkdocs-material-9.8.2">
     
     
       
@@ -31,10 +31,10 @@
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -570,6 +570,8 @@
       
         
       
+        
+      
     
     
     
@@ -639,6 +641,34 @@
     
   
     Quick Notes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Compare/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    App Comparison
   
 
     
@@ -5131,6 +5161,48 @@
 
 
 
+  
+
+
+  <nav class="md-path" aria-label="Navigation" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href=".." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Quick Start
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../Themes/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    User Interface
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
 
               
               <article class="md-content__inner md-typeset">
@@ -5143,7 +5215,7 @@
 
 
 <h1 id="kanvas">Kanvas</h1>
-<p><a href="https://github.com/vladmandic/sdnext-kanvas">Kanvas</a> is an advanced image editing module for <a href="https://github.com/vladmandic/sdnext">SD.Next</a><br />
+<p><a href="https://github.com/vladmandic/sdnext-kanvas" rel="external">Kanvas</a> is an advanced image editing module for <a href="https://github.com/vladmandic/sdnext" rel="external">SD.Next</a><br />
 with tools for upload, paste, paint, resize, crop, filters, text, outpainting, masking, and multi-stage workflows.</p>
 <h2 id="at-a-glance">At a Glance</h2>
 <ul>
@@ -5154,7 +5226,7 @@ with tools for upload, paste, paint, resize, crop, filters, text, outpainting, m
 </ul>
 <h2 id="quick-navigation">Quick Navigation</h2>
 <ul>
-<li><a href="./#kanvas">Kanvas</a></li>
+<li><a href="./#kanvas">Kanvas</a><ul>
 <li><a href="./#at-a-glance">At a Glance</a></li>
 <li><a href="./#quick-navigation">Quick Navigation</a><ul>
 <li><a href="./#stages">Stages</a></li>
@@ -5180,6 +5252,8 @@ with tools for upload, paste, paint, resize, crop, filters, text, outpainting, m
 <li><a href="./#server-side-masking">Server-side Masking</a></li>
 <li><a href="./#disable-kanvas">Disable Kanvas</a></li>
 <li><a href="./#implementation">Implementation</a></li>
+</ul>
+</li>
 </ul>
 </li>
 </ul>
@@ -5227,17 +5301,21 @@ Legacy <strong>Img2Img</strong> continues to use standard <em>Gradio</em> image 
 <h3 id="stages">Stages</h3>
 <p>Kanvas supports multiple stages.<br />
 Each stage has its own <strong>image layer</strong> and <strong>mask layer</strong>, and each layer can contain multiple objects.</p>
-<p>The stages panel appears above the shapes list and provides:
-- Current active stage
-- Stage thumbnails (from the stage image layer)
-- Stage resolution
-- Add stage (<code>+</code>)
-- Delete stage (<code>×</code>) for non-primary stages</p>
-<p>Rules and limits:
-- Maximum of 10 stages
-- Stage 1 cannot be deleted
-- Clicking a stage switches active editing to that stage
-- Clicking a stage without an image thumbnail opens upload</p>
+<p>The stages panel appears above the shapes list and provides:</p>
+<ul>
+<li>Current active stage</li>
+<li>Stage thumbnails (from the stage image layer)</li>
+<li>Stage resolution</li>
+<li>Add stage (<code>+</code>)</li>
+<li>Delete stage (<code>×</code>) for non-primary stages</li>
+</ul>
+<p>Rules and limits:</p>
+<ul>
+<li>Maximum of 10 stages</li>
+<li>Stage 1 cannot be deleted</li>
+<li>Clicking a stage switches active editing to that stage</li>
+<li>Clicking a stage without an image thumbnail opens upload</li>
+</ul>
 <div class="admonition warning">
 <p class="admonition-title">Important</p>
 <p>Processing/export uses the <strong>currently active stage only</strong>.<br />
@@ -5246,12 +5324,14 @@ Switch to the stage you want before sending to SD.Next.</p>
 <h3 id="working-with-objects">Working with Objects</h3>
 <p>Objects can be <strong>images</strong>, <strong>painted shapes</strong> (for example brush strokes), or <strong>text</strong>.<br />
 Objects are independent and can be selected, moved, transformed, cropped, filtered, or deleted.</p>
-<p>Example:
-1. Upload an image.
-2. Click the image to select it.
-3. Click <em>Move/Resize</em>.
-4. Move or resize using mouse/touch.
-5. Add additional images or drawings as separate objects.</p>
+<p>Example:</p>
+<ol>
+<li>Upload an image.</li>
+<li>Click the image to select it.</li>
+<li>Click <em>Move/Resize</em>.</li>
+<li>Move or resize using mouse/touch.</li>
+<li>Add additional images or drawings as separate objects.</li>
+</ol>
 <div class="admonition tip">
 <p class="admonition-title">Tip</p>
 <p>By default, the stage is auto-scaled to fit the visible area.<br />
@@ -5262,16 +5342,20 @@ For precise edits, enable <em>Zoom lock</em> and work at 1:1 scale.</p>
 <p>To pan while zoomed in, hold <em>Ctrl</em> and drag.</p>
 </div>
 <h3 id="shapes-list">Shapes List</h3>
-<p>Kanvas displays a live shapes list for the active layer:
-- The title shows the active layer and shape count
-- Each entry displays the shape type and size
-- Click an entry to select it on the canvas</p>
+<p>Kanvas displays a live shapes list for the active layer:</p>
+<ul>
+<li>The title shows the active layer and shape count</li>
+<li>Each entry displays the shape type and size</li>
+<li>Click an entry to select it on the canvas</li>
+</ul>
 <p>This is useful when shapes overlap and are hard to select directly.</p>
 <h3 id="text-vs-image-vs-inpaint">Text vs Image vs Inpaint</h3>
-<p>When processing starts, Kanvas rasterizes the <strong>active stage</strong> layers, and SD.Next selects the workflow based on available inputs:
-- If image is empty, SD.Next uses <em>text-to-image</em>
-- If image exists, SD.Next uses <em>image-to-image</em>
-- If mask contains content, SD.Next uses <em>inpainting</em></p>
+<p>When processing starts, Kanvas rasterizes the <strong>active stage</strong> layers, and SD.Next selects the workflow based on available inputs:</p>
+<ul>
+<li>If image is empty, SD.Next uses <em>text-to-image</em></li>
+<li>If image exists, SD.Next uses <em>image-to-image</em></li>
+<li>If mask contains content, SD.Next uses <em>inpainting</em></li>
+</ul>
 <p>In short, this decision can be summarized as:</p>
 <table>
 <thead>
@@ -5316,11 +5400,15 @@ For precise edits, enable <em>Zoom lock</em> and work at 1:1 scale.</p>
 <p>Use <strong>Paste</strong> to insert content from the clipboard.</p>
 <p>Use <strong>Remove</strong> to delete the selected object.</p>
 <h3 id="undo-redo">Undo / Redo</h3>
-<p>Kanvas maintains edit history and supports both toolbar and keyboard undo/redo:
-- <strong>Toolbar</strong>: Undo (<code>⟲</code>) and Redo (<code>⟳</code>)
-- <strong>Keyboard</strong>:
-  - Undo: <code>Ctrl+Z</code> (or <code>Cmd+Z</code> on macOS)
-  - Redo: <code>Ctrl+Shift+Z</code>, <code>Cmd+Shift+Z</code>, or <code>Ctrl+Y</code></p>
+<p>Kanvas maintains edit history and supports both toolbar and keyboard undo/redo:</p>
+<ul>
+<li><strong>Toolbar</strong>: Undo (<code>⟲</code>) and Redo (<code>⟳</code>)</li>
+<li><strong>Keyboard</strong>:<ul>
+<li>Undo: <code>Ctrl+Z</code> (or <code>Cmd+Z</code> on macOS)</li>
+<li>Redo: <code>Ctrl+Shift+Z</code>, <code>Cmd+Shift+Z</code>, or <code>Ctrl+Y</code></li>
+</ul>
+</li>
+</ul>
 <p>History tracks structural edits (upload, remove, resize, filters, text, outpainting, stage operations) and paint/wand operations.</p>
 <div class="admonition tip">
 <p class="admonition-title">Tip</p>
@@ -5336,28 +5424,36 @@ For precise edits, enable <em>Zoom lock</em> and work at 1:1 scale.</p>
 <h3 id="paint">Paint</h3>
 <p>Use <strong>Free Paint</strong> to draw on the active layer with customizable brush settings.</p>
 <h3 id="magic-wand">Magic Wand</h3>
-<p>Use <strong>Magic Wand</strong> to fill contiguous regions based on color similarity:
-- Works in both image and mask layers
-- Uses the current brush color, opacity, and blend mode
-- For mask layer painting, color is converted to grayscale
-- Tolerance controls how broadly similar pixels are included</p>
-<p>Wand matching sources:
-- <strong>Default</strong>: Samples from the active layer
-- <strong>Merged</strong> (optional): Samples from the combined image and mask view</p>
-<p>Typical flow:
-1. Select active layer (<em>image</em> or <em>mask</em>).
-2. Click <em>Magic Wand</em>.
-3. Adjust tolerance (and optionally enable <em>merged</em>).
-4. Click or drag on canvas to fill matching contiguous areas.</p>
+<p>Use <strong>Magic Wand</strong> to fill contiguous regions based on color similarity:</p>
+<ul>
+<li>Works in both image and mask layers</li>
+<li>Uses the current brush color, opacity, and blend mode</li>
+<li>For mask layer painting, color is converted to grayscale</li>
+<li>Tolerance controls how broadly similar pixels are included</li>
+</ul>
+<p>Wand matching sources:</p>
+<ul>
+<li><strong>Default</strong>: Samples from the active layer</li>
+<li><strong>Merged</strong> (optional): Samples from the combined image and mask view</li>
+</ul>
+<p>Typical flow:</p>
+<ol>
+<li>Select active layer (<em>image</em> or <em>mask</em>).</li>
+<li>Click <em>Magic Wand</em>.</li>
+<li>Adjust tolerance (and optionally enable <em>merged</em>).</li>
+<li>Click or drag on canvas to fill matching contiguous areas.</li>
+</ol>
 <h3 id="outpaint">Outpaint</h3>
-<p>Typical outpaint flow:
-1. Upload image to image layer.
-2. Resize stage to target resolution.
-3. Use <em>Move/Resize</em> to position the image.
-4. Click <em>Outpaint</em> to enter outpaint mode.
-5. Adjust blur/expand.
-6. Click <em>Outpaint</em> again to apply.
-7. Start SD.Next processing.</p>
+<p>Typical outpaint flow:</p>
+<ol>
+<li>Upload image to image layer.</li>
+<li>Resize stage to target resolution.</li>
+<li>Use <em>Move/Resize</em> to position the image.</li>
+<li>Click <em>Outpaint</em> to enter outpaint mode.</li>
+<li>Adjust blur/expand.</li>
+<li>Click <em>Outpaint</em> again to apply.</li>
+<li>Start SD.Next processing.</li>
+</ol>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
 <p>Higher expand values increase overlap, which can improve blending.</p>
@@ -5367,11 +5463,13 @@ For precise edits, enable <em>Zoom lock</em> and work at 1:1 scale.</p>
 <p>Outpainting requires suitable <em>Input -&gt; Denoising strength</em> in SD.Next (typically 0.65-0.85).</p>
 </div>
 <h3 id="filters">Filters</h3>
-<p>Use <strong>Filters</strong> on selected objects:
-1. Select the object
-2. Click <strong>Filters</strong>
-3. Choose a filter and adjust its value
-4. Click <strong>Filters</strong> again to apply</p>
+<p>Use <strong>Filters</strong> on selected objects:</p>
+<ol>
+<li>Select the object</li>
+<li>Click <strong>Filters</strong></li>
+<li>Choose a filter and adjust its value</li>
+<li>Click <strong>Filters</strong> again to apply</li>
+</ol>
 <h3 id="text">Text</h3>
 <p>Use <strong>Text</strong> to add text: Set the font and value, then drag to create a text box on the active layer.</p>
 <h3 id="zoom-scale">Zoom / Scale</h3>
@@ -5385,33 +5483,37 @@ For precise edits, enable <em>Zoom lock</em> and work at 1:1 scale.</p>
 </ul>
 <h3 id="settings">Settings</h3>
 <p>Use <strong>Settings</strong> to customize Kanvas behavior and UI defaults. Settings persist in browser local storage across sessions.</p>
-<p>Available options:
-- <strong>Toolbar size</strong>: changes toolbar icon/button size.
-- <strong>Toolbar hue</strong>: adjusts the toolbar color theme hue.
-- <strong>Overlay width</strong>: changes overlay panel width.
-- <strong>Allow toolbar hide</strong>: allows the toolbar to be hidden.
-- <strong>Zoom lock</strong>: keeps manual zoom behavior instead of auto-fit.
-- <strong>Max canvas size</strong>: limits stage size during resize operations.
-- <strong>Brush size</strong>: sets the default brush size.
-- <strong>Outpaint fill</strong>: toggles fill behavior for outpaint operations.
-- <strong>Show messages</strong>: enables/disables status toast messages.
-- <strong>Message timeout</strong>: controls how long status messages stay visible.</p>
+<p>Available options:</p>
+<ul>
+<li><strong>Toolbar size</strong>: changes toolbar icon/button size.</li>
+<li><strong>Toolbar hue</strong>: adjusts the toolbar color theme hue.</li>
+<li><strong>Overlay width</strong>: changes overlay panel width.</li>
+<li><strong>Allow toolbar hide</strong>: allows the toolbar to be hidden.</li>
+<li><strong>Zoom lock</strong>: keeps manual zoom behavior instead of auto-fit.</li>
+<li><strong>Max canvas size</strong>: limits stage size during resize operations.</li>
+<li><strong>Brush size</strong>: sets the default brush size.</li>
+<li><strong>Outpaint fill</strong>: toggles fill behavior for outpaint operations.</li>
+<li><strong>Show messages</strong>: enables/disables status toast messages.</li>
+<li><strong>Message timeout</strong>: controls how long status messages stay visible.</li>
+</ul>
 <p>Click <strong>Reset</strong> in settings to restore all defaults.</p>
 <p><img width="318" height="356" alt="Image" src="https://github.com/user-attachments/assets/1453e193-3108-4833-94fc-09359c75b68a" /></p>
 <h3 id="server-side-masking">Server-side Masking</h3>
 <p>SD.Next can generate masks server-side from input images (e.g., Auto-Segment or Auto-Mask) even when the Kanvas mask layer is empty.</p>
 <p>Example auto-mask using <code>BEN2</code> model:</p>
 <p><img width="1024" alt="Image" src="https://github.com/user-attachments/assets/85d44d3e-9a6f-4d7c-b88d-c8ebc61f8d41" /></p>
-<p>Server options can also post-process Kanvas masks:
-- <strong>Blur</strong>: Apply Gaussian blur
-- <strong>Dilate/Erode</strong>: Expand or shrink the mask</p>
+<p>Server options can also post-process Kanvas masks:</p>
+<ul>
+<li><strong>Blur</strong>: Apply Gaussian blur</li>
+<li><strong>Dilate/Erode</strong>: Expand or shrink the mask</li>
+</ul>
 <p>These options can be previewed before processing.</p>
 <h3 id="disable-kanvas">Disable Kanvas</h3>
 <p>To disable Kanvas and use standard Gradio image handling:</p>
 <div class="highlight"><pre><span></span><code><span class="nv">SD_DISABLE_KANVAS</span><span class="o">=</span><span class="nb">true</span>
 </code></pre></div>
 <h3 id="implementation">Implementation</h3>
-<p>Kanvas is maintained in the <a href="https://github.com/vladmandic/sdnext-kanvas">sdnext-kanvas</a> repository and included as a submodule in SD.Next. It uses <a href="https://www.typescriptlang.org/">TypeScript</a> and <a href="https://konvajs.org/">Konva.js</a> for canvas operations.</p>
+<p>Kanvas is maintained in the <a href="https://github.com/vladmandic/sdnext-kanvas" rel="external">sdnext-kanvas</a> repository and included as a submodule in SD.Next. It uses <a href="https://www.typescriptlang.org/" rel="external">TypeScript</a> and <a href="https://konvajs.org/" rel="external">Konva.js</a> for canvas operations.</p>
 
 
 
@@ -5535,10 +5637,10 @@ For precise edits, enable <em>Zoom lock</em> and work at 1:1 scale.</p>
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.footer", "navigation.indexes", "navigation.instant", "navigation.instant.preview", "navigation.path", "navigation.sections", "navigation.tabs", "navigation.top", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.footer", "navigation.indexes", "navigation.instant", "navigation.instant.preview", "navigation.path", "navigation.sections", "navigation.tabs", "navigation.top", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../assets/javascripts/bundle.64ff5bb9.min.js"></script>
       
     
   </body>

@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../favicon.ico">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+      <meta name="generator" content="mkdocs-1.12.0, mkdocs-material-9.8.2">
     
     
       
@@ -31,10 +31,10 @@
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -570,6 +570,8 @@
       
         
       
+        
+      
     
     
     
@@ -639,6 +641,34 @@
     
   
     Quick Notes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Compare/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    App Comparison
   
 
     
@@ -5167,6 +5197,48 @@
 
 
 
+  
+
+
+  <nav class="md-path" aria-label="Navigation" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href=".." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Quick Start
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../Getting-Started/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Guides
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
 
               
               <article class="md-content__inner md-typeset">
@@ -5195,10 +5267,12 @@
   Same commands work when scripted or entered interactively  </li>
 </ul>
 <h2 id="chat-session">Chat Session</h2>
-<p>Chat session represents a single conversation with the system:
-- You can <em>list, activate, create, delete, rename</em> chat sessions
-- Chat sessions are persistent and stored in the chat database
-- All chat parameters are stored and activated per-session</p>
+<p>Chat session represents a single conversation with the system:</p>
+<ul>
+<li>You can <em>list, activate, create, delete, rename</em> chat sessions</li>
+<li>Chat sessions are persistent and stored in the chat database</li>
+<li>All chat parameters are stored and activated per-session</li>
+</ul>
 <div class="admonition tip">
 <p class="admonition-title">Tip</p>
 <p>You can have separate sessions for different projects that have different model parameters
@@ -5231,11 +5305,13 @@ What is a snapshot? A point-in-time capture of all params and settings at specif
 <h3 id="session-context">Session Context</h3>
 <p>Session context refers to main areas of SD.Next.
 Setting context impacts all subsequent commands and operations</p>
-<p>Available contexts:
-- <code>context image</code>: used for all image generation tasks
-- <code>context process</code>: used for all image post-processing tasks
-- <code>context video</code>: used for all video generation tasks
-- <code>context caption</code>: used for all caption generation tasks</p>
+<p>Available contexts:</p>
+<ul>
+<li><code>context image</code>: used for all image generation tasks</li>
+<li><code>context process</code>: used for all image post-processing tasks</li>
+<li><code>context video</code>: used for all video generation tasks</li>
+<li><code>context caption</code>: used for all caption generation tasks</li>
+</ul>
 <p>Note that commands such as <code>list</code>, <code>get</code>, <code>set</code> will operate within the currently active context and have different set of params to manage depending on the context.</p>
 <h3 id="ui-vs-chat-and-import">UI vs Chat and Import</h3>
 <p>Parameters and settings in chat session are independent of the UI state and are maintained separately for each session<br />
@@ -5251,15 +5327,17 @@ But you can import settings from the UI into a chat session or export chat sessi
     model=mine/tempestByVlad_hyperV01 [4104fc6601]
     image.cfg_scale=2.0
     image.steps=6
-    image.styles=['Fixed Astronaut']
-    image.nvidia_dlss:dlss_enabled=['NeuralRender']
+    image.styles=[&#39;Fixed Astronaut&#39;]
+    image.nvidia_dlss:dlss_enabled=[&#39;NeuralRender&#39;]
 </code></pre></div>
 <h2 id="commands">Commands</h2>
 <p>Run <code>help</code> for a list of available chat commands and their usage<br />
 Prefix a command with <code>/</code> to show composer suggestions, for example <code>/</code> or <code>/help</code> or <code>/set</code><br />
 After <code>get</code>, <code>set</code> or <code>clear</code>, type a parameter prefix to complete a name available in the active context  </p>
-<p>All commands that expect a <code>&lt;value&gt;</code> support multiple input formats:<br />
-- <code>key value</code>, <code>key to value</code>, <code>key=value</code>, and <code>key: value</code>  </p>
+<p>All commands that expect a <code>&lt;value&gt;</code> support multiple input formats:  </p>
+<ul>
+<li><code>key value</code>, <code>key to value</code>, <code>key=value</code>, and <code>key: value</code>  </li>
+</ul>
 <p>When value is a choice, it accepts a unique partial match as long as the choice value can be uniquely identified<br />
 For example, <em>"model klein-9b"</em> will load <code>Flux.2-Klein-9B-sdnq-uint4</code> if that is the only model that matches the string  </p>
 <h3 id="session">Session</h3>
@@ -5287,8 +5365,10 @@ For example, <em>"model klein-9b"</em> will load <code>Flux.2-Klein-9B-sdnq-uint
 <li>skip: Skip the current item  </li>
 <li>history <code>[limit]</code>: Show recent process history  </li>
 </ul>
-<p>Settings import and revisions are currently implemented only for the image context. In other contexts, these actions report that they are not yet implemented.
-- last/details: Show active parameters from the last processing run  </p>
+<p>Settings import and revisions are currently implemented only for the image context. In other contexts, these actions report that they are not yet implemented.</p>
+<ul>
+<li>last/details: Show active parameters from the last processing run  </li>
+</ul>
 <h3 id="params">Params</h3>
 <p>Set, inspect, and reset context parameters</p>
 <ul>
@@ -5337,8 +5417,8 @@ Use <code>image &lt;number[,number...]&gt;</code> to select one or more session 
 Normally, prompt should be set using <code>set prompt ...</code>, but to quickly provide a prompt inline, you can prefix it with <code>`</code>, <code>'</code>, <code>"</code> or <code>&gt;</code>; the leading marker will be removed when processing the prompt</p>
 <p>For example:</p>
 <div class="highlight"><pre><span></span><code>    ` A quick inline prompt example
-    ' Another inline prompt example
-    " Yet another inline prompt example
+    &#39; Another inline prompt example
+    &quot; Yet another inline prompt example
     &gt; And one more inline prompt example
 </code></pre></div>
 <h3 id="global">Global</h3>
@@ -5385,14 +5465,14 @@ Or simply type those commands directly into the chat in a conversational manner 
     set detailer_enabled true
     set width 960
     set height 1280
-    set styles "Cycle Style"
+    set styles &quot;Cycle Style&quot;
     set nvidia_dlss:dlss_enabled=NeuralRender, SuperRes
 
     # print active parameters
     set
 
     # set prompt
-    prompt "cute android on a futuristic city rooftop at sunset"
+    prompt &quot;cute android on a futuristic city rooftop at sunset&quot;
 
     # run generate
     run
@@ -5425,14 +5505,14 @@ Or simply type those commands directly into the chat in a conversational manner 
     image 1,2
 
     # set prompt
-    prompt "change the background in the first image to match the second image"
+    prompt &quot;change the background in the first image to match the second image&quot;
 
     # run generate
     generate
 
     # set result image as input image for further edits
     image reuse
-    prompt "change hair color to blonde"
+    prompt &quot;change hair color to blonde&quot;
     generate
 </code></pre></div>
 <h3 id="example-image-post-processing">Example: Image Post-processing</h3>
@@ -5441,7 +5521,7 @@ Or simply type those commands directly into the chat in a conversational manner 
     image 1,2
     list
     list upscale:upscaler
-    set upscale:upscaler "Spandrel 2x RealPLKSR AnimeSharpV2"
+    set upscale:upscaler &quot;Spandrel 2x RealPLKSR AnimeSharpV2&quot;
     set nvidia_dlss:dlss_enabled NeuralRender
     run
 </code></pre></div>
@@ -5603,10 +5683,10 @@ Or simply type those commands directly into the chat in a conversational manner 
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.footer", "navigation.indexes", "navigation.instant", "navigation.instant.preview", "navigation.path", "navigation.sections", "navigation.tabs", "navigation.top", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.footer", "navigation.indexes", "navigation.instant", "navigation.instant.preview", "navigation.path", "navigation.sections", "navigation.tabs", "navigation.top", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../assets/javascripts/bundle.64ff5bb9.min.js"></script>
       
     
   </body>

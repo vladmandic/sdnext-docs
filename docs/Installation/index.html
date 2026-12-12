@@ -13,7 +13,7 @@
         <link rel="canonical" href="https://vladmandic.github.io/sdnext-docs/Installation/">
       
       
-        <link rel="prev" href="../Notes/">
+        <link rel="prev" href="../Compare/">
       
       
         <link rel="next" href="../Update/">
@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../favicon.ico">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+      <meta name="generator" content="mkdocs-1.12.0, mkdocs-material-9.8.2">
     
     
       
@@ -31,10 +31,10 @@
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -570,6 +570,8 @@
       
         
       
+        
+      
     
     
     
@@ -639,6 +641,34 @@
     
   
     Quick Notes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Compare/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    App Comparison
   
 
     
@@ -4859,6 +4889,48 @@
 
 
 
+  
+
+
+  <nav class="md-path" aria-label="Navigation" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href=".." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Quick Start
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="./" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Install
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
 
               
               <article class="md-content__inner md-typeset">
@@ -4883,17 +4955,21 @@ See the <a href="../Launcher/">Launcher</a> guide for more details.</p>
 </div>
 <h2 id="clone-sdnext">Clone SD.Next</h2>
 <p><strong>Start terminal</strong><br />
-Launch your preferred system terminal and navigate to the directory where you want to install SD.Next<br />
-- This should be a directory which your user account has read/write/execute access to  </p>
+Launch your preferred system terminal and navigate to the directory where you want to install SD.Next  </p>
+<ul>
+<li>This should be a directory which your user account has read/write/execute access to  </li>
+</ul>
 <div class="admonition warning">
 <p class="admonition-title">Warning</p>
 <p>Following scenarios are not recommended and can lead to SDNext not launching properly:<br />
-<em>Note</em>: this includes all folders leading up-to <code>sdnext</code> folder, not just final folder name!<br />
-- Installing SDNext as <em>superuser/administrator/root</em>: use user account<br />
-- Using folder with admin/superuser/root permissions: use folder owned by user account<br />
-- Using hidden/readonly folders or folders starting with <code>.</code>, e.g.: <code>.sdnext</code><br />
-- Using folder with spaces in the name, e.g.: <code>C:\My SD Next</code> or <code>~/My SD Next</code><br />
-- Using special folders such as <em>Windows</em> or <em>OneDrive</em></p>
+<em>Note</em>: this includes all folders leading up-to <code>sdnext</code> folder, not just final folder name!  </p>
+<ul>
+<li>Installing SDNext as <em>superuser/administrator/root</em>: use user account  </li>
+<li>Using folder with admin/superuser/root permissions: use folder owned by user account  </li>
+<li>Using hidden/readonly folders or folders starting with <code>.</code>, e.g.: <code>.sdnext</code>  </li>
+<li>Using folder with spaces in the name, e.g.: <code>C:\My SD Next</code> or <code>~/My SD Next</code>  </li>
+<li>Using special folders such as <em>Windows</em> or <em>OneDrive</em></li>
+</ul>
 </div>
 <p><strong>Clone SD.Next</strong><br />
 Clone the repository by running following command in your desired location and then navigate into the cloned directory  </p>
@@ -4923,9 +4999,11 @@ For platform specific information, check out<br />
 <a href="../nVidia/">nVidia CUDA</a> | <a href="../AMD-ROCm/">AMD ROCm</a> | <a href="../Intel-ARC/">Intel Ipex</a> | <a href="../OpenVINO/">OpenVINO</a> | <a href="../DirectML/">DirectML</a> | <a href="../ONNX-Runtime/">ONNX &amp; Olive</a> | <a href="../ZLUDA/">ZLUDA</a> | <a href="../MacOS-Python/">MacOS</a> | <a href="../WSL/">WSL</a></p>
 </div>
 <h3 id="launch-sdnext">Launch SD.Next</h3>
-<p>Run the appropriate launcher for your OS to start the web interface:<br />
-- Windows: <code>webui.bat --debug --use-xxx</code> or <code>.\webui.ps1 --debug --use-xxx</code><br />
-- Linux &amp; Mac: <code>./webui.sh --debug --use-xxx</code>  </p>
+<p>Run the appropriate launcher for your OS to start the web interface:  </p>
+<ul>
+<li>Windows: <code>webui.bat --debug --use-xxx</code> or <code>.\webui.ps1 --debug --use-xxx</code>  </li>
+<li>Linux &amp; Mac: <code>./webui.sh --debug --use-xxx</code>  </li>
+</ul>
 <p>Now wait for few minutes to let the server install all required libraries<br />
 The server is finished launching when the console shows an entry for <strong>"Startup time"</strong>  </p>
 <div class="admonition tip">
@@ -4933,17 +5011,29 @@ The server is finished launching when the console shows an entry for <strong>"St
 <ul>
 <li>For the initial setup and future tech support, it is advisable to include the <code>--debug</code> option which provides more detailed logging information  </li>
 <li>All command line options can also be set via env variable<br />
-  For example <code>--debug</code> is same as <code>set SD_DEBUG=true</code>  </li>
+  For example <code>--debug</code> is same as <code>set SD_DEBUG=true</code></li>
 </ul>
-<p>[!TIP]
-- If you don't want to use built-in <code>venv</code> support and prefer to run SD.Next in your own environment<br />
+</div>
+<div class="admonition tip">
+<p class="admonition-title">Tip</p>
+<ul>
+<li>If you don't want to use built-in <code>venv</code> support and prefer to run SD.Next in your own environment<br />
   such as <em>Docker</em> container, <em>Conda</em> environment or any other virtual environment,<br />
   you can skip <code>venv</code> create/activate and launch SD.Next directly (command line flags noted above still apply):<br />
-<code>python launch.py --debug</code></p>
-<p>[!TIP]
-- For improved memory utilization on Linux, see <a href="../Malloc/">Malloc</a>  </p>
-<p>[!TIP]
-- If you want to use <code>dev</code> version instead of main release <code>master</code>, see <a href="../Update/">Update</a> guide</p>
+<code>python launch.py --debug</code></li>
+</ul>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">Tip</p>
+<ul>
+<li>For improved memory utilization on Linux, see <a href="../Malloc/">Malloc</a></li>
+</ul>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">Tip</p>
+<ul>
+<li>If you want to use <code>dev</code> version instead of main release <code>master</code>, see <a href="../Update/">Update</a> guide</li>
+</ul>
 </div>
 <h3 id="first-time-setup">First-Time Setup</h3>
 <ul>
@@ -4951,10 +5041,12 @@ The server is finished launching when the console shows an entry for <strong>"St
   Once the web interface starts running, you can access it by opening your web browser and navigating to the address listed in the console next to "Local URL." For most users, this should be <code>http://localhost:7860/</code><br />
   You will see a brief loading screen, then you should be taken to the <code>Text</code> tab  </li>
 <li>Adjust paths<br />
-  You may want to adjust these settings in the <code>System</code>:<code>Settings</code> tab:  </li>
+  You may want to adjust these settings in the <code>System</code>:<code>Settings</code> tab:  <ul>
 <li>If you already have models, LoRAs, Embeddings, LyCORIS, etc. set your paths in the <code>System Paths</code> page now  </li>
 <li>Pay special attention to the <code>Folder with Huggingface models</code> and <code>Folder for Huggingface Cache</code> as they can grow to significant size  </li>
 <li>You can use <code>Base path</code> to set a common root for all paths  </li>
+</ul>
+</li>
 <li>Set your desired look &amp; feel<br />
   You can change the theme in the <code>User Interface</code> section  </li>
 <li>Save your settings<br />
@@ -4971,7 +5063,7 @@ The server is finished launching when the console shows an entry for <strong>"St
 <h3 id="windows">Windows</h3>
 <h4 id="git-for-windows">Git-for-Windows</h4>
 <ol>
-<li>Download Git for Windows from the following link: <a href="https://github.com/git-for-windows/git/releases/download/v2.47.1.windows.1/Git-2.47.1-64-bit.exe">Git for Windows</a>  </li>
+<li>Download Git for Windows from the following link: <a href="https://github.com/git-for-windows/git/releases/download/v2.47.1.windows.1/Git-2.47.1-64-bit.exe" rel="external">Git for Windows</a>  </li>
 <li>Run the downloaded <code>.exe</code> file and follow the installation wizard  </li>
 <li>During the installation process, make sure to check the box for<br />
    "Use Git from the Windows Command line and also from 3rd-party-software" to add Git to your system's PATH  </li>
@@ -4979,7 +5071,7 @@ The server is finished launching when the console shows an entry for <strong>"St
 </ol>
 <h4 id="python-for-windows">Python-for-Windows</h4>
 <ol>
-<li>Download Python for Windows from the following link: <a href="https://www.python.org/ftp/python/3.12.9/python-3.12.9-amd64.exe">Python for Windows</a>  </li>
+<li>Download Python for Windows from the following link: <a href="https://www.python.org/ftp/python/3.12.9/python-3.12.9-amd64.exe" rel="external">Python for Windows</a>  </li>
 <li>Run the downloaded <code>.exe</code> file and follow the installation wizard  </li>
 <li>On the "Customize Python" screen, make sure to check the box for "Add Python to PATH"  </li>
 <li>Continue the installation by following the prompts  </li>
@@ -4989,7 +5081,7 @@ The server is finished launching when the console shows an entry for <strong>"St
 <h3 id="macos">MacOS</h3>
 <h4 id="git-for-macos">Git-for-MacOS</h4>
 <ol>
-<li>Download Git for macOS from the following link: <a href="https://git-scm.com/download/mac">Git for macOS</a>  </li>
+<li>Download Git for macOS from the following link: <a href="https://git-scm.com/download/mac" rel="external">Git for macOS</a>  </li>
 <li>Open the downloaded <code>.pkg</code> file and follow the installation instructions  </li>
 <li>During the installation process, make sure to check the box for "Install Git Bash" to have a command-line Git interface  </li>
 <li>Complete the installation by following the prompts  </li>
@@ -5031,7 +5123,7 @@ The server is finished launching when the console shows an entry for <strong>"St
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../Notes/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Quick Notes">
+          <a href="../Compare/" class="md-footer__link md-footer__link--prev" aria-label="Previous: App Comparison">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -5041,7 +5133,7 @@ The server is finished launching when the console shows an entry for <strong>"St
                 Previous
               </span>
               <div class="md-ellipsis">
-                Quick Notes
+                App Comparison
               </div>
             </div>
           </a>
@@ -5119,10 +5211,10 @@ The server is finished launching when the console shows an entry for <strong>"St
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.footer", "navigation.indexes", "navigation.instant", "navigation.instant.preview", "navigation.path", "navigation.sections", "navigation.tabs", "navigation.top", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.footer", "navigation.indexes", "navigation.instant", "navigation.instant.preview", "navigation.path", "navigation.sections", "navigation.tabs", "navigation.top", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../assets/javascripts/bundle.64ff5bb9.min.js"></script>
       
     
   </body>

@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../favicon.ico">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+      <meta name="generator" content="mkdocs-1.12.0, mkdocs-material-9.8.2">
     
     
       
@@ -31,10 +31,10 @@
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -570,6 +570,8 @@
       
         
       
+        
+      
     
     
     
@@ -639,6 +641,34 @@
     
   
     Quick Notes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Compare/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    App Comparison
   
 
     
@@ -4967,6 +4997,48 @@
 
 
 
+  
+
+
+  <nav class="md-path" aria-label="Navigation" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href=".." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Quick Start
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../Platforms/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Platforms
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
 
               
               <article class="md-content__inner md-typeset">
@@ -4981,10 +5053,10 @@
 <h1 id="docker">Docker</h1>
 <p>SD.Next includes base Dockerfiles for these platforms:  </p>
 <ul>
-<li><a href="https://github.com/vladmandic/sdnext/blob/dev/configs/Dockerfile.cuda">nVidia CUDA</a>  </li>
-<li><a href="https://github.com/vladmandic/sdnext/blob/dev/configs/Dockerfile.rocm">AMD ROCm</a>  </li>
-<li><a href="https://github.com/vladmandic/sdnext/blob/dev/configs/Dockerfile.ipex">Intel IPEX</a>  </li>
-<li><a href="https://github.com/vladmandic/sdnext/blob/dev/configs/Dockerfile.openvino">OpenVINO</a>  </li>
+<li><a href="https://github.com/vladmandic/sdnext/blob/dev/configs/Dockerfile.cuda" rel="external">nVidia CUDA</a>  </li>
+<li><a href="https://github.com/vladmandic/sdnext/blob/dev/configs/Dockerfile.rocm" rel="external">AMD ROCm</a>  </li>
+<li><a href="https://github.com/vladmandic/sdnext/blob/dev/configs/Dockerfile.ipex" rel="external">Intel IPEX</a>  </li>
+<li><a href="https://github.com/vladmandic/sdnext/blob/dev/configs/Dockerfile.openvino" rel="external">OpenVINO</a>  </li>
 </ul>
 <p>Other systems may require different base images or configuration, but the overall approach is the same.  </p>
 <p>The goal of containerized <strong>SD.Next</strong> is a stateless environment that is easy to deploy and scale.  </p>
@@ -4999,9 +5071,9 @@
 </div>
 <ul>
 <li>Docker itself<br />
-<a href="https://docs.docker.com/get-started/get-docker/">https://docs.docker.com/get-started/get-docker/</a></li>
+<a href="https://docs.docker.com/get-started/get-docker/" rel="external">https://docs.docker.com/get-started/get-docker/</a></li>
 <li>nVidia Container ToolKit to enable GPU support<br />
-<a href="https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html">https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html</a></li>
+<a href="https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html" rel="external">https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html</a></li>
 </ul>
 <h2 id="build-image">Build Image</h2>
 <p>First build will also need to download the base image, which can take a while depending on your connection<br />
@@ -5015,7 +5087,7 @@ If you make changes to <code>Dockerfile</code> or update <strong>SD.Next</strong
 <p>If you want to include any extensions in the docker image, install/clone them into <code>/extensions</code> folder before building the image</p>
 </div>
 <h3 id="cuda">CUDA</h3>
-<p>SD.Next docker template is based on <a href="https://hub.docker.com/r/pytorch/pytorch/tags">official base image</a> with <code>python==3.12.3</code>, <code>torch==2.14.1</code> and <code>cuda==13.2</code><br />
+<p>SD.Next docker template is based on <a href="https://hub.docker.com/r/pytorch/pytorch/tags" rel="external">official base image</a> with <code>python==3.12.3</code>, <code>torch==2.14.1</code> and <code>cuda==13.2</code><br />
 Base image <code>pytorch/pytorch:2.14.1-cuda13.2-cudnn9-runtime</code> is 3.06GB<br />
 And full <strong>SD.Next</strong> resulting image is ~12.1GB and contains all required and optional dependencies  </p>
 <div class="highlight"><pre><span></span><code><span class="nv">SD_FOLDER</span><span class="o">=</span>/home/sdnext<span class="w"> </span><span class="c1"># path to sdnext home folder</span>
@@ -5060,15 +5132,17 @@ docker<span class="w"> </span>build<span class="w"> </span><span class="se">\</s
 <span class="w">  </span><span class="nv">$SD_FOLDER</span>
 </code></pre></div>
 <h3 id="prebuilt">Prebuilt</h3>
-<p>SD.Next community members have provided prebuilt docker images for various platforms:<br />
-- <a href="https://hub.docker.com/r/vladmandic/sdnext-cuda/tags">nVidia CUDA</a><br />
-  tag: <code>vladmandic/sdnext-cuda:latest</code> compressed size: 3.98GB<br />
-- <a href="https://hub.docker.com/r/disty0/sdnext-rocm/tags">AMD ROCm</a><br />
-  tag: <code>disty0/sdnext-rocm:latest</code> compressed size: 1.05GB<br />
-- <a href="https://hub.docker.com/r/disty0/sdnext-ipex/tags">Intel IPEX</a><br />
-  tag: <code>disty0/sdnext-ipex:latest</code> compressed size: 0.4GB<br />
-- <a href="https://hub.docker.com/r/disty0/sdnext-openvino/tags">OpenVINO</a><br />
-  tag: <code>disty0/sdnext-openvino:latest</code> compressed size: 0.4GB  </p>
+<p>SD.Next community members have provided prebuilt docker images for various platforms:  </p>
+<ul>
+<li><a href="https://hub.docker.com/r/vladmandic/sdnext-cuda/tags" rel="external">nVidia CUDA</a><br />
+  tag: <code>vladmandic/sdnext-cuda:latest</code> compressed size: 3.98GB  </li>
+<li><a href="https://hub.docker.com/r/disty0/sdnext-rocm/tags" rel="external">AMD ROCm</a><br />
+  tag: <code>disty0/sdnext-rocm:latest</code> compressed size: 1.05GB  </li>
+<li><a href="https://hub.docker.com/r/disty0/sdnext-ipex/tags" rel="external">Intel IPEX</a><br />
+  tag: <code>disty0/sdnext-ipex:latest</code> compressed size: 0.4GB  </li>
+<li><a href="https://hub.docker.com/r/disty0/sdnext-openvino/tags" rel="external">OpenVINO</a><br />
+  tag: <code>disty0/sdnext-openvino:latest</code> compressed size: 0.4GB  </li>
+</ul>
 <h3 id="operating-system-support">Operating System Support</h3>
 <p>The SD.Next container can be run on any OS that supports Docker and provides GPU routing to the container  </p>
 <div class="admonition tip">
@@ -5086,12 +5160,12 @@ In that case, it is recommended to add <code>--privileged</code> to give the con
  =&gt; [1/7] FROM docker.io/pytorch/pytorch:2.6.0-cuda12.6-cudnn9-runtime@sha256:xxx                           0.0s
  =&gt; [internal] load build context                                                                           0.1s
  =&gt; =&gt; transferring context: 279.77kB                                                                       0.1s
- =&gt; CACHED [2/7] RUN ["apt-get", "-y", "update"]                                                            0.0s
- =&gt; CACHED [3/7] RUN ["apt-get", "-y", "install", "git", "build-essential", "google-perftools", "curl"]     0.0s
- =&gt; CACHED [4/7] RUN ["/usr/sbin/ldconfig"]                                                                 0.0s
+ =&gt; CACHED [2/7] RUN [&quot;apt-get&quot;, &quot;-y&quot;, &quot;update&quot;]                                                            0.0s
+ =&gt; CACHED [3/7] RUN [&quot;apt-get&quot;, &quot;-y&quot;, &quot;install&quot;, &quot;git&quot;, &quot;build-essential&quot;, &quot;google-perftools&quot;, &quot;curl&quot;]     0.0s
+ =&gt; CACHED [4/7] RUN [&quot;/usr/sbin/ldconfig&quot;]                                                                 0.0s
  =&gt; CACHED [5/7] COPY . /app                                                                                0.0s
  =&gt; CACHED [6/7] WORKDIR /app                                                                               0.0s
- =&gt; [7/7] RUN ["python", "/app/launch.py", "--debug", "--uv", "--use-cuda", "--test", "--optional"]        51.0s
+ =&gt; [7/7] RUN [&quot;python&quot;, &quot;/app/launch.py&quot;, &quot;--debug&quot;, &quot;--uv&quot;, &quot;--use-cuda&quot;, &quot;--test&quot;, &quot;--optional&quot;]        51.0s
  =&gt; exporting to image                                                                                      2.8s
  =&gt; =&gt; exporting layers                                                                                     2.8s
  =&gt; =&gt; writing image sha256:xxx                                                                             0.0s
@@ -5104,10 +5178,12 @@ In that case, it is recommended to add <code>--privileged</code> to give the con
 By default, any data stored inside the container is lost when the container stops.</p>
 </div>
 <p>All state items and outputs will be read from and written to <code>/server/data</code><br />
-This includes:
-- Configuration files: <code>config.json</code>, <code>ui-config.json</code>
-- Cache information: <code>cache.json</code>, <code>metadata.json</code>
-- Outputs of all generated images: <code>outputs/</code></p>
+This includes:</p>
+<ul>
+<li>Configuration files: <code>config.json</code>, <code>ui-config.json</code></li>
+<li>Cache information: <code>cache.json</code>, <code>metadata.json</code></li>
+<li>Outputs of all generated images: <code>outputs/</code></li>
+</ul>
 <h4 id="persistence">Persistence</h4>
 <p>If you plan to customize SD.Next with additional extensions,<br />
 create and mount a Docker volume to avoid repeated reinstall steps on each startup.  </p>
@@ -5118,17 +5194,29 @@ Remove the comment from the <code>HEALTHCHECK</code> line in <code>Dockerfile</c
 <p>Containers built using above commands are local and can be used directly on the host system  </p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
-<p>This is an <em>EXAMPLE</em> run command, modify as needed for your environment!
-- Republishes port from container to host directly<br />
-  You may need to remap ports if you have multiple containers running on the same host<br />
-- Maps local server folder <code>/server/data</code> to be used by the container as data root<br />
-  This is where all state items and outputs will be read from and written to<br />
-- Maps local server folder <code>/server/models</code> to be used by the container as model root<br />
-  This is where models will be read from and written to<br />
-- Locations <code>/mnt/data</code> and <code>/mnt/models</code> are configured inside Dockerfile itself,<br />
-  so either edit those values and rebuild container or make sure those are available<br />
-- If you're using network attached storage instead of local folders,<br />
+<p>This is an <em>EXAMPLE</em> run command, modify as needed for your environment!</p>
+<ul>
+<li>
+<p>Republishes port from container to host directly<br />
+  You may need to remap ports if you have multiple containers running on the same host  </p>
+</li>
+<li>
+<p>Maps local server folder <code>/server/data</code> to be used by the container as data root<br />
+  This is where all state items and outputs will be read from and written to  </p>
+</li>
+<li>
+<p>Maps local server folder <code>/server/models</code> to be used by the container as model root<br />
+  This is where models will be read from and written to  </p>
+</li>
+<li>
+<p>Locations <code>/mnt/data</code> and <code>/mnt/models</code> are configured inside Dockerfile itself,<br />
+  so either edit those values and rebuild container or make sure those are available  </p>
+</li>
+<li>
+<p>If you're using network attached storage instead of local folders,<br />
   you can use those directly and skip mounting local folders</p>
+</li>
+</ul>
 </div>
 <div class="highlight"><pre><span></span><code>docker<span class="w"> </span>run<span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>--name<span class="w"> </span>sdnext-container<span class="w"> </span><span class="se">\</span>
@@ -5155,35 +5243,47 @@ If you want troubleshoot startup and see logs in the console directly, remove <c
 Typical SD.Next container startup is around 6 seconds, then it is ready on port <code>7860</code>.</p>
 <h2 id="publish">Publish</h2>
 <p>If you want to share an image or deploy it on a cloud platform, publish it to a container registry.  </p>
-<p>There are many registries. <a href="https://hub.docker.com/">Docker Hub</a> is the most common.<br />
-Other options include <a href="https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry">GitHub Packages</a>, <a href="https://aws.amazon.com/ecr/">AWS ECR</a>, <a href="https://learn.microsoft.com/en-us/azure/container-registry/">Azure ACR</a>, <a href="https://cloud.google.com/artifact-registry/docs">Google AR</a>, and <a href="https://www.projectquay.io/">Quay</a>.  </p>
-<p>Example using <a href="https://hub.docker.com/">Docker Hub</a>
-1. Create an account on <a href="https://hub.docker.com/">Docker Hub</a>
-2. Create a <a href="https://hub.docker.com/settings/security">personal access token</a> in your Docker Hub account<br />
-3. Login to Docker Hub from your terminal  </p>
-<blockquote>
-<p><code>docker login --username &lt;username&gt; --password &lt;token&gt;</code><br />
-4. Tag your local container with your Docker Hub username and repository name<br />
-<code>docker tag sdnext/sdnext-cuda &lt;username&gt;/sdnext-cuda</code><br />
-5. Push your container to Docker Hub<br />
-<code>docker push &lt;username&gt;/sdnext-cuda</code></p>
+<p>There are many registries. <a href="https://hub.docker.com/" rel="external">Docker Hub</a> is the most common.<br />
+Other options include <a href="https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry" rel="external">GitHub Packages</a>, <a href="https://aws.amazon.com/ecr/" rel="external">AWS ECR</a>, <a href="https://learn.microsoft.com/en-us/azure/container-registry/" rel="external">Azure ACR</a>, <a href="https://cloud.google.com/artifact-registry/docs" rel="external">Google AR</a>, and <a href="https://www.projectquay.io/" rel="external">Quay</a>.  </p>
+<p>Example using <a href="https://hub.docker.com/" rel="external">Docker Hub</a></p>
+<ol>
+<li>Create an account on <a href="https://hub.docker.com/" rel="external">Docker Hub</a></li>
+<li>Create a <a href="https://hub.docker.com/settings/security" rel="external">personal access token</a> in your Docker Hub account  </li>
+<li>Login to Docker Hub from your terminal  <blockquote>
+<p><code>docker login --username &lt;username&gt; --password &lt;token&gt;</code>  </p>
 </blockquote>
+</li>
+<li>Tag your local container with your Docker Hub username and repository name  <blockquote>
+<p><code>docker tag sdnext/sdnext-cuda &lt;username&gt;/sdnext-cuda</code>  </p>
+</blockquote>
+</li>
+<li>Push your container to Docker Hub  <blockquote>
+<p><code>docker push &lt;username&gt;/sdnext-cuda</code></p>
+</blockquote>
+</li>
+</ol>
 <p>Your container is now available on Docker Hub and can be seen on<br />
-<a href="https://hub.docker.com/repository/docker/_username_/sdnext-cuda/">https://hub.docker.com/repository/docker/_username_/sdnext-cuda/</a>!  </p>
+<a href="https://hub.docker.com/repository/docker/_username_/sdnext-cuda/" rel="external">https://hub.docker.com/repository/docker/_username_/sdnext-cuda/</a>!  </p>
 <h2 id="run-cloud">Run Cloud</h2>
 <p>Once your container is published, run it on any cloud platform that supports Docker containers,<br />
-for example <a href="https://runpod.io/">RunPod</a> or <a href="https://aws.amazon.com/ecs/">AWS ECS</a>.</p>
-<p>Example using <a href="https://runpod.io/">RunPod</a>:<br />
-1. Login to RunPod<br />
-2. Create Pod<br />
-   1. Select platform with desired GPU<br />
-   2. Edit template:<br />
-      &gt; Container image: <em>username</em>/sdnext-cuda:latest<br />
-      &gt; Expose HTTP port: 7860<br />
-3. Deploy Pod<br />
-   Wait for deployment to complete<br />
-4. Connect to Pod<br />
-   RunPod will provide with a public hostname over which you can access your SD.Next instance  </p>
+for example <a href="https://runpod.io/" rel="external">RunPod</a> or <a href="https://aws.amazon.com/ecs/" rel="external">AWS ECS</a>.</p>
+<p>Example using <a href="https://runpod.io/" rel="external">RunPod</a>:  </p>
+<ol>
+<li>Login to RunPod  </li>
+<li>Create Pod  <ol>
+<li>Select platform with desired GPU  </li>
+<li>Edit template:  <blockquote>
+<p>Container image: <em>username</em>/sdnext-cuda:latest<br />
+Expose HTTP port: 7860  </p>
+</blockquote>
+</li>
+</ol>
+</li>
+<li>Deploy Pod<br />
+   Wait for deployment to complete  </li>
+<li>Connect to Pod<br />
+   RunPod will provide with a public hostname over which you can access your SD.Next instance  </li>
+</ol>
 <h2 id="extra">Extra</h2>
 <p>Additional Docker commands that may be useful:</p>
 <div class="admonition tip">
@@ -5193,14 +5293,14 @@ for example <a href="https://runpod.io/">RunPod</a> or <a href="https://aws.amaz
 <div class="highlight"><pre><span></span><code>docker<span class="w"> </span>image<span class="w"> </span>inspect<span class="w"> </span>sdnext/sdnext-cuda<span class="w">  </span>
 </code></pre></div>
 <div class="highlight"><pre><span></span><code><span class="w">  </span><span class="p">{</span>
-<span class="w">      </span><span class="nt">"Id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"sha256:b8d9efd4e642a49a2338570cfb8b7b47dc7d4cc4321b3c597b45cd52b1067ba5"</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">"RepoTags"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
-<span class="w">          </span><span class="s2">"sdnext/sdnext-cuda:latest"</span>
+<span class="w">      </span><span class="nt">&quot;Id&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;sha256:b8d9efd4e642a49a2338570cfb8b7b47dc7d4cc4321b3c597b45cd52b1067ba5&quot;</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">&quot;RepoTags&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">          </span><span class="s2">&quot;sdnext/sdnext-cuda:latest&quot;</span>
 <span class="w">      </span><span class="p">],</span>
-<span class="w">      </span><span class="nt">"RepoDigests"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span>
-<span class="w">      </span><span class="nt">"Parent"</span><span class="p">:</span><span class="w"> </span><span class="s2">""</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">"Comment"</span><span class="p">:</span><span class="w"> </span><span class="s2">"buildkit.dockerfile.v0"</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">"Created"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2026-10-19T09:49:06.089340874+02:00"</span>
+<span class="w">      </span><span class="nt">&quot;RepoDigests&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span>
+<span class="w">      </span><span class="nt">&quot;Parent&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;&quot;</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">&quot;Comment&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;buildkit.dockerfile.v0&quot;</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">&quot;Created&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;2026-10-19T09:49:06.089340874+02:00&quot;</span>
 <span class="w">  </span><span class="p">}</span>
 </code></pre></div>
 <div class="admonition tip">
@@ -5269,7 +5369,7 @@ systemctl<span class="w"> </span>status<span class="w"> </span>containerd
 <p>nVidia Container ToolKit</p>
 </blockquote>
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://nvidia.github.io/libnvidia-container/gpgkey<span class="w"> </span><span class="p">|</span><span class="w"> </span>sudo<span class="w"> </span>gpg<span class="w"> </span>--dearmor<span class="w"> </span>-o<span class="w"> </span>/usr/share/keyrings/nvidia-container-toolkit-keyring.gpg
-curl<span class="w"> </span>-s<span class="w"> </span>-L<span class="w"> </span>https://nvidia.github.io/libnvidia-container/stable/deb/nvidia-container-toolkit.list<span class="w"> </span><span class="p">|</span><span class="w"> </span>sed<span class="w"> </span><span class="s1">'s#deb https://#deb [signed-by=/usr/share/keyrings/nvidia-container-toolkit-keyring.gpg] https://#g'</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>sudo<span class="w"> </span>tee<span class="w"> </span>/etc/apt/sources.list.d/nvidia-container-toolkit.list
+curl<span class="w"> </span>-s<span class="w"> </span>-L<span class="w"> </span>https://nvidia.github.io/libnvidia-container/stable/deb/nvidia-container-toolkit.list<span class="w"> </span><span class="p">|</span><span class="w"> </span>sed<span class="w"> </span><span class="s1">&#39;s#deb https://#deb [signed-by=/usr/share/keyrings/nvidia-container-toolkit-keyring.gpg] https://#g&#39;</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>sudo<span class="w"> </span>tee<span class="w"> </span>/etc/apt/sources.list.d/nvidia-container-toolkit.list
 sudo<span class="w"> </span>apt<span class="w"> </span>update
 sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> </span>nvidia-container-toolkit
 sudo<span class="w"> </span>nvidia-ctk<span class="w"> </span>runtime<span class="w"> </span>configure<span class="w"> </span>--runtime<span class="o">=</span>docker
@@ -5399,10 +5499,10 @@ docker<span class="w"> </span>run<span class="w"> </span>--gpus<span class="w"> 
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.footer", "navigation.indexes", "navigation.instant", "navigation.instant.preview", "navigation.path", "navigation.sections", "navigation.tabs", "navigation.top", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.footer", "navigation.indexes", "navigation.instant", "navigation.instant.preview", "navigation.path", "navigation.sections", "navigation.tabs", "navigation.top", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../assets/javascripts/bundle.64ff5bb9.min.js"></script>
       
     
   </body>

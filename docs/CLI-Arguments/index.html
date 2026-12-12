@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../favicon.ico">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+      <meta name="generator" content="mkdocs-1.12.0, mkdocs-material-9.8.2">
     
     
       
@@ -31,10 +31,10 @@
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -570,6 +570,8 @@
       
         
       
+        
+      
     
     
     
@@ -639,6 +641,34 @@
     
   
     Quick Notes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Compare/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    App Comparison
   
 
     
@@ -4913,6 +4943,48 @@
 
 
 
+  
+
+
+  <nav class="md-path" aria-label="Navigation" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href=".." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Quick Start
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../Installation/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Install
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
 
               
               <article class="md-content__inner md-typeset">
@@ -5015,12 +5087,18 @@ Logging:
 <li><code>--config</code>: Use a specific server configuration file. Default: <code>&lt;path to data&gt;/config.json</code>. Environment variable: <code>SD_CONFIG</code>.</li>
 <li><code>--ui-config</code>: Use a specific UI configuration file. Default: <code>&lt;path to data&gt;/ui-config.json</code>. Environment variable: <code>SD_UICONFIG</code>.</li>
 <li><code>--autolaunch</code>: Open the UI URL in the default browser on startup. Default: <code>False</code>. Environment variable: <code>SD_AUTOLAUNCH</code>.</li>
-<li><code>--upgrade</code>: Upgrade the main repository to the latest version. Default: <code>False</code>. Environment variable: <code>SD_UPGRADE</code>.<br />
-<strong>This is relatively safe to use with master branch. Dev branch is another story, be wary.</strong></li>
-<li><code>--debug</code>: Enable debug logging in the console. Default: <code>False</code>. Environment variable: <code>SD_DEBUG</code>.<br />
-<strong><code>sdnext.log</code> always includes debug output for troubleshooting.</strong></li>
-<li><code>--test</code>: Run tests only and exit. Useful for install or reinstall checks without starting the service. Default: <code>False</code>. Environment variable: <code>SD_TEST</code>.<br />
-<strong>Be careful setting this option as an environment variable as it will only test on every startup, you will never get inside SDNext.</strong>  </li>
+<li>
+<p><code>--upgrade</code>: Upgrade the main repository to the latest version. Default: <code>False</code>. Environment variable: <code>SD_UPGRADE</code>.<br />
+<strong>This is relatively safe to use with master branch. Dev branch is another story, be wary.</strong></p>
+</li>
+<li>
+<p><code>--debug</code>: Enable debug logging in the console. Default: <code>False</code>. Environment variable: <code>SD_DEBUG</code>.<br />
+<strong><code>sdnext.log</code> always includes debug output for troubleshooting.</strong></p>
+</li>
+<li>
+<p><code>--test</code>: Run tests only and exit. Useful for install or reinstall checks without starting the service. Default: <code>False</code>. Environment variable: <code>SD_TEST</code>.<br />
+<strong>Be careful setting this option as an environment variable as it will only test on every startup, you will never get inside SDNext.</strong>  </p>
+</li>
 </ul>
 <h3 id="skip-options">Skip Options</h3>
 <ul>
@@ -5042,16 +5120,18 @@ Logging:
 <li><code>--use-ipex</code>: Force use Intel OneAPI XPU backend. Enabling this flag (<code>True</code>) forces the use of the Intel OneAPI XPU backend. The default is <code>False</code>, and you can set it to <code>True</code> using the environment variable <code>SD_USEIPEX</code>.</li>
 <li><code>--use-cuda</code>: Force use NVIDIA CUDA backend. Enabling this flag (<code>True</code>) forces the use of the NVIDIA CUDA backend. The default is <code>False</code>, and you can set it to <code>True</code> using the environment variable <code>SD_USECUDA</code>.</li>
 <li><code>--use-rocm</code>: Force use AMD ROCm backend. Enabling this flag (<code>True</code>) forces the use of the AMD ROCm backend. The default is <code>False</code>, and you can set it to <code>True</code> using the environment variable <code>SD_USEROCM</code>.</li>
-<li><code>--use-zluda</code>: Force use <a href="https://github.com/vosen/ZLUDA">ZLUDA</a> backend. Enabling this flag (<code>True</code>) forces the use of the AMD ROCm backend wrapped with ZLUDA. The default is <code>False</code> and you can set it to <code>True</code> using the environment variable <code>SD_USEZLUDA</code>. You should not have <code>torch</code> installed before enabling this flag.</li>
+<li><code>--use-zluda</code>: Force use <a href="https://github.com/vosen/ZLUDA" rel="external">ZLUDA</a> backend. Enabling this flag (<code>True</code>) forces the use of the AMD ROCm backend wrapped with ZLUDA. The default is <code>False</code> and you can set it to <code>True</code> using the environment variable <code>SD_USEZLUDA</code>. You should not have <code>torch</code> installed before enabling this flag.</li>
 </ul>
 <h4 id="ipex-environment-variables">IPEX Environment Variables</h4>
 <ul>
 <li><code>IPEX_SDPA_SLICE_TRIGGER_RATE</code>: Specify when dynamic attention slicing for Scaled Dot Product Attention should get triggered for Intel ARC. This environment variable allows you to set the trigger rate in gigabytes (GB). The default is <code>1</code>.</li>
 <li><code>IPEX_ATTENTION_SLICE_RATE</code>: Specify the dynamic attention slicing rate for 32 bit GPUs. This environment variable allows you to set the slicing rate in gigabytes (GB). The default is <code>0.5</code>.</li>
-<li><code>IPEX_FORCE_ATTENTION_SLICE</code>: Specify to enable or disable Dynamic Attention. The default is <code>1</code>.</li>
+<li><code>IPEX_FORCE_ATTENTION_SLICE</code>: Specify to enable or disable Dynamic Attention. The default is <code>1</code>.<ul>
 <li><code>1</code> will force enable dynamic attention slicing even if the GPU supports 64 bit.</li>
 <li><code>-1</code> will force disable dynamic attention slicing even if the GPU doesn't support 64 bit.</li>
 <li><code>0</code> will automatically enable or disable dynamic attention based on the GPU.</li>
+</ul>
+</li>
 <li><code>IPEXRUN</code>: Specify to launch the webui with ipexrun. Set it to <code>True</code> to use ipexrun. The default is unset.</li>
 </ul>
 <h3 id="pathing">Pathing</h3>
@@ -5065,19 +5145,31 @@ Logging:
 <h3 id="troubleshooting-options">Troubleshooting Options</h3>
 <p>Also see <a href="../Troubleshooting/">Troubleshooting Wiki page</a>.</p>
 <ul>
-<li><code>--safe</code>: Run in safe mode with no user extensions. Safe mode can be useful when troubleshooting or when you want to restrict the execution of potentially unsafe user-provided code. Enabling this flag (<code>True</code>) runs the application in safe mode, disabling user extensions.  The default is <code>False</code>, and you can set it to <code>True</code> using the environment variable <code>SD_SAFE</code>.<br />
-<strong>Try this first.</strong></li>
-<li><code>--requirements</code>: Force re-check of python (pip) package requirements and installs any that are not up-to-date. Enabling this flag (<code>True</code>) forces a re-check of requirements. The default is <code>False</code>, and you can set it to <code>True</code> using the environment variable <code>SD_REQUIREMENTS</code>.<br />
-<strong>Try this second.</strong></li>
-<li><code>--reinstall</code>: Force reinstallation of all requirements. Use this option when you want to ensure that all dependencies are freshly installed, potentially resolving any issues related to outdated or corrupted installations. Also useful to change hardware backends, such as to OpenVINO or DML. Enabling this flag (<code>True</code>) forces the reinstallation of all requirements. The default is <code>False</code>, and you can set it to <code>True</code> using the environment variable <code>SD_REINSTALL</code>.<br />
+<li>
+<p><code>--safe</code>: Run in safe mode with no user extensions. Safe mode can be useful when troubleshooting or when you want to restrict the execution of potentially unsafe user-provided code. Enabling this flag (<code>True</code>) runs the application in safe mode, disabling user extensions.  The default is <code>False</code>, and you can set it to <code>True</code> using the environment variable <code>SD_SAFE</code>.<br />
+<strong>Try this first.</strong></p>
+</li>
+<li>
+<p><code>--requirements</code>: Force re-check of python (pip) package requirements and installs any that are not up-to-date. Enabling this flag (<code>True</code>) forces a re-check of requirements. The default is <code>False</code>, and you can set it to <code>True</code> using the environment variable <code>SD_REQUIREMENTS</code>.<br />
+<strong>Try this second.</strong></p>
+</li>
+<li>
+<p><code>--reinstall</code>: Force reinstallation of all requirements. Use this option when you want to ensure that all dependencies are freshly installed, potentially resolving any issues related to outdated or corrupted installations. Also useful to change hardware backends, such as to OpenVINO or DML. Enabling this flag (<code>True</code>) forces the reinstallation of all requirements. The default is <code>False</code>, and you can set it to <code>True</code> using the environment variable <code>SD_REINSTALL</code>.<br />
 <strong>Try this third.</strong><br />
-<strong>Be careful setting this option as an environment variable as it will reinstall on every startup.</strong></li>
-<li><code>--reset</code>: Reset main repository to latest version. Enabling this flag (<code>True</code>) resets the main repository to the latest version. The default is <code>False</code>, and you can set it to <code>True</code> using the environment variable <code>SD_RESET</code>.<br />
+<strong>Be careful setting this option as an environment variable as it will reinstall on every startup.</strong></p>
+</li>
+<li>
+<p><code>--reset</code>: Reset main repository to latest version. Enabling this flag (<code>True</code>) resets the main repository to the latest version. The default is <code>False</code>, and you can set it to <code>True</code> using the environment variable <code>SD_RESET</code>.<br />
 <strong>This is more serious with consequences, but you can try this fourth.</strong><br />
-<strong>Be careful setting this option as an environment variable as it will reset on every startup.</strong></li>
-<li><code>--experimental</code>: Allow unsupported versions of libraries. This is useful for testing or trying out features that may not be officially supported yet. Enabling this flag (<code>True</code>) allows the application to use unsupported versions of libraries.  The default is <code>False</code>, and you can set it to <code>True</code> using the environment variable <code>SD_EXPERIMENTAL</code>.<br />
-<strong>Be careful setting this option as an environment variable as it can easily cause issues.</strong></li>
-<li><code>--ignore</code>: Try to ignore any errors and attempt to continue. This can be useful in scenarios where certain errors are known and can be safely bypassed. Enabling this flag (<code>True</code>) instructs the application to ignore any errors encountered during the setup process and attempt to continue. The default is <code>False</code>, and you can set it to <code>True</code> using the environment variable <code>SD_IGNORE</code>.</li>
+<strong>Be careful setting this option as an environment variable as it will reset on every startup.</strong></p>
+</li>
+<li>
+<p><code>--experimental</code>: Allow unsupported versions of libraries. This is useful for testing or trying out features that may not be officially supported yet. Enabling this flag (<code>True</code>) allows the application to use unsupported versions of libraries.  The default is <code>False</code>, and you can set it to <code>True</code> using the environment variable <code>SD_EXPERIMENTAL</code>.<br />
+<strong>Be careful setting this option as an environment variable as it can easily cause issues.</strong></p>
+</li>
+<li>
+<p><code>--ignore</code>: Try to ignore any errors and attempt to continue. This can be useful in scenarios where certain errors are known and can be safely bypassed. Enabling this flag (<code>True</code>) instructs the application to ignore any errors encountered during the setup process and attempt to continue. The default is <code>False</code>, and you can set it to <code>True</code> using the environment variable <code>SD_IGNORE</code>.</p>
+</li>
 </ul>
 <h3 id="advanced-options">Advanced Options</h3>
 <ul>
@@ -5088,9 +5180,13 @@ Logging:
 <li><code>--profile</code>: Run profiler. Enabling this flag (<code>True</code>) runs the profiler. The default is <code>False</code>, and you can set it to <code>True</code> using the environment variable <code>SD_PROFILE</code>.</li>
 <li><code>--disable-queue</code>: Disable queues. Enabling this flag (<code>True</code>) disables the use of queues. The default is <code>False</code>, and you can set it to <code>True</code> using the environment variable <code>SD_DISABLEQUEUE</code>.</li>
 <li><code>--allow-code</code>: Allow custom script execution. This is useful for scenarios where users may want to run their own code. Enabling this flag (<code>True</code>) allows the execution of custom scripts.  The default is <code>False</code>, and you can set it to <code>True</code> using the environment variable <code>SD_ALLOWCODE</code>.</li>
-<li><code>--use-cpu</code>: This option forces the use of CPU for specified modules. You can provide a list of modules as arguments. The default is an empty list (<code>[]</code>). Customize this by providing module names or by setting the environment variable <code>SD_USECPU</code>.<br />
-<strong>Not advised, legacy code with poor performance.</strong></li>
-<li><code>--freeze</code>: Disable editing settings. This is useful to lock down configurations. Enabling this flag (<code>True</code>) prevents editing of settings.  The default is <code>False</code>, and you can set it to <code>True</code> using the environment variable <code>SD_FREEZE</code>.</li>
+<li>
+<p><code>--use-cpu</code>: This option forces the use of CPU for specified modules. You can provide a list of modules as arguments. The default is an empty list (<code>[]</code>). Customize this by providing module names or by setting the environment variable <code>SD_USECPU</code>.<br />
+<strong>Not advised, legacy code with poor performance.</strong></p>
+</li>
+<li>
+<p><code>--freeze</code>: Disable editing settings. This is useful to lock down configurations. Enabling this flag (<code>True</code>) prevents editing of settings.  The default is <code>False</code>, and you can set it to <code>True</code> using the environment variable <code>SD_FREEZE</code>.</p>
+</li>
 </ul>
 <h3 id="api">API</h3>
 <ul>
@@ -5100,11 +5196,17 @@ Logging:
 </ul>
 <h3 id="networking">Networking</h3>
 <ul>
-<li><code>--share</code>: Enable UI to be accessible through the Gradio site. This is useful for sharing your SDNext with others. Enabling this flag (<code>True</code>) allows the UI to be accessible through the Gradio site.  The default is <code>False</code>, and you can set it to <code>True</code> using the environment variable <code>SD_SHARE</code>.<br />
-<strong>The shared URL will be in your console log.</strong></li>
-<li><code>--insecure</code>: Enable extensions tab regardless of other options. This should only be used when you want local network or web accessible control of your extensions, <strong>potentially dangerous on the web.</strong> Enabling this flag (<code>True</code>) allows the extensions tab to be enabled regardless of other specified options. The default is <code>False</code>, and you can set it to <code>True</code> using the environment variable <code>SD_INSECURE</code>.<br />
-<strong>Use with care when using <code>--share</code>.</strong></li>
-<li><code>--listen</code>: Launch web server to be accessible from local network. Enabling this flag (<code>True</code>) allows the web server to launch for use on your own network. The default is <code>False</code>, and you can set it to <code>True</code> using the environment variable <code>SD_LISTEN</code>.</li>
+<li>
+<p><code>--share</code>: Enable UI to be accessible through the Gradio site. This is useful for sharing your SDNext with others. Enabling this flag (<code>True</code>) allows the UI to be accessible through the Gradio site.  The default is <code>False</code>, and you can set it to <code>True</code> using the environment variable <code>SD_SHARE</code>.<br />
+<strong>The shared URL will be in your console log.</strong></p>
+</li>
+<li>
+<p><code>--insecure</code>: Enable extensions tab regardless of other options. This should only be used when you want local network or web accessible control of your extensions, <strong>potentially dangerous on the web.</strong> Enabling this flag (<code>True</code>) allows the extensions tab to be enabled regardless of other specified options. The default is <code>False</code>, and you can set it to <code>True</code> using the environment variable <code>SD_INSECURE</code>.<br />
+<strong>Use with care when using <code>--share</code>.</strong></p>
+</li>
+<li>
+<p><code>--listen</code>: Launch web server to be accessible from local network. Enabling this flag (<code>True</code>) allows the web server to launch for use on your own network. The default is <code>False</code>, and you can set it to <code>True</code> using the environment variable <code>SD_LISTEN</code>.</p>
+</li>
 <li><code>--auth</code>: Set access authentication like "user:pwd,user:pwd". This option allows you to set access authentication with a specified username and password combination. The default is <code>None</code>, and you can set a custom authentication string by providing the argument value or by setting the environment variable <code>SD_AUTH</code>.</li>
 <li><code>--auth-file</code>: Set access authentication using file. This option allows you to set access authentication using a file. The default is <code>None</code>, and you can set a custom file path by providing the argument value or by setting the environment variable <code>SD_AUTHFILE</code>.</li>
 <li><code>--server-name</code>: Sets hostname of server. This option sets the hostname of the server. The default is <code>None</code>, and you can set a custom server name by providing the argument value or by setting the environment variable <code>SD_SERVERNAME</code>.</li>
@@ -5118,9 +5220,13 @@ Logging:
 <h4 id="cors-in-depth">CORS in depth</h4>
 <p>CORS options control which domains can access your server resources. Restrict them to trusted origins. Allowing any origin (<code>*</code>) can introduce security risks.</p>
 <ul>
-<li><code>--cors-origins</code>: Allowed CORS origins as a comma-separated list. For example, if your app is hosted on <code>http://example.com</code> and you want to allow access from <code>http://client.example.com</code>, set <code>--cors-origins http://client.example.com</code>.<br />
-<strong>For local network use, often with other tools, you can just set <code>--cors-origins *</code>.</strong></li>
-<li><code>--cors-regex</code>: Allowed CORS origins as a regular expression. Use this when you need a dynamic origin pattern. For example, to allow any subdomain under <code>example.com</code>, set <code>--cors-regex "^https?://[a-z0-9-]+\.example\.com$"</code>.</li>
+<li>
+<p><code>--cors-origins</code>: Allowed CORS origins as a comma-separated list. For example, if your app is hosted on <code>http://example.com</code> and you want to allow access from <code>http://client.example.com</code>, set <code>--cors-origins http://client.example.com</code>.<br />
+<strong>For local network use, often with other tools, you can just set <code>--cors-origins *</code>.</strong></p>
+</li>
+<li>
+<p><code>--cors-regex</code>: Allowed CORS origins as a regular expression. Use this when you need a dynamic origin pattern. For example, to allow any subdomain under <code>example.com</code>, set <code>--cors-regex "^https?://[a-z0-9-]+\.example\.com$"</code>.</p>
+</li>
 </ul>
 <h4 id="tls-in-depth">TLS in depth</h4>
 <p>For production, use certificates issued by a trusted CA. Self-signed certificates are suitable for development or testing, but browsers will show warnings.</p>
@@ -5265,10 +5371,10 @@ Logging:
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.footer", "navigation.indexes", "navigation.instant", "navigation.instant.preview", "navigation.path", "navigation.sections", "navigation.tabs", "navigation.top", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.footer", "navigation.indexes", "navigation.instant", "navigation.instant.preview", "navigation.path", "navigation.sections", "navigation.tabs", "navigation.top", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../assets/javascripts/bundle.64ff5bb9.min.js"></script>
       
     
   </body>

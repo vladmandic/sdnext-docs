@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../favicon.ico">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+      <meta name="generator" content="mkdocs-1.12.0, mkdocs-material-9.8.2">
     
     
       
@@ -31,10 +31,10 @@
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -570,6 +570,8 @@
       
         
       
+        
+      
     
     
     
@@ -639,6 +641,34 @@
     
   
     Quick Notes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Compare/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    App Comparison
   
 
     
@@ -4991,6 +5021,48 @@
 
 
 
+  
+
+
+  <nav class="md-path" aria-label="Navigation" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href=".." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Quick Start
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../Getting-Started/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Guides
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
 
               
               <article class="md-content__inner md-typeset">
@@ -5051,17 +5123,17 @@ When in doubt, refer to model-specific notes on the Civitai website.</p>
 <h2 id="components">Components</h2>
 <h3 id="text-encoder">Text encoder</h3>
 <ul>
-<li>SD15 started with: <a href="https://huggingface.co/openai/clip-vit-large-patch14">CLIP-ViT/L</a></li>
-<li>SDXL adds second encoder: <a href="https://huggingface.co/laion/CLIP-ViT-bigG-14-laion2B-39B-b160k">OpenCLIP-ViT/G</a></li>
-<li>SD3 adds third (optional) encoder: <a href="https://huggingface.co/google/t5-v1_1-xxl">T5 Version 1.1</a></li>
+<li>SD15 started with: <a href="https://huggingface.co/openai/clip-vit-large-patch14" rel="external">CLIP-ViT/L</a></li>
+<li>SDXL adds second encoder: <a href="https://huggingface.co/laion/CLIP-ViT-bigG-14-laion2B-39B-b160k" rel="external">OpenCLIP-ViT/G</a></li>
+<li>SD3 adds third (optional) encoder: <a href="https://huggingface.co/google/t5-v1_1-xxl" rel="external">T5 Version 1.1</a></li>
 </ul>
 <p>Other model families follow a similar path by replacing simpler early encoders with more advanced ones.
-For example: <a href="https://pixart-alpha.github.io/PixArt-sigma-project/">PixArt-Σ</a> and <a href="https://github.com/Tencent/HunyuanDiT">Tencent HunyuanDiT</a></p>
+For example: <a href="https://pixart-alpha.github.io/PixArt-sigma-project/" rel="external">PixArt-Σ</a> and <a href="https://github.com/Tencent/HunyuanDiT" rel="external">Tencent HunyuanDiT</a></p>
 <p>In StabilityAI models, text encoder outputs are concatenated, so the oldest <code>CLIP-ViT/L</code> encoder still has major impact.</p>
 <h3 id="dataset">Dataset</h3>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
-<p>Nearly all modern models are trained on subset of <a href="https://laion.ai/blog/laion-5b/">laion-5b</a> dataset<br />
+<p>Nearly all modern models are trained on subset of <a href="https://laion.ai/blog/laion-5b/" rel="external">laion-5b</a> dataset<br />
 Later fine-tuning introduces additional data (for example, Pony uses a heavily tagged dataset).</p>
 </div>
 <h2 id="prompting-tips">Prompting tips</h2>
@@ -5312,10 +5384,10 @@ Examples of models where negative guidance is not available by default: <em>FLUX
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.footer", "navigation.indexes", "navigation.instant", "navigation.instant.preview", "navigation.path", "navigation.sections", "navigation.tabs", "navigation.top", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.footer", "navigation.indexes", "navigation.instant", "navigation.instant.preview", "navigation.path", "navigation.sections", "navigation.tabs", "navigation.top", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../assets/javascripts/bundle.64ff5bb9.min.js"></script>
       
     
   </body>

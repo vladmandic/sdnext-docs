@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../favicon.ico">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+      <meta name="generator" content="mkdocs-1.12.0, mkdocs-material-9.8.2">
     
     
       
@@ -31,10 +31,10 @@
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -570,6 +570,8 @@
       
         
       
+        
+      
     
     
     
@@ -639,6 +641,34 @@
     
   
     Quick Notes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Compare/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    App Comparison
   
 
     
@@ -5133,6 +5163,48 @@
 
 
 
+  
+
+
+  <nav class="md-path" aria-label="Navigation" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href=".." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Quick Start
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../Model-Loading/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Models
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
 
               
               <article class="md-content__inner md-typeset">
@@ -5145,7 +5217,7 @@
 
 
 <h1 id="ltxvideo">LTXVideo</h1>
-<p>LTXVideo is a family of open-weight video models from <a href="https://huggingface.co/Lightricks">Lightricks</a>.
+<p>LTXVideo is a family of open-weight video models from <a href="https://huggingface.co/Lightricks" rel="external">Lightricks</a>.
 From LTX-2.0 onward, picture and synchronized audio are generated jointly from a single prompt, so every clip carries a soundtrack whether or not one was described.</p>
 <p>SD.Next drives LTX through a dedicated <strong>Video -&gt; LTXVideo</strong> tab which adds a two-stage upsample and refine workflow, per-variant scheduler and guidance correctness, pruned downloads, and pre-quantized model rows.</p>
 <div class="admonition note">
@@ -5155,7 +5227,7 @@ LTX is deliberately excluded from the generic <em>Video -&gt; Models</em> tab, s
 </div>
 <div class="admonition warning">
 <p class="admonition-title">Important</p>
-<p>Video support requires <a href="https://ffmpeg.org/">ffmpeg</a> to be installed and available in the <code>PATH</code></p>
+<p>Video support requires <a href="https://ffmpeg.org/" rel="external">ffmpeg</a> to be installed and available in the <code>PATH</code></p>
 </div>
 <div class="admonition warning">
 <p class="admonition-title">Important</p>
@@ -5221,7 +5293,7 @@ The transformer is a 19B DiT paired with roughly 3B of text connectors, and the 
 <div class="admonition warning">
 <p class="admonition-title">Important</p>
 <p>The LTX-2.5 weights are gated.
-Accept the license at <a href="https://huggingface.co/Lightricks/LTX-2.5-Diffusers">Lightricks/LTX-2.5-Diffusers</a> and configure an access token before selecting one of these rows.
+Accept the license at <a href="https://huggingface.co/Lightricks/LTX-2.5-Diffusers" rel="external">Lightricks/LTX-2.5-Diffusers</a> and configure an access token before selecting one of these rows.
 See <a href="../Gated/">Gated Models</a> for the procedure.</p>
 </div>
 <h3 id="ltx-23">LTX-2.3</h3>
@@ -5383,8 +5455,8 @@ Within LTX-2.x, most 2.3 adapters load onto 2.5, but validate one before relying
 <p>Adapters that carry text connector deltas are re-routed to the connectors on load. Without this, those weights land in the transformer namespace and are silently dropped, which shows up as jumbled dialogue rather than as an error.</p>
 <p>Official adapters worth knowing:</p>
 <ul>
-<li><a href="https://huggingface.co/collections/Lightricks/ltx-23-creative-lab-6a327a929f0b8b6d73351619">LTX-2.3 Creative Lab</a>: the released LoRA and IC-LoRA checkpoints, covering relight, colorization, deblur, in-outpainting, cinemagraph and foley</li>
-<li><a href="https://huggingface.co/collections/Lightricks/ltx-2-695bbc19af1ebac7b8ac64ef">LTX-2 collection</a>: camera control adapters for dolly, pan and orbit moves, plus the base checkpoints</li>
+<li><a href="https://huggingface.co/collections/Lightricks/ltx-23-creative-lab-6a327a929f0b8b6d73351619" rel="external">LTX-2.3 Creative Lab</a>: the released LoRA and IC-LoRA checkpoints, covering relight, colorization, deblur, in-outpainting, cinemagraph and foley</li>
+<li><a href="https://huggingface.co/collections/Lightricks/ltx-2-695bbc19af1ebac7b8ac64ef" rel="external">LTX-2 collection</a>: camera control adapters for dolly, pan and orbit moves, plus the base checkpoints</li>
 <li>The distilled refine LoRA ships inside the LTX-2.5 model repo and is fetched automatically by the refine stage</li>
 </ul>
 <div class="admonition note">
@@ -5406,8 +5478,8 @@ The working formula is <strong>Shot + Scene + Action + Character + Camera + Audi
 <li>On LTX-2.5, prompt length should match scene complexity. On earlier generations it should scale with clip duration</li>
 <li>Multi-shot, written as one chronological paragraph with explicit cuts, is LTX-2.5 only. Earlier generations produce a single continuous take</li>
 </ul>
-<p><em>A full prompting guide covering both generations, conditioning inputs and screenplay form is maintained at <a href="https://github.com/CalamitousFelicitousness/ai-prompting-guides/blob/main/docs/ltx-2.md">LTX prompting and usage guide</a>.</em>
-<em>The same repo publishes a <a href="https://github.com/CalamitousFelicitousness/ai-prompting-guides/blob/main/docs/model-specs.md">model reference table</a> of native resolutions, durations, frame rates and step counts.</em></p>
+<p><em>A full prompting guide covering both generations, conditioning inputs and screenplay form is maintained at <a href="https://github.com/CalamitousFelicitousness/ai-prompting-guides/blob/main/docs/ltx-2.md" rel="external">LTX prompting and usage guide</a>.</em>
+<em>The same repo publishes a <a href="https://github.com/CalamitousFelicitousness/ai-prompting-guides/blob/main/docs/model-specs.md" rel="external">model reference table</a> of native resolutions, durations, frame rates and step counts.</em></p>
 <div class="admonition tip">
 <p class="admonition-title">Tip</p>
 <p>The <em>Prompt Enhance</em> script under <em>Video -&gt; Extras</em> expands a sparse brief into richer cinematic instruction.
@@ -5428,9 +5500,9 @@ Two-stage refine needs a final resolution divisible by 64. The adjustment is log
 A LoRA carrying connector weights failed to route. Confirm the adapter matches the model generation.</p>
 <p><strong>Generation is very slow or the GPU stalls</strong>
 Switch to group offloading with leaf level and record stream enabled, see <a href="../Offload/">Offloading</a>.</p>
-<p>For any LTX issue, set <code>SD_VIDEO_DEBUG=true</code>, reproduce, and attach the full <code>sdnext.log</code> to a <a href="https://github.com/vladmandic/sdnext/issues">GitHub issue</a>.</p>
+<p>For any LTX issue, set <code>SD_VIDEO_DEBUG=true</code>, reproduce, and attach the full <code>sdnext.log</code> to a <a href="https://github.com/vladmandic/sdnext/issues" rel="external">GitHub issue</a>.</p>
 <h2 id="license">License</h2>
-<p>LTX-2.x is released under the <a href="https://github.com/Lightricks/LTX-2/blob/main/LICENSE.md">LTX-2.x Community License</a>, which permits commercial and production use at no cost below a revenue threshold.
+<p>LTX-2.x is released under the <a href="https://github.com/Lightricks/LTX-2/blob/main/LICENSE.md" rel="external">LTX-2.x Community License</a>, which permits commercial and production use at no cost below a revenue threshold.
 LTX-0.9.x releases each carry their own license file in the respective repository.</p>
 
 
@@ -5555,10 +5627,10 @@ LTX-0.9.x releases each carry their own license file in the respective repositor
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.footer", "navigation.indexes", "navigation.instant", "navigation.instant.preview", "navigation.path", "navigation.sections", "navigation.tabs", "navigation.top", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.footer", "navigation.indexes", "navigation.instant", "navigation.instant.preview", "navigation.path", "navigation.sections", "navigation.tabs", "navigation.top", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../assets/javascripts/bundle.64ff5bb9.min.js"></script>
       
     
   </body>

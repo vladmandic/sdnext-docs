@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../favicon.ico">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+      <meta name="generator" content="mkdocs-1.12.0, mkdocs-material-9.8.2">
     
     
       
@@ -31,10 +31,10 @@
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -570,6 +570,8 @@
       
         
       
+        
+      
     
     
     
@@ -639,6 +641,34 @@
     
   
     Quick Notes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Compare/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    App Comparison
   
 
     
@@ -4591,6 +4621,48 @@
 
 
 
+  
+
+
+  <nav class="md-path" aria-label="Navigation" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href=".." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Quick Start
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../Model-Loading/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Models
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
 
               
               <article class="md-content__inner md-typeset">
@@ -4605,16 +4677,22 @@
 <h1 id="hidream-i1">HiDream I1</h1>
 <p>HiDream is a large image generation foundation model with <strong>17B</strong> parameters.  </p>
 <p><img alt="Image" src="https://github.com/user-attachments/assets/a1c9058a-06a3-490c-bceb-d69b2cd62008" /></p>
-<p><strong>HiDream-I1</strong> consists of 3 variants:<br />
-- <a href="https://huggingface.co/HiDream-ai/HiDream-I1-Full">Full</a><br />
-- <a href="https://huggingface.co/HiDream-ai/HiDream-I1-Dev">Dev</a><br />
-- <a href="https://huggingface.co/HiDream-ai/HiDream-I1-Fast">Fast</a>  </p>
-<p>The main difference between variants is recommended step count:<br />
-- <em>full=50, dev=28, fast=16</em>  </p>
-<p><strong>HiDream-I1</strong> is compatible with:<br />
-- FlowMatching Samplers<br />
-- Remote VAE feature<br />
-- TAE Live-preview feature  </p>
+<p><strong>HiDream-I1</strong> consists of 3 variants:  </p>
+<ul>
+<li><a href="https://huggingface.co/HiDream-ai/HiDream-I1-Full" rel="external">Full</a>  </li>
+<li><a href="https://huggingface.co/HiDream-ai/HiDream-I1-Dev" rel="external">Dev</a>  </li>
+<li><a href="https://huggingface.co/HiDream-ai/HiDream-I1-Fast" rel="external">Fast</a>  </li>
+</ul>
+<p>The main difference between variants is recommended step count:  </p>
+<ul>
+<li><em>full=50, dev=28, fast=16</em>  </li>
+</ul>
+<p><strong>HiDream-I1</strong> is compatible with:  </p>
+<ul>
+<li>FlowMatching Samplers  </li>
+<li>Remote VAE feature  </li>
+<li>TAE Live-preview feature  </li>
+</ul>
 <div class="admonition warning">
 <p class="admonition-title">Important</p>
 <p>Due to its size (over 25B params in 58GB), offloading and on-the-fly quantization are generally required.<br />
@@ -4637,10 +4715,12 @@ For more information see <a href="../Quantization/">Quantization Wiki</a></p>
 Simply select it from <em>Networks -&gt; Models -&gt; Reference</em><br />
 and the model will be auto-downloaded on first use.</p>
 </div>
-<p>Location of downloaded model is:
-- <code>hugginface</code> folder is used for individual components: transformers, T5 text encoder, and llama LLM
-- <code>diffusers</code> folder is used for the main model
-Exact location of both folders is shown in <em>Settings -&gt; System Paths</em>.</p>
+<p>Location of downloaded model is:</p>
+<ul>
+<li><code>hugginface</code> folder is used for individual components: transformers, T5 text encoder, and llama LLM</li>
+<li><code>diffusers</code> folder is used for the main model
+Exact location of both folders is shown in <em>Settings -&gt; System Paths</em>.</li>
+</ul>
 <div class="admonition warning">
 <p class="admonition-title">Warning</p>
 <p>Manually downloaded models in either <code>safetensors</code> or <code>gguf</code> formats are currently not supported.</p>
@@ -4782,10 +4862,10 @@ Max token length can be further overridden using environment variable <code>HIDR
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.footer", "navigation.indexes", "navigation.instant", "navigation.instant.preview", "navigation.path", "navigation.sections", "navigation.tabs", "navigation.top", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.footer", "navigation.indexes", "navigation.instant", "navigation.instant.preview", "navigation.path", "navigation.sections", "navigation.tabs", "navigation.top", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../assets/javascripts/bundle.64ff5bb9.min.js"></script>
       
     
   </body>

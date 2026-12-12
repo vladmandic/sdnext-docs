@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../favicon.ico">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+      <meta name="generator" content="mkdocs-1.12.0, mkdocs-material-9.8.2">
     
     
       
@@ -31,10 +31,10 @@
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -570,6 +570,8 @@
       
         
       
+        
+      
     
     
     
@@ -639,6 +641,34 @@
     
   
     Quick Notes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Compare/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    App Comparison
   
 
     
@@ -4947,6 +4977,48 @@
 
 
 
+  
+
+
+  <nav class="md-path" aria-label="Navigation" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href=".." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Quick Start
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../Performance-Timers/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Advanced
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
 
               
               <article class="md-content__inner md-typeset">
@@ -5063,8 +5135,8 @@ See <a href="../WSL/">WSL Wiki</a> for more details</p>
 <li><code>bitsandbytes</code> relies on <code>triton</code> packages which are not available on windows unless manually compiled/installed<br />
   without them, performance is significantly reduced  </li>
 <li>for nVidia: automatically installed as needed  </li>
-<li>for AMD/ROCm: <a href="https://huggingface.co/docs/bitsandbytes/main/en/installation?backend=AMD+ROCm#amd-gpu">BitsAndBytes AMD ROCm installation guide</a></li>
-<li>for Intel/IPEX: <a href="https://huggingface.co/docs/bitsandbytes/main/en/installation?backend=Intel+CPU+%2B+GPU#multi-backend">BitsAndBytes Intel backend installation guide</a>  </li>
+<li>for AMD/ROCm: <a href="https://huggingface.co/docs/bitsandbytes/main/en/installation?backend=AMD+ROCm#amd-gpu" rel="external">BitsAndBytes AMD ROCm installation guide</a></li>
+<li>for Intel/IPEX: <a href="https://huggingface.co/docs/bitsandbytes/main/en/installation?backend=Intel+CPU+%2B+GPU#multi-backend" rel="external">BitsAndBytes Intel backend installation guide</a>  </li>
 </ul>
 <h3 id="optimum-quanto">Optimum-Quanto</h3>
 <p>Typical models pre-quantized with <code>optimum.quanto</code> usually look like <code>*qint.safetensors</code>.</p>
@@ -5080,9 +5152,11 @@ See <a href="../WSL/">WSL Wiki</a> for more details</p>
 </ul>
 <h3 id="torchao">TorchAO</h3>
 <p>TorchAO is available for quantization on-the-fly during model load as well as post-load quantization<br />
-Limitations:<br />
-- Requires <code>torch&gt;=2.5.0</code><br />
-- int4 based quantization cannot be used with any offload method  </p>
+Limitations:  </p>
+<ul>
+<li>Requires <code>torch&gt;=2.5.0</code>  </li>
+<li>int4 based quantization cannot be used with any offload method  </li>
+</ul>
 <h3 id="gguf">GGUF</h3>
 <p><strong>GGUF</strong> is a binary file format used to package pre-quantized models.  </p>
 <p><strong>GGUF</strong> was originally designed by the <code>llama.cpp</code> project and intended for its <strong>GGML</strong> runtime.<br />
@@ -5331,7 +5405,7 @@ batch==1  </p>
 </li>
 </ul>
 <h2 id="triton">Triton</h2>
-<p>Many quantization schemes rely on the <a href="https://github.com/triton-lang/triton/">Triton</a> compiler for Torch, which is not available on all platforms.
+<p>Many quantization schemes rely on the <a href="https://github.com/triton-lang/triton/" rel="external">Triton</a> compiler for Torch, which is not available on all platforms.
 If installation fails, try building <code>triton</code> from source or using a prebuilt wheel.</p>
 <h3 id="triton-for-windows">Triton for Windows</h3>
 <p>A Triton fork is available for Windows and can be installed on Nvidia GPUs.<br />
@@ -5462,10 +5536,10 @@ pip<span class="w"> </span>install<span class="w"> </span>triton-windows
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.footer", "navigation.indexes", "navigation.instant", "navigation.instant.preview", "navigation.path", "navigation.sections", "navigation.tabs", "navigation.top", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.footer", "navigation.indexes", "navigation.instant", "navigation.instant.preview", "navigation.path", "navigation.sections", "navigation.tabs", "navigation.top", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../assets/javascripts/bundle.64ff5bb9.min.js"></script>
       
     
   </body>

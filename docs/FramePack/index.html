@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../favicon.ico">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+      <meta name="generator" content="mkdocs-1.12.0, mkdocs-material-9.8.2">
     
     
       
@@ -31,10 +31,10 @@
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -570,6 +570,8 @@
       
         
       
+        
+      
     
     
     
@@ -639,6 +641,34 @@
     
   
     Quick Notes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Compare/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    App Comparison
   
 
     
@@ -4957,6 +4987,48 @@
 
 
 
+  
+
+
+  <nav class="md-path" aria-label="Navigation" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href=".." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Quick Start
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../Model-Loading/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Models
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
 
               
               <article class="md-content__inner md-typeset">
@@ -4969,18 +5041,20 @@
 
 
 <h1 id="framepack">FramePack</h1>
-<p>Implementation of <strong>Lllyasviel</strong> <a href="https://lllyasviel.github.io/frame_pack_gitpage/">FramePack</a> for <strong>Tencent</strong> <a href="https://huggingface.co/tencent/HunyuanVideo">HunyuanVideo</a> I2V,<br />
-with major differences and improvements:
-- <a href="./#modes">T2V, I2V &amp; FLF2V</a> modes support<br />
-- <a href="./#variants">Bi-directional and Forward-only</a> <em>(F1)</em> model variants<br />
-- <a href="./#resolution-scaling">Resolution and frame-rate scaling</a>: output resolution in any supported aspect ratio and target resolution<br />
-- <a href="./#prompt-enhancer">Prompt enhancer</a>: use LLM to enhance your short prompts<br />
-- <a href="./#complex-actions">Complex actions</a>: modify prompt each section of the video<br />
-- <a href="./#video-encode">Video encode</a>: multiple video codecs, raw export, frame export, frame interpolation<br />
-- <a href="./#lora">LoRA</a>: support for LoRA models<br />
-- <a href="./#offloading-and-quantization">Offloading and quantization</a>: support for offloading and quantization<br />
-- <a href="./#api">API</a>: support for use via HTTP REST API calls<br />
-- <a href="./#custom-model">Custom model</a>: support for custom model loading  </p>
+<p>Implementation of <strong>Lllyasviel</strong> <a href="https://lllyasviel.github.io/frame_pack_gitpage/" rel="external">FramePack</a> for <strong>Tencent</strong> <a href="https://huggingface.co/tencent/HunyuanVideo" rel="external">HunyuanVideo</a> I2V,<br />
+with major differences and improvements:</p>
+<ul>
+<li><a href="./#modes">T2V, I2V &amp; FLF2V</a> modes support  </li>
+<li><a href="./#variants">Bi-directional and Forward-only</a> <em>(F1)</em> model variants  </li>
+<li><a href="./#resolution-scaling">Resolution and frame-rate scaling</a>: output resolution in any supported aspect ratio and target resolution  </li>
+<li><a href="./#prompt-enhancer">Prompt enhancer</a>: use LLM to enhance your short prompts  </li>
+<li><a href="./#complex-actions">Complex actions</a>: modify prompt each section of the video  </li>
+<li><a href="./#video-encode">Video encode</a>: multiple video codecs, raw export, frame export, frame interpolation  </li>
+<li><a href="./#lora">LoRA</a>: support for LoRA models  </li>
+<li><a href="./#offloading-and-quantization">Offloading and quantization</a>: support for offloading and quantization  </li>
+<li><a href="./#api">API</a>: support for use via HTTP REST API calls  </li>
+<li><a href="./#custom-model">Custom model</a>: support for custom model loading  </li>
+</ul>
 <blockquote>
 <p>Screenshot:</p>
 </blockquote>
@@ -4992,7 +5066,7 @@ with major differences and improvements:
 
 <div class="admonition warning">
 <p class="admonition-title">Important</p>
-<p>Video support requires <a href="https://ffmpeg.org/">ffmpeg</a> to be installed and available in the <code>PATH</code></p>
+<p>Video support requires <a href="https://ffmpeg.org/" rel="external">ffmpeg</a> to be installed and available in the <code>PATH</code></p>
 </div>
 <h2 id="modes">Modes</h2>
 <p>Supports 3 modes of operation:  </p>
@@ -5047,9 +5121,11 @@ For example, with 3 sections and 3 lines, each section uses one different line. 
 <p><em>Example</em>:  </p>
 <ul>
 <li>main prompt: <em>astronaut on the moon</em>  </li>
-<li>section prompts:  </li>
+<li>section prompts:  <ul>
 <li>line-1: <em>walking</em>  </li>
 <li>line-2: <em>jumping</em>  </li>
+</ul>
+</li>
 </ul>
 <p>The number of lines in section prompts does not need to match the number of sections.<br />
 If there are fewer lines than sections, prompts are interpolated to stretch across the full video duration.<br />
@@ -5073,9 +5149,9 @@ Use hardware-accelerated codecs whenever possible</p>
 <h3 id="advanced-video-options">Advanced Video Options</h3>
 <p>Any specified video options are passed to <code>ffmpeg</code> as-is.<br />
 For example, default <code>crf:16</code> controls quality versus compression; lower values mean higher quality.<br />
-For details, see <a href="https://trac.ffmpeg.org/wiki#Encoding">https://trac.ffmpeg.org/wiki#Encoding</a>  </p>
+For details, see <a href="https://trac.ffmpeg.org/wiki#Encoding" rel="external">https://trac.ffmpeg.org/wiki#Encoding</a>  </p>
 <h3 id="interpolation">Interpolation</h3>
-<p>Video can optionally add interpolated frames using <a href="https://arxiv.org/abs/2011.06294">RIFE</a>.<br />
+<p>Video can optionally add interpolated frames using <a href="https://arxiv.org/abs/2011.06294" rel="external">RIFE</a>.<br />
 For example, a 10-second 30 fps video with 0 interpolation requires 300 generated frames.<br />
 If you set 3 interpolated frames, fps and duration stay the same, but only 100 frames are generated and 200 interpolated frames are inserted between them.  </p>
 <h3 id="cli-video-encode">CLI Video Encode</h3>
@@ -5108,7 +5184,7 @@ Available only with native offloading; configure it in <em>Settings -&gt; Quanti
 <p class="admonition-title">Tip</p>
 <p>It is recommended to enable quantization for <code>Model</code>, <code>TE</code>, and <code>LLM</code> modules.</p>
 </div>
-<p>See docs for more details on <a href="https://vladmandic.github.io/sdnext-docs/Offload/">offloading</a> and <a href="https://vladmandic.github.io/sdnext-docs/Quantization/">quantization</a>.  </p>
+<p>See docs for more details on <a href="https://vladmandic.github.io/sdnext-docs/Offload/" rel="external">offloading</a> and <a href="https://vladmandic.github.io/sdnext-docs/Quantization/" rel="external">quantization</a>.  </p>
 <h3 id="api">API</h3>
 <p>Extension supports API calls at <code>/sdapi/v1/framepack</code>.<br />
 The only required parameters are base64-encoded init image and prompt; all others are optional.<br />
@@ -5246,10 +5322,10 @@ tokenizer: Kijai/llava-llama-3-8b-text-encoder-tokenizer/
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.footer", "navigation.indexes", "navigation.instant", "navigation.instant.preview", "navigation.path", "navigation.sections", "navigation.tabs", "navigation.top", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.footer", "navigation.indexes", "navigation.instant", "navigation.instant.preview", "navigation.path", "navigation.sections", "navigation.tabs", "navigation.top", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../assets/javascripts/bundle.64ff5bb9.min.js"></script>
       
     
   </body>
