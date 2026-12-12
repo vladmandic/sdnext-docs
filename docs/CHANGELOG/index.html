@@ -4544,15 +4544,15 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#update-for-2026-12-11" class="md-nav__link">
+  <a href="#update-for-2026-12-12" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Update for 2026-12-11
+        Update for 2026-12-12
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Update for 2026-12-11">
+    <nav class="md-nav" aria-label="Update for 2026-12-12">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
@@ -7343,15 +7343,15 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#update-for-2026-12-11" class="md-nav__link">
+  <a href="#update-for-2026-12-12" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Update for 2026-12-11
+        Update for 2026-12-12
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Update for 2026-12-11">
+    <nav class="md-nav" aria-label="Update for 2026-12-12">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
@@ -10136,8 +10136,9 @@
 
 
 <h1 id="change-log-for-sdnext">Change Log for SD.Next</h1>
-<h2 id="update-for-2026-12-11">Update for 2026-12-11</h2>
+<h2 id="update-for-2026-12-12">Update for 2026-12-12</h2>
 <ul>
+<li><strong>Home</strong>: New <a href="https://vladmandic.github.io/sdnext/" rel="external">SD.Next Home</a></li>
 <li><strong>Models</strong>:<ul>
 <li><a href="https://huggingface.co/ideogram-ai/Ideogram-4.6-dev" rel="external">Ideogram 4.6 dev</a>
 text-to-image and image editing with reference-image conditioning<br />
@@ -10171,6 +10172,8 @@ allows usage of any openai-compatible endpoint, including self-hosted LLM  </li>
 <li>add <a href="https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion" rel="external">ZAYA1.5-8B-Diffusion</a> (text-only)</li>
 <li>add <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB" rel="external">NVIDIA-Nemotron-3.5-Bolt-E2B-2GB</a> (text-only)</li>
 <li>add <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB" rel="external">NVIDIA-Nemotron-3.5-Bolt-E4B-4GB</a> (text-only)</li>
+<li>add <a href="https://aistudio.google.com/docs/models" rel="external">Google Gemini</a> supported model list: <em>4-Carbon, 4-Neon, 4-Hydrogen</em></li>
+<li>add <a href="https://docs.grok.com/developers/models" rel="external">X.AI Grok</a> supported model list: <em>4.3, 4.5, 4.6, 4.7</em></li>
 </ul>
 </li>
 <li><strong>Features</strong><ul>
@@ -10203,6 +10206,8 @@ impacts logging/report/tracing/previews  </li>
 <li>api: report failed video encodes, thanks @Jackmeson1</li>
 <li>api: return 404 for missing extra network details, thanks @Jackmeson1</li>
 <li>api: return 500 when the selected model fails to load, thanks @Jackmeson1</li>
+<li>api: secure upload endpoint</li>
+<li>api: reject post requests with cross-site origin, thanks @musicurgy</li>
 <li>caption: correct order of caption sources</li>
 <li>chat: accept advertised detailer model lists, thanks @Jackmeson1</li>
 <li>chat: cancel ongoing operations correctly</li>
@@ -10216,6 +10221,7 @@ impacts logging/report/tracing/previews  </li>
 <li>chat: stop scripts at session transitions, thanks @Jackmeson1</li>
 <li>cloud: invalidate api keys on change</li>
 <li>framepack: fix layernorm imports</li>
+<li>git: parse full git version, thanks @samwancd</li>
 <li>image: add exr loader</li>
 <li>image: exr preserve chromaticities in saved images, thanks @Jackmeson1</li>
 <li>image: save respect filesystem component limits, thanks @Jackmeson1</li>
@@ -10227,12 +10233,14 @@ impacts logging/report/tracing/previews  </li>
 <li>network: civitai metadata scan/refresh</li>
 <li>prompt: parser preserve prompts containing parameter keywords, thanks @Jackmeson1</li>
 <li>prompt: parser preserve separators around escaped brackets, thanks @Jackmeson1</li>
+<li>requirements: guard against incompatible numexpr, thanks @samwancd</li>
 <li>story: ignore the final newline in frame prompts, thanks @Jackmeson1</li>
 <li>styles: handle boolean values correctly, thanks @Jackmeson1</li>
 <li>tag autocomplete: issue with repated prompt segments</li>
 <li>upscale: dcc correct size, thanks @Jackmeson1</li>
 <li>upscale: return exact target dimensions, thanks @Jackmeson1</li>
 <li>video: correct colour shifts in vp8 and three avi presets, thanks @Jackmeson1</li>
+<li>video: fix minimax preview using stale shape</li>
 <li>video: preserve stream display rotation in converted previews, thanks @Jackmeson1</li>
 <li>watermark: return a client error for unreadable video input, thanks @Jackmeson1</li>
 </ul>
