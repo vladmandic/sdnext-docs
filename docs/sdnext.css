@@ -100,13 +100,13 @@ html {
 
 @media screen and (min-width: 100em) {
   html {
-    font-size: 110%;
+    font-size: 115%;
   }
 }
 
 @media screen and (min-width: 125em) {
   html {
-    font-size: 120%;
+    font-size: 125%;
   }
 }
 
