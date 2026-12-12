@@ -10120,11 +10120,33 @@
     in <em>Base, Aesthetic and Turbo</em> variants <br />
     also available as pre-quantized <em>sdnq-uint4</em>  </li>
 <li><a href="https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3">Google Nano Banana 3</a></li>
+<li><strong>LLM</strong>: <em>Caption, Prompt-Enhance, Story-Mode</em><br />
+  two new <em>tagger</em> models, two large optimized <em>VLMs</em>, three text-only <em>LLMs</em> and nice small &amp; fast <code>LFM</code> <em>VLMs</em><br />
+  plus capability to use OpenAI client for any openai-compatible endpoint  </li>
+<li>add OpenAI client
+    set in <em>settings -&gt; access tokens -&gt; OpenAI client</em><br />
+    allows usage of any openai-compatible endpoint, including self-hosted LLM  </li>
+<li>add <a href="https://huggingface.co/LiquidAI/LFM2.5-VL-450M">LFM2.5-VL-450M</a> (text &amp; vision)</li>
+<li>add <a href="https://huggingface.co/LiquidAI/LFM2.5-VL-3B">LFM2.5-VL-3B</a> (text &amp; vision)</li>
+<li>add <a href="https://huggingface.co/LiquidAI/LFM3-VL-2B">LFM3-VL-2B</a> (text &amp; vision)</li>
+<li>add <a href="https://huggingface.co/LiquidAI/LFM3-Omni-2B">LFM3-Omni-2B</a> (text &amp; vision)</li>
+<li>add <a href="https://huggingface.co/prithivMLmods/Gliese-Qwen3.5-9B-Abliterated-Caption">Gliese-Qwen3.5-9B-Abliterated-Caption</a> (text &amp; vision)</li>
+<li>add <a href="https://huggingface.co/TaichuAI/ZDTaichu5.0-9B">ZDTaichu5.0-9B</a> (text &amp; vision)</li>
+<li>add <a href="https://huggingface.co/Camais03/camie-tagger-v2">Camie Tagger v2</a> (vision-only)</li>
+<li>add <a href="https://huggingface.co/pixai-labs/pixai-tagger-v1.0">PixAI Tagger v1.0</a> (vision-only)</li>
+<li>add <a href="https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion">ZAYA1.5-8B-Diffusion</a> (text-only)</li>
+<li>add <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB">NVIDIA-Nemotron-3.5-Bolt-E2B-2GB</a> (text-only)</li>
+<li>add <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB">NVIDIA-Nemotron-3.5-Bolt-E4B-4GB</a> (text-only)</li>
 <li><strong>Features</strong></li>
 <li>support <code>convrot</code> pre-quantized finetunes with native ops<br />
     uses <code>comfy-kitchen</code> for native handling<br />
 <em>note</em>: enable in <em>settings -&gt; model loading -&gt; load convrot models ...</em> and set offload mode to <em>group</em>  </li>
+<li><strong>Changes</strong></li>
+<li>all access tokens are unified in <em>settings -&gt; access tokens</em></li>
 <li><a href="https://github.com/Disty0/sdnq">SDNQ</a> updates</li>
+<li><strong>Coding</strong><br />
+  expand AI/ML instructions and skills: try using your favorite AI assistant to contribute to SD.Next development!<br />
+  see <a href="https://github.com/vladmandic/sdnext/blob/dev/AGENTS.md">instructions</a> and <a href="https://github.com/vladmandic/sdnext/blob/dev/.github/skills/README.md">skills</a> for details  </li>
 <li><strong>Internal</strong>:</li>
 <li>improve <code>python==3.14</code> experimental support<br />
 <em>note</em>: some packages do not exist as pre-built wheels, so building from source may be required  </li>
@@ -10132,6 +10154,7 @@
 <em>note</em>: <code>onnxruntime</code> does not exist for <code>python==3.15</code>  </li>
 <li>restructure job tracking<br />
     impacts logging/report/tracing/previews  </li>
+<li>remove internal openai server</li>
 <li><strong>Fixes</strong>:</li>
 <li>api: handle uploads asynchronously, thanks @Jackmeson1</li>
 <li>api: list schedulers, thanks @Jackmeson1</li>
