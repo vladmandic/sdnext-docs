@@ -4544,15 +4544,15 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#update-for-2026-12-12" class="md-nav__link">
+  <a href="#update-for-2026-12-13" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Update for 2026-12-12
+        Update for 2026-12-13
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Update for 2026-12-12">
+    <nav class="md-nav" aria-label="Update for 2026-12-13">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
@@ -7343,15 +7343,15 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#update-for-2026-12-12" class="md-nav__link">
+  <a href="#update-for-2026-12-13" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Update for 2026-12-12
+        Update for 2026-12-13
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Update for 2026-12-12">
+    <nav class="md-nav" aria-label="Update for 2026-12-13">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
@@ -10136,7 +10136,7 @@
 
 
 <h1 id="change-log-for-sdnext">Change Log for SD.Next</h1>
-<h2 id="update-for-2026-12-12">Update for 2026-12-12</h2>
+<h2 id="update-for-2026-12-13">Update for 2026-12-13</h2>
 <ul>
 <li><strong>Home</strong>: New <a href="https://vladmandic.github.io/sdnext/" rel="external">SD.Next Home</a></li>
 <li><strong>Models</strong>:<ul>
@@ -10176,6 +10176,14 @@ allows usage of any openai-compatible endpoint, including self-hosted LLM  </li>
 <li>add <a href="https://docs.grok.com/developers/models" rel="external">X.AI Grok</a> supported model list: <em>4.3, 4.5, 4.6, 4.7</em></li>
 </ul>
 </li>
+<li><strong>Offloading</strong><ul>
+<li>improve SD.Next interoperability with other apps using GPU<br />
+<em>settings -&gt; model offload -&gt; model offload timeout</em>: offload model from gpu to cpu after the specified timeout<br />
+<em>settings -&gt; model offload -&gt; model unload timeout</em>: unload model after the specified timeout<br />
+set to 0 for no timeout or any positive value for the specified timeout in seconds<br />
+<em>note</em>: if model is unloaded, it will be automatically reloaded when needed  </li>
+</ul>
+</li>
 <li><strong>Features</strong><ul>
 <li>support <code>convrot</code> pre-quantized finetunes with native ops<br />
 uses <code>comfy-kitchen</code> for native handling<br />
@@ -10197,7 +10205,10 @@ uses <code>comfy-kitchen</code> for native handling<br />
 <em>note</em>: <code>onnxruntime</code> does not exist for <code>python==3.15</code>  </li>
 <li>restructure job tracking<br />
 impacts logging/report/tracing/previews  </li>
+<li>refactor <strong>upscaler</strong> load/unload/offload logic</li>
+<li>refactor <strong>caption</strong> load/unload/offload logic</li>
 <li>remove internal openai server</li>
+<li>remove nvvfx upscaler</li>
 </ul>
 </li>
 <li><strong>Fixes</strong>:<ul>
