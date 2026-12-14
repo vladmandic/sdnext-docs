@@ -4544,15 +4544,15 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#update-for-2026-12-13" class="md-nav__link">
+  <a href="#update-for-2026-12-14" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Update for 2026-12-13
+        Update for 2026-12-14
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Update for 2026-12-13">
+    <nav class="md-nav" aria-label="Update for 2026-12-14">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
@@ -7343,15 +7343,15 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#update-for-2026-12-13" class="md-nav__link">
+  <a href="#update-for-2026-12-14" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Update for 2026-12-13
+        Update for 2026-12-14
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Update for 2026-12-13">
+    <nav class="md-nav" aria-label="Update for 2026-12-14">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
@@ -10136,7 +10136,7 @@
 
 
 <h1 id="change-log-for-sdnext">Change Log for SD.Next</h1>
-<h2 id="update-for-2026-12-13">Update for 2026-12-13</h2>
+<h2 id="update-for-2026-12-14">Update for 2026-12-14</h2>
 <ul>
 <li><strong>Home</strong>: New <a href="https://vladmandic.github.io/sdnext/" rel="external">SD.Next Home</a></li>
 <li><strong>Models</strong>:<ul>
@@ -10152,13 +10152,17 @@ new version of <em>6B</em> text-to-image model for graphic design  </li>
 updated versions <em>1.0, 1.1, 1.2, 1.2b</em><br />
 in <em>Base, Aesthetic and Turbo</em> variants <br />
 also available as pre-quantized <em>sdnq-uint4</em>  </li>
+<li><a href="https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0" rel="external">Kandinsky ImageSR 2.0</a><br />
+KandinskySR is a single-step flow-matching DiT 4B upscaling model with Flux.1 VAE<br />
+supported as general <em>upscaling</em> task or as processing script that exposes extra options for fine-grained control<br />
+to enable quantization, set <em>settings -&gt; model quantization -&gt; quantization enabled</em> and include <em>Aux</em>  </li>
 <li><a href="https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3" rel="external">Google Nano Banana 3</a></li>
 </ul>
 </li>
 <li><strong>LLM</strong>: <em>Caption, Prompt-Enhance, Story-Mode</em><br />
   two new <em>tagger</em> models, two large optimized <em>VLMs</em>, three text-only <em>LLMs</em> and nice small &amp; fast <code>LFM</code> <em>VLMs</em><br />
   plus capability to use OpenAI client for any openai-compatible endpoint  <ul>
-<li>add OpenAI client
+<li>add <strong>OpenAI client</strong>
 set in <em>settings -&gt; access tokens -&gt; OpenAI client</em><br />
 allows usage of any openai-compatible endpoint, including self-hosted LLM  </li>
 <li>add <a href="https://huggingface.co/LiquidAI/LFM2.5-VL-450M" rel="external">LFM2.5-VL-450M</a> (text &amp; vision)</li>
@@ -10232,6 +10236,7 @@ impacts logging/report/tracing/previews  </li>
 <li>chat: stop scripts at session transitions, thanks @Jackmeson1</li>
 <li>cloud: invalidate api keys on change</li>
 <li>framepack: fix layernorm imports</li>
+<li>gallery: image metadata fetch/display/search</li>
 <li>git: parse full git version, thanks @samwancd</li>
 <li>image: add exr loader</li>
 <li>image: exr preserve chromaticities in saved images, thanks @Jackmeson1</li>
