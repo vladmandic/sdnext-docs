@@ -4544,22 +4544,22 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#update-for-2026-12-14" class="md-nav__link">
+  <a href="#update-for-2026-12-15" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Update for 2026-12-14
+        Update for 2026-12-15
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Update for 2026-12-14">
+    <nav class="md-nav" aria-label="Update for 2026-12-15">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#highlights-for-2026-12-14" class="md-nav__link">
+  <a href="#highlights-for-2026-12-15" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Highlights for 2026-12-14
+        Highlights for 2026-12-15
       
     </span>
   </a>
@@ -4567,10 +4567,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#details-for-2026-12-14" class="md-nav__link">
+  <a href="#details-for-2026-12-15" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Details for 2026-12-14
+        Details for 2026-12-15
       
     </span>
   </a>
@@ -7365,22 +7365,22 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#update-for-2026-12-14" class="md-nav__link">
+  <a href="#update-for-2026-12-15" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Update for 2026-12-14
+        Update for 2026-12-15
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Update for 2026-12-14">
+    <nav class="md-nav" aria-label="Update for 2026-12-15">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#highlights-for-2026-12-14" class="md-nav__link">
+  <a href="#highlights-for-2026-12-15" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Highlights for 2026-12-14
+        Highlights for 2026-12-15
       
     </span>
   </a>
@@ -7388,10 +7388,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#details-for-2026-12-14" class="md-nav__link">
+  <a href="#details-for-2026-12-15" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Details for 2026-12-14
+        Details for 2026-12-15
       
     </span>
   </a>
@@ -10180,8 +10180,8 @@
 
 
 <h1 id="change-log-for-sdnext">Change Log for SD.Next</h1>
-<h2 id="update-for-2026-12-14">Update for 2026-12-14</h2>
-<h3 id="highlights-for-2026-12-14">Highlights for 2026-12-14</h3>
+<h2 id="update-for-2026-12-15">Update for 2026-12-15</h2>
+<h3 id="highlights-for-2026-12-15">Highlights for 2026-12-15</h3>
 <p><em>What's new?</em></p>
 <ul>
 <li>New <a href="https://vladmandic.github.io/sdnext/" rel="external">SD.Next Home</a></li>
@@ -10189,11 +10189,12 @@
   plus new upscaler <strong>Kandinsky-ImageSR-2.0</strong> and quite a few of new <strong>LLM/VLM</strong> models as well as <strong>OpenAI</strong> client  </li>
 <li>Advanced image handling with better image quality and advanced formats</li>
 <li>Updates to offloading so SD.Next <em>plays nice</em> with other applications using the GPU when its not active</li>
+<li>Native VAE and video model handling enabling more custom models</li>
 <li>And more than usual number of updates &amp; fixes...</li>
 </ul>
 <p>See <a href="https://github.com/vladmandic/sdnext/blob/dev/CHANGELOG.md" rel="external">changelog</a> below for full details...</p>
 <p><a href="https://vladmandic.github.io/sdnext/" rel="external">Home</a> | <a href="https://github.com/vladmandic/sdnext/blob/dev/CHANGELOG.md" rel="external">ChangeLog</a> | <a href="https://vladmandic.github.io/sdnext-docs/" rel="external">Docs</a> | <a href="https://discord.com/invite/sd-next-federal-batch-inspectors-1101998836328697867" rel="external">Discord</a> | <a href="https://github.com/sponsors/vladmandic" rel="external">Sponsor</a>  </p>
-<h3 id="details-for-2026-12-14">Details for 2026-12-14</h3>
+<h3 id="details-for-2026-12-15">Details for 2026-12-15</h3>
 <ul>
 <li><strong>Home</strong>: New <a href="https://vladmandic.github.io/sdnext/" rel="external">SD.Next Home</a></li>
 <li><strong>Models</strong>:<ul>
@@ -10218,6 +10219,13 @@ to enable quantization, set <em>settings -&gt; model quantization -&gt; quantiza
 <li><a href="https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3" rel="external">Google Nano Banana 3</a></li>
 </ul>
 </li>
+<li><strong>Finetunes</strong><ul>
+<li>vae: native loader for <code>AutoencoderKLQwenImage</code></li>
+<li>vae: native loader for <code>AutoencoderKLFlux2</code></li>
+<li>model: native loader for <code>minimax-h3</code> transformer finetunes</li>
+<li>model: native loader for <code>ltx-video-2.5</code> transformer finetunes</li>
+</ul>
+</li>
 <li><strong>LLM</strong>: <em>Caption, Prompt-Enhance, Story-Mode</em><br />
   two new <em>tagger</em> models, two large optimized <em>VLMs</em>, three text-only <em>LLMs</em> and nice small &amp; fast <code>LFM</code> <em>VLMs</em><br />
   plus capability to use OpenAI client for any openai-compatible endpoint  <ul>
@@ -10239,26 +10247,38 @@ allows usage of any openai-compatible endpoint, including self-hosted LLM  </li>
 <li>add <a href="https://docs.grok.com/developers/models" rel="external">X.AI Grok</a> supported model list: <em>4.3, 4.5, 4.6, 4.7</em></li>
 </ul>
 </li>
-<li><strong>Offloading</strong><ul>
-<li>improve SD.Next interoperability with other apps using GPU<br />
-<em>settings -&gt; model offload -&gt; model offload timeout</em>: offload model from gpu to cpu after the specified timeout<br />
-<em>settings -&gt; model offload -&gt; model unload timeout</em>: unload model after the specified timeout<br />
+<li><strong>Networks</strong>  <ul>
+<li>add video models to networks  </li>
+<li>add virtual entries:<br />
+<em>VAE Set default</em>: resets currently selected vae to the default one<br />
+<em>Finetunes Set default</em>: resets currently selected finetune to the default one<br />
+<em>LoRA Clear all</em>: clears all LoRA networks from the prompt<br />
+<em>Styles Clear all</em>: clears all selected styles  </li>
+<li>collapse networks on tabs when not needed</li>
+</ul>
+</li>
+<li><strong>Offloading</strong>
+  improve SD.Next interoperability with other apps using GPU  <ul>
+<li><em>settings -&gt; model offload -&gt; model offload timeout</em>: offload model from gpu to cpu after the specified timeout  </li>
+<li><em>settings -&gt; model offload -&gt; model unload timeout</em>: unload model after the specified timeout<br />
 set to 0 for no timeout or any positive value for the specified timeout in seconds<br />
 <em>note</em>: if model is unloaded, it will be automatically reloaded when needed  </li>
 </ul>
 </li>
-<li><strong>Image</strong><ul>
-<li>advanced image handling: configure in <em>settings -&gt; media options -&gt; save options</em>:<br />
-separate image quality vs compression effort<br />
-support lossless compression for multiple image formats<br />
-advanced codecs triggers end-to-end non-destructive image handling for higher quality saved outputs<br />
-maximum bit-depth saves images with higher fidelity for codecs that support it instead of downscaling to 8-bit<br />
-measure image quality before save and optionally auto-optimize image does subtle adjustments to improve visual quality<br />
-auto-convert to hdr creates hdr images when supported by the target format<br />
-temporary images are handled as lossless  </li>
+<li><strong>Image</strong><br />
+  advanced image handling<br />
+  configure in <em>settings -&gt; media options -&gt; save options</em>  <ul>
+<li>separate image quality vs compression effort  </li>
+<li>support lossless compression for multiple image formats  </li>
+<li>advanced codecs triggers end-to-end non-destructive image handling for higher quality saved outputs  </li>
+<li>maximum bit-depth saves images with higher fidelity for codecs that support it instead of downscaling to 8-bit  </li>
+<li>measure image quality before save and optionally auto-optimize image does subtle adjustments to improve visual quality  </li>
+<li>auto-convert to hdr creates hdr images when supported by the target format  </li>
+<li>temporary images are handled as lossless  </li>
 </ul>
 </li>
-<li><strong>Features</strong><ul>
+<li><strong>Quantization</strong><ul>
+<li><a href="https://github.com/Disty0/sdnq" rel="external">SDNQ</a> updates</li>
 <li>support <code>convrot</code> pre-quantized finetunes with native ops<br />
 uses <code>comfy-kitchen</code> for native handling<br />
 <em>note</em>: enable in <em>settings -&gt; model loading -&gt; load convrot models ...</em> and set offload mode to <em>group</em>  </li>
@@ -10269,9 +10289,8 @@ uses <code>comfy-kitchen</code> for native handling<br />
 <li>settings have changed in <em>media options -&gt; save options</em></li>
 </ul>
 </li>
-<li><a href="https://github.com/Disty0/sdnq" rel="external">SDNQ</a> updates</li>
 <li><strong>Coding</strong><br />
-  expand AI/ML instructions and skills: try using your favorite AI assistant to contribute to SD.Next development!<br />
+  expanded AI/ML instructions and skills: try using your favorite AI assistant to contribute to SD.Next development!<br />
   see <a href="https://github.com/vladmandic/sdnext/blob/dev/AGENTS.md" rel="external">instructions</a> and <a href="https://github.com/vladmandic/sdnext/blob/dev/.github/skills/README.md" rel="external">skills</a> for details  </li>
 <li><strong>Internal</strong>:<ul>
 <li>improve <code>python==3.14</code> experimental support<br />
@@ -10287,13 +10306,15 @@ impacts logging/report/tracing/previews  </li>
 </ul>
 </li>
 <li><strong>Fixes</strong>:<ul>
+<li>api: enforce rate limits before request dispatch, thanks @Jackmeson1</li>
 <li>api: handle uploads asynchronously, thanks @Jackmeson1</li>
 <li>api: list schedulers, thanks @Jackmeson1</li>
+<li>api: reject post requests with cross-site origin, thanks @musicurgy</li>
 <li>api: report failed video encodes, thanks @Jackmeson1</li>
+<li>api: return 400 for image decode input rejection, thanks @Sqhao-O</li>
 <li>api: return 404 for missing extra network details, thanks @Jackmeson1</li>
 <li>api: return 500 when the selected model fails to load, thanks @Jackmeson1</li>
 <li>api: secure upload endpoint</li>
-<li>api: reject post requests with cross-site origin, thanks @musicurgy</li>
 <li>caption: correct order of caption sources</li>
 <li>chat: accept advertised detailer model lists, thanks @Jackmeson1</li>
 <li>chat: cancel ongoing operations correctly</li>
@@ -10306,30 +10327,39 @@ impacts logging/report/tracing/previews  </li>
 <li>chat: stop scripts at bare ui settings imports, thanks @Jackmeson1</li>
 <li>chat: stop scripts at session transitions, thanks @Jackmeson1</li>
 <li>cloud: invalidate api keys on change</li>
-<li>framepack: fix layernorm imports</li>
 <li>gallery: image metadata fetch/display/search</li>
 <li>gallery: support advanced image formats</li>
 <li>git: parse full git version, thanks @samwancd</li>
+<li>grid: prefer override over settings, thanks @SajjadPSavoji</li>
 <li>image: add exr loader</li>
 <li>image: exr preserve chromaticities in saved images, thanks @Jackmeson1</li>
+<li>image: honor uppercase extensions when saving images, thanks @Jackmeson1</li>
 <li>image: save respect filesystem component limits, thanks @Jackmeson1</li>
 <li>img2img: batch processing called after twice</li>
 <li>launch: fallback when uv is missing on Windows, thanks @whoashish115</li>
+<li>lora: explain why native lora failed to load</li>
 <li>metadata: metadata separate style text in template, thanks @Jackmeson1</li>
 <li>metadata: restore clip skip from metadata, thanks @Jackmeson1</li>
+<li>model: changing unet or vae do not trigger model load if not loaded</li>
+<li>model: error handling when loading incompatible architecture</li>
+<li>model: framepack fix layernorm imports</li>
 <li>model: load model from local diffusers-folder without online repo</li>
 <li>network: civitai metadata scan/refresh</li>
+<li>offload: expose group execution device</li>
 <li>prompt: parser preserve prompts containing parameter keywords, thanks @Jackmeson1</li>
 <li>prompt: parser preserve separators around escaped brackets, thanks @Jackmeson1</li>
 <li>requirements: guard against incompatible numexpr, thanks @samwancd</li>
 <li>story: ignore the final newline in frame prompts, thanks @Jackmeson1</li>
+<li>styles: avoid filename collisions during csv migration, thanks @Jackmeson1</li>
 <li>styles: handle boolean values correctly, thanks @Jackmeson1</li>
+<li>styles: match qualified wildcards from the wildcard root, thanks @Jackmeson1</li>
 <li>tag autocomplete: issue with repated prompt segments</li>
 <li>upscale: dcc correct size, thanks @Jackmeson1</li>
 <li>upscale: return exact target dimensions, thanks @Jackmeson1</li>
 <li>video: correct colour shifts in vp8 and three avi presets, thanks @Jackmeson1</li>
 <li>video: fix minimax preview using stale shape</li>
 <li>video: preserve stream display rotation in converted previews, thanks @Jackmeson1</li>
+<li>video: register video model on load</li>
 <li>watermark: return a client error for unreadable video input, thanks @Jackmeson1</li>
 </ul>
 </li>
