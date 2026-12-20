@@ -4544,10 +4544,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#update-for-2026-12-19" class="md-nav__link">
+  <a href="#update-for-2026-12-20" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Update for 2026-12-19
+        Update for 2026-12-20
       
     </span>
   </a>
@@ -7376,10 +7376,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#update-for-2026-12-19" class="md-nav__link">
+  <a href="#update-for-2026-12-20" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Update for 2026-12-19
+        Update for 2026-12-20
       
     </span>
   </a>
@@ -10202,7 +10202,7 @@
 
 
 <h1 id="change-log-for-sdnext">Change Log for SD.Next</h1>
-<h2 id="update-for-2026-12-19">Update for 2026-12-19</h2>
+<h2 id="update-for-2026-12-20">Update for 2026-12-20</h2>
 <ul>
 <li><strong>SDNQ</strong><ul>
 <li>update to <code>sdnq==0.3.2</code></li>
@@ -10219,10 +10219,13 @@
 </ul>
 </li>
 <li><strong>Fixes</strong><ul>
-<li>infotext: preserve literal quotes in restored prompts, thanks @Jackmeson1s</li>
+<li>grid: fallback to system font, thanks @Jackmeson1</li>
+<li>infotext: preserve literal quotes and tabs, thanks @Jackmeson1</li>
+<li>infotext: expanded handling for image hash generate, thanks @Jackmeson1</li>
 <li>install: handle ip-adapters build on python==3.13 and higher</li>
 <li>inpaint: fit the masked-only mask the same way as the image crop, thanks @HEOJUNFO</li>
-<li>outpaint: preserve the final content row and column, thanks @Jackmeson1s</li>
+<li>outpaint: preserve the final content row and column, thanks @Jackmeson1</li>
+<li>pixelart: clamp oversized blocks, thanks @Jackmeson1</li>
 </ul>
 </li>
 </ul>
@@ -10379,7 +10382,7 @@ impacts logging/report/tracing/previews  </li>
 <li><strong>Fixes</strong>:<ul>
 <li>api: cache remote motd content instead of fetching it on every request</li>
 <li>api: cache remote motd fetch instead of blocking every request</li>
-<li>api: check relative upload paths under the data directory, thanks @Jackmeson1s</li>
+<li>api: check relative upload paths under the data directory, thanks @Jackmeson1</li>
 <li>api: collapse newlines in client-supplied log entries</li>
 <li>api: collapse newlines in client-supplied log strings</li>
 <li>api: do not serve the secrets file through the file endpoint</li>
