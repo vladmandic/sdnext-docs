@@ -10205,8 +10205,12 @@
 <h2 id="update-for-2026-12-21">Update for 2026-12-21</h2>
 <ul>
 <li>Update <a href="https://vladmandic.github.io/sdnext/" rel="external">SD.Next Home</a>  </li>
-<li><strong>SDNQ</strong><ul>
-<li>update to <code>sdnq==0.3.2</code></li>
+<li><strong>Compute</strong><ul>
+<li>update <strong>CUDA</strong> to <code>torch==2.16.0</code> with <code>cuda==13.2</code></li>
+<li>update <strong>CUDA/Nighly</strong> to <code>torch==nightly</code> with <code>cuda==13.5</code></li>
+<li>update <strong>ROCm/Linux</strong> to <code>torch==2.16.0</code> with <code>rocm==10.2</code></li>
+<li>update <strong>OpenVINO</strong> to <code>torch==2.16.0</code> with <code>openvino==2026.5.1</code></li>
+<li>update <strong>SDNQ</strong>to <code>sdnq==0.3.2</code></li>
 </ul>
 </li>
 <li><strong>API</strong><ul>
@@ -10230,8 +10234,10 @@
 <li>logger: serialize buffered log records as json, thanks @Jackmeson1</li>
 <li>outpaint: preserve the final content row and column, thanks @Jackmeson1</li>
 <li>pixelart: clamp oversized blocks, thanks @Jackmeson1</li>
+<li>rocm: correct rocm version detection on linux</li>
 <li>ui: fallback to default theme</li>
 <li>vae: case-sensitive handling of models, thanks @Jackmeson1</li>
+<li>xpu: handle persistent cache with intel-sycl-rt, thanks @lslusarczyk</li>
 </ul>
 </li>
 </ul>
