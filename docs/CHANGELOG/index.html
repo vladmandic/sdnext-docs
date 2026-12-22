@@ -4544,10 +4544,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#update-for-2026-12-21" class="md-nav__link">
+  <a href="#update-for-2026-12-22" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Update for 2026-12-21
+        Update for 2026-12-22
       
     </span>
   </a>
@@ -7376,10 +7376,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#update-for-2026-12-21" class="md-nav__link">
+  <a href="#update-for-2026-12-22" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Update for 2026-12-21
+        Update for 2026-12-22
       
     </span>
   </a>
@@ -10202,7 +10202,9 @@
 
 
 <h1 id="change-log-for-sdnext">Change Log for SD.Next</h1>
-<h2 id="update-for-2026-12-21">Update for 2026-12-21</h2>
+<h2 id="update-for-2026-12-22">Update for 2026-12-22</h2>
+<p><strong>Service pack release</strong>
+<em>Note</em>: it includes update to <code>torch</code> version as well as fix to <code>torch</code> regression regarding multithreaded work causing major performance degradations on CUDA systems  </p>
 <ul>
 <li>Update <a href="https://vladmandic.github.io/sdnext/" rel="external">SD.Next Home</a>  </li>
 <li><strong>Compute</strong><ul>
@@ -10224,9 +10226,14 @@
 </ul>
 </li>
 <li><strong>Fixes</strong><ul>
+<li>api: correct typecast for int types, thanks @Jackmeson1</li>
 <li>cli: sdapi use correct endpoints, thanks @Jackmeson1</li>
 <li>cli: stop reporting successful interrupts as errors, thanks @Jackmeson1</li>
+<li>gallery: improved cache invalidation, thanks @Jackmeson1</li>
+<li>generate: keep returning a previous error on valid new requests, thanks @Jackmeson1</li>
 <li>grid: fallback to system font, thanks @Jackmeson1</li>
+<li>image: advanced image save to file-like targets</li>
+<li>image: bump openexr version to use pre-built wheels, thanks @kirtasshh</li>
 <li>infotext: expanded handling for image hash generate, thanks @Jackmeson1</li>
 <li>infotext: preserve literal quotes and tabs, thanks @Jackmeson1</li>
 <li>inpaint: fit the masked-only mask the same way as the image crop, thanks @HEOJUNFO</li>
@@ -10235,9 +10242,13 @@
 <li>outpaint: preserve the final content row and column, thanks @Jackmeson1</li>
 <li>pixelart: clamp oversized blocks, thanks @Jackmeson1</li>
 <li>rocm: correct rocm version detection on linux</li>
+<li>samplers: align ui beta schedule choices, thanks @kirtasshh</li>
+<li>samplers: validate timesteps, thanks @kirtasshh</li>
 <li>ui: fallback to default theme</li>
 <li>vae: case-sensitive handling of models, thanks @Jackmeson1</li>
 <li>xpu: handle persistent cache with intel-sycl-rt, thanks @lslusarczyk</li>
+<li>threads: extend anyio worker idle time</li>
+<li>threads: wrap all gpu execution calls to a named gpu thread</li>
 </ul>
 </li>
 </ul>
