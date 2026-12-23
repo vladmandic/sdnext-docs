@@ -5064,6 +5064,7 @@ Compute Engine:
   --use-cuda                                         Force use nVidia CUDA backend, default: False
   --use-rocm                                         Force use AMD ROCm backend, default: False
   --use-zluda                                        Force use ZLUDA, AMD GPUs only, default: False
+  --use-vulkan                                       Force use Vulcan backend, default: False
   --use-xformers                                     Force use xFormers cross-optimization, default: False
 
 Diagnostics:
@@ -5121,6 +5122,7 @@ Logging:
 <li><code>--use-cuda</code>: Force use NVIDIA CUDA backend. Enabling this flag (<code>True</code>) forces the use of the NVIDIA CUDA backend. The default is <code>False</code>, and you can set it to <code>True</code> using the environment variable <code>SD_USECUDA</code>.</li>
 <li><code>--use-rocm</code>: Force use AMD ROCm backend. Enabling this flag (<code>True</code>) forces the use of the AMD ROCm backend. The default is <code>False</code>, and you can set it to <code>True</code> using the environment variable <code>SD_USEROCM</code>.</li>
 <li><code>--use-zluda</code>: Force use <a href="https://github.com/vosen/ZLUDA" rel="external">ZLUDA</a> backend. Enabling this flag (<code>True</code>) forces the use of the AMD ROCm backend wrapped with ZLUDA. The default is <code>False</code> and you can set it to <code>True</code> using the environment variable <code>SD_USEZLUDA</code>. You should not have <code>torch</code> installed before enabling this flag.</li>
+<li><code>--use-vulkan</code>: Force use <a href="../Vulkan/">Vulkan</a> backend. Enabling this flag (<code>True</code>) forces the use of the Vulkan compute backend via <code>torchvulkan</code> on any GPU with a Vulkan driver. The default is <code>False</code> and you can set it to <code>True</code> using the environment variable <code>SD_USEVULKAN</code>. See the <a href="../Vulkan/">Vulkan</a> page for details.</li>
 </ul>
 <h4 id="ipex-environment-variables">IPEX Environment Variables</h4>
 <ul>

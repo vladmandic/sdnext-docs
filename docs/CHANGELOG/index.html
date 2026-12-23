@@ -4544,13 +4544,41 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#update-for-2026-12-22" class="md-nav__link">
+  <a href="#update-for-2026-12-23" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Update for 2026-12-22
+        Update for 2026-12-23
       
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="Update for 2026-12-23">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#highlights-for-2026-12-23" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Highlights for 2026-12-23
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#details-for-2026-12-23" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Details for 2026-12-23
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -7376,13 +7404,41 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#update-for-2026-12-22" class="md-nav__link">
+  <a href="#update-for-2026-12-23" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Update for 2026-12-22
+        Update for 2026-12-23
       
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="Update for 2026-12-23">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#highlights-for-2026-12-23" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Highlights for 2026-12-23
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#details-for-2026-12-23" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Details for 2026-12-23
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -10202,12 +10258,23 @@
 
 
 <h1 id="change-log-for-sdnext">Change Log for SD.Next</h1>
-<h2 id="update-for-2026-12-22">Update for 2026-12-22</h2>
-<p><strong>Service pack release</strong>
-<em>Note</em>: it includes update to <code>torch</code> version as well as fix to <code>torch</code> regression regarding multithreaded work causing major performance degradations on CUDA systems  </p>
+<h2 id="update-for-2026-12-23">Update for 2026-12-23</h2>
+<h3 id="highlights-for-2026-12-23">Highlights for 2026-12-23</h3>
+<p>Primarily a <strong>Service pack release</strong> with over 30 fixes<br />
+And also a few new major updates:</p>
+<ul>
+<li>new compute backend: <strong>Vulkan</strong>!</li>
+<li>update to <code>torch</code> version</li>
+</ul>
+<p>See <a href="https://github.com/vladmandic/sdnext/blob/dev/CHANGELOG.md" rel="external">changelog</a> below for full details...</p>
+<p><a href="https://vladmandic.github.io/sdnext/" rel="external">Home</a> | <a href="https://github.com/vladmandic/sdnext/blob/dev/CHANGELOG.md" rel="external">ChangeLog</a> | <a href="https://vladmandic.github.io/sdnext-docs/" rel="external">Docs</a> | <a href="https://discord.com/invite/sd-next-federal-batch-inspectors-1101998836328697867" rel="external">Discord</a> | <a href="https://github.com/sponsors/vladmandic" rel="external">Sponsor</a>  </p>
+<h3 id="details-for-2026-12-23">Details for 2026-12-23</h3>
 <ul>
 <li>Update <a href="https://vladmandic.github.io/sdnext/" rel="external">SD.Next Home</a>  </li>
 <li><strong>Compute</strong><ul>
+<li>add <strong>Vulkan</strong> backend support, thanks @zainsharief<br />
+uses <a href="https://github.com/zainsharief/torchvulkan" rel="external">torchvulkan</a> library<br />
+enable with <code>--use-vulkan</code> (and add <code>--reinstall</code> if needed)  </li>
 <li>update <strong>CUDA</strong> to <code>torch==2.16.0</code> with <code>cuda==13.2</code></li>
 <li>update <strong>CUDA/Nighly</strong> to <code>torch==nightly</code> with <code>cuda==13.5</code></li>
 <li>update <strong>ROCm/Linux</strong> to <code>torch==2.16.0</code> with <code>rocm==10.2</code></li>
@@ -10227,13 +10294,18 @@
 </li>
 <li><strong>Fixes</strong><ul>
 <li>api: correct typecast for int types, thanks @Jackmeson1</li>
+<li>api: accept json objects in the log endpoint, thanks @Jackmeson1</li>
+<li>api: keep the current checkpoint when lookup fails, thanks @Jackmeson1</li>
 <li>cli: sdapi use correct endpoints, thanks @Jackmeson1</li>
 <li>cli: stop reporting successful interrupts as errors, thanks @Jackmeson1</li>
 <li>gallery: improved cache invalidation, thanks @Jackmeson1</li>
 <li>generate: keep returning a previous error on valid new requests, thanks @Jackmeson1</li>
 <li>grid: fallback to system font, thanks @Jackmeson1</li>
+<li>grid: include every value in a range without a count, thanks @whoashish115</li>
 <li>image: advanced image save to file-like targets</li>
 <li>image: bump openexr version to use pre-built wheels, thanks @kirtasshh</li>
+<li>image: honor image quality in advanced lossy webp, thanks @Jackmeson1</li>
+<li>image: keep non-latin-1 prompts in advanced png saves, thanks @Jackmeson1</li>
 <li>infotext: expanded handling for image hash generate, thanks @Jackmeson1</li>
 <li>infotext: preserve literal quotes and tabs, thanks @Jackmeson1</li>
 <li>inpaint: fit the masked-only mask the same way as the image crop, thanks @HEOJUNFO</li>
@@ -10241,9 +10313,12 @@
 <li>logger: serialize buffered log records as json, thanks @Jackmeson1</li>
 <li>outpaint: preserve the final content row and column, thanks @Jackmeson1</li>
 <li>pixelart: clamp oversized blocks, thanks @Jackmeson1</li>
+<li>reference: fix anima links</li>
 <li>rocm: correct rocm version detection on linux</li>
+<li>rocm: correct gfx version on rx9000, thanks @IxMxAMAR</li>
 <li>samplers: align ui beta schedule choices, thanks @kirtasshh</li>
 <li>samplers: validate timesteps, thanks @kirtasshh</li>
+<li>samplers: keep last value of timesteps override and sliders, thanks @kirtasshh</li>
 <li>ui: fallback to default theme</li>
 <li>vae: case-sensitive handling of models, thanks @Jackmeson1</li>
 <li>xpu: handle persistent cache with intel-sycl-rt, thanks @lslusarczyk</li>
