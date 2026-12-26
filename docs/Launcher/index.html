@@ -92,6 +92,11 @@
     <label class="md-overlay" for="__drawer"></label>
     <div data-md-component="skip">
       
+        
+        <a href="#sdnext-installer-launcher" class="md-skip">
+          Skip to content
+        </a>
+      
     </div>
     <div data-md-component="announce">
       
@@ -493,7 +498,7 @@
   
   
     <li class="md-tabs__item">
-      <a href="../CHANGELOG.md" class="md-tabs__link">
+      <a href="../CHANGELOG/" class="md-tabs__link">
         
   
   
@@ -824,6 +829,26 @@
       <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
       
       
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Launcher
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
       
       <a href="./" class="md-nav__link md-nav__link--active">
         
@@ -841,6 +866,47 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#system-requirements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        System Requirements
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#installation-steps" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Installation Steps
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -4494,7 +4560,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../CHANGELOG.md" class="md-nav__link">
+      <a href="../CHANGELOG/" class="md-nav__link">
         
   
   
@@ -4531,6 +4597,38 @@
   
   
   
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#system-requirements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        System Requirements
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#installation-steps" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Installation Steps
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
   
 </nav>
                   </div>
@@ -4598,9 +4696,58 @@
   
 
 
-  <h1>Launcher</h1>
-
-
+<h1 id="sdnext-installer-launcher">SD.Next Installer &amp; Launcher</h1>
+<p>A simple, <em>all-in-one</em> application for installing and running <a href="https://github.com/vladmandic/sdnext" rel="external">SD.Next</a> on Windows 10/11.</p>
+<p>Download: <a href="https://github.com/vladmandic/sdnext-launcher/releases" rel="external">https://github.com/vladmandic/sdnext-launcher/releases</a></p>
+<p><img alt="sdnext-launch-screenshot" src="https://raw.githubusercontent.com/vladmandic/sdnext-launcher/refs/heads/main/public/screenshot-launch.jpg" /></p>
+<ul>
+<li><strong>No setup hassles</strong> — All dependencies bundled. <code>Python</code> and <code>Git</code> included, nothing extra to install.</li>
+<li><strong>One-click installation</strong> — Just download the <code>EXE</code> and run. The installer guides you through everything.</li>
+<li><strong>Customizable setup</strong> — Choose which GPU backend (<em>CUDA, ROCm, Zluda, IPex, DirectML, OpenVino</em>), where to install, and advanced options.</li>
+<li><strong>Built-in launcher</strong> — After installation, launch SD.Next directly from the app. No command line needed.</li>
+<li><strong>Real-time progress</strong> — Watch the install/launch unfold with live terminal output and helpful status updates.</li>
+</ul>
+<h2 id="system-requirements">System Requirements</h2>
+<ul>
+<li><strong>Windows 10 or Windows 11</strong></li>
+<li><strong>6+ GB free disk space</strong>: For SD.Next and dependencies</li>
+<li><strong>Internet connection</strong>: For downloading the application during installation</li>
+<li><strong>No admin rights required</strong>: Standard user privileges are enough</li>
+<li><strong>Zero contamination</strong>: The installer does not modify any files outside of its own directory</li>
+</ul>
+<h2 id="installation-steps">Installation Steps</h2>
+<ol>
+<li><strong>Download</strong> <code>SD.Next-&lt;version&gt;.exe</code> or <code>SD.Next-&lt;version&gt;.zip</code> and run it</li>
+<li><strong>Bootstrap</strong> — On first run, click "Bootstrap" to unpack the bundled tools</li>
+<li><strong>Configure</strong> — Adjust your settings: GPU type, installation paths, startup options, etc.</li>
+<li><strong>Install</strong> — Click "Install" and let the app set everything up</li>
+<li><strong>Launch</strong> — Once installation completes, click "Launch" to run SD.Next</li>
+</ol>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p><strong>Exe</strong> and <strong>Zip</strong> versions are the same under the hood<br />
+<strong>Exe</strong> self-extracts before running which may take a few seconds before app starts<br />
+<strong>Zip</strong> requires manual extraction but once extracted it's fully ready, so it may start faster</p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>The entire process takes 10-30 minutes depending on your internet speed and hardware.</p>
+</div>
+<p>Installer creates <strong>sdnext</strong> folder (configurable) with subfolders:</p>
+<ul>
+<li><code>bin/</code>: contains <code>git</code> and <code>python</code> portable executables</li>
+<li><code>venv/</code>: contains virtual environment with all SD.Next dependencies</li>
+<li><code>app/</code>: contains SD.Next application files</li>
+</ul>
+<p><img alt="sdnext-launch-bootstrap" src="https://raw.githubusercontent.com/vladmandic/sdnext-launcher/refs/heads/main/public/screenshot-bootstrap.jpg" />
+<img alt="sdnext-launch-install" src="https://raw.githubusercontent.com/vladmandic/sdnext-launcher/refs/heads/main/public/screenshot-install.jpg" />
+<img alt="sdnext-launch-options" src="https://raw.githubusercontent.com/vladmandic/sdnext-launcher/refs/heads/main/public/screenshot-options.jpg" /></p>
+<div class="admonition tip">
+<p class="admonition-title">Tip</p>
+<p><strong>Logs Are Your Friend</strong>: Always check the terminal output and logs if something goes wrong—they contain detailed information<br />
+<strong>Full Documentation</strong>: Available in the <strong>Docs</strong> tab of the installer<br />
+<strong>Issue Tracker</strong>: Report problems on <a href="https://github.com/vladmandic/sdnext/issues" rel="external">GitHub Issues</a></p>
+</div>
 
 
 
