@@ -4544,22 +4544,22 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#update-for-2026-12-29" class="md-nav__link">
+  <a href="#update-for-2026-12-30" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Update for 2026-12-29
+        Update for 2026-12-30
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Update for 2026-12-29">
+    <nav class="md-nav" aria-label="Update for 2026-12-30">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#highlights-for-2026-12-29" class="md-nav__link">
+  <a href="#highlights-for-2026-12-30" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Highlights for 2026-12-29
+        Highlights for 2026-12-30
       
     </span>
   </a>
@@ -4567,10 +4567,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#details-for-2026-12-29" class="md-nav__link">
+  <a href="#details-for-2026-12-30" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Details for 2026-12-29
+        Details for 2026-12-30
       
     </span>
   </a>
@@ -7404,22 +7404,22 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#update-for-2026-12-29" class="md-nav__link">
+  <a href="#update-for-2026-12-30" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Update for 2026-12-29
+        Update for 2026-12-30
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Update for 2026-12-29">
+    <nav class="md-nav" aria-label="Update for 2026-12-30">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#highlights-for-2026-12-29" class="md-nav__link">
+  <a href="#highlights-for-2026-12-30" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Highlights for 2026-12-29
+        Highlights for 2026-12-30
       
     </span>
   </a>
@@ -7427,10 +7427,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#details-for-2026-12-29" class="md-nav__link">
+  <a href="#details-for-2026-12-30" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Details for 2026-12-29
+        Details for 2026-12-30
       
     </span>
   </a>
@@ -10258,8 +10258,8 @@
 
 
 <h1 id="change-log-for-sdnext">Change Log for SD.Next</h1>
-<h2 id="update-for-2026-12-29">Update for 2026-12-29</h2>
-<h3 id="highlights-for-2026-12-29">Highlights for 2026-12-29</h3>
+<h2 id="update-for-2026-12-30">Update for 2026-12-30</h2>
+<h3 id="highlights-for-2026-12-30">Highlights for 2026-12-30</h3>
 <p>Primarily a <strong>Service pack release</strong> with close to 50 fixes<br />
 And also a few new major updates:</p>
 <ul>
@@ -10268,7 +10268,7 @@ And also a few new major updates:</p>
 </ul>
 <p>See <a href="https://github.com/vladmandic/sdnext/blob/dev/CHANGELOG.md" rel="external">changelog</a> below for full details...</p>
 <p><a href="https://vladmandic.github.io/sdnext/" rel="external">Home</a> | <a href="https://github.com/vladmandic/sdnext/blob/dev/CHANGELOG.md" rel="external">ChangeLog</a> | <a href="https://vladmandic.github.io/sdnext-docs/" rel="external">Docs</a> | <a href="https://discord.com/invite/sd-next-federal-batch-inspectors-1101998836328697867" rel="external">Discord</a> | <a href="https://github.com/sponsors/vladmandic" rel="external">Sponsor</a>  </p>
-<h3 id="details-for-2026-12-29">Details for 2026-12-29</h3>
+<h3 id="details-for-2026-12-30">Details for 2026-12-30</h3>
 <ul>
 <li>Update <a href="https://vladmandic.github.io/sdnext/" rel="external">SD.Next Home</a>  </li>
 <li><strong>Compute</strong><ul>
@@ -10288,6 +10288,12 @@ enable with <code>--use-vulkan</code> (and add <code>--reinstall</code> if neede
 <li>response error codes handling improvements</li>
 </ul>
 </li>
+<li><a href="https://github.com/vladmandic/sdnext-launcher" rel="external">SD.Next Launcher</a><ul>
+<li>update <a href="https://github.com/vladmandic/sdnext-launcher/releases" rel="external">release</a></li>
+<li>support for Vulkan</li>
+<li>update packages to latest versions</li>
+</ul>
+</li>
 <li><strong>Other</strong><ul>
 <li>rename NudeNet to Nude Detect</li>
 <li>add <code>[unet]</code> as filename template token</li>
@@ -10297,8 +10303,11 @@ enable with <code>--use-vulkan</code> (and add <code>--reinstall</code> if neede
 <li>a1111: add compatibility shim for <code>infotext_utils</code></li>
 <li>api: accept json objects in the log endpoint, thanks @Jackmeson1</li>
 <li>api: correct typecast for int types, thanks @Jackmeson1</li>
+<li>api: improve path validation to correctly handle symlinks and allowed folders</li>
 <li>api: keep the current checkpoint when lookup fails, thanks @Jackmeson1</li>
+<li>cli: handle border for image grids, thanks @Honorllq</li>
 <li>cli: improve bool checks, thanks @monlex13</li>
+<li>cli: include the response body in the sdapi info fixture, thanks @Honorllq</li>
 <li>cli: preserve exif in txt2img output, thanks @Jackmeson1</li>
 <li>cli: sdapi use correct endpoints, thanks @Jackmeson1</li>
 <li>cli: stop reporting successful interrupts as errors, thanks @Jackmeson1</li>
@@ -10306,6 +10315,7 @@ enable with <code>--use-vulkan</code> (and add <code>--reinstall</code> if neede
 <li>dlss: return 422 for invalid operation selections, thanks @Jackmeson1</li>
 <li>gallery: improved cache invalidation, thanks @Jackmeson1</li>
 <li>gallery: preserve thumbnail validation status codes, thanks @Jackmeson1</li>
+<li>gallery: secure file access over websocket connections</li>
 <li>generate: keep returning a previous error on valid new requests, thanks @Jackmeson1</li>
 <li>grid: fallback to system font, thanks @Jackmeson1</li>
 <li>grid: include every value in a range without a count, thanks @whoashish115</li>
